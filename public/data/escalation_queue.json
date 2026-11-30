@@ -1,5 +1,140 @@
 [
   {
+    "symbol": "REDINGTON.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -2.6% vs previous close.",
+    "trigger_ids": [
+      "trg_336c7abfbea4"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_0fe2887ee530",
+    "created_at": "2026-11-30T22:11:29+05:30",
+    "expires_at": "2026-11-30T22:11:29+05:30"
+  },
+  {
+    "symbol": "GLAND.NS",
+    "severity": "MEDIUM",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +3.2% since last observation.",
+    "trigger_ids": [
+      "trg_9e38533ce5cc",
+      "trg_f08112303d4d"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "GLAND.NS",
+      "score": 65.8,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 65.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+      "strengthened": false
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_abd451245f4b",
+    "created_at": "2026-11-30T22:11:29+05:30",
+    "expires_at": "2026-11-30T22:11:29+05:30"
+  },
+  {
+    "symbol": "DIVISLAB.NS",
+    "severity": "MEDIUM",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +5.2% since last observation.",
+    "trigger_ids": [
+      "trg_e3ec473126f0",
+      "trg_83206297dd05"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "DIVISLAB.NS",
+      "score": 45.2,
+      "label": "DO_NOT_BUY",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 45.2/100 -> DO_NOT_BUY [regime NEUTRAL]. Top: relative_strength=100, trend_following=83, news_event_risk=65. Penalties: extreme_daily_move. Disagreement: ['trend_following', 'relative_strength'] positive vs ['volatility_risk', 'portfolio_fit'] negative.",
+      "strengthened": false
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: DO_NOT_BUY — not a buy.",
+    "escalation_id": "esc_3fbf5f0f1c7f",
+    "created_at": "2026-11-30T22:11:29+05:30",
+    "expires_at": "2026-11-30T22:11:29+05:30"
+  },
+  {
+    "symbol": "SONACOMS.NS",
+    "severity": "MEDIUM",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +4.5% since last observation.",
+    "trigger_ids": [
+      "trg_a07a0a1c5143",
+      "trg_741f821f8b02"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "SONACOMS.NS",
+      "score": 69.0,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 69.0/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+      "strengthened": false
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_40ee46a3991d",
+    "created_at": "2026-11-30T22:11:29+05:30",
+    "expires_at": "2026-11-30T22:11:29+05:30"
+  },
+  {
+    "symbol": "KOTAKBANK.NS",
+    "severity": "HIGH",
+    "action_type": "BLOCKED_BY_NEWS",
+    "reason": "High-risk adverse news.",
+    "trigger_ids": [
+      "trg_9e97e5cd7041"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Adverse news — buy blocked.",
+    "escalation_id": "esc_08b63ae8550e",
+    "created_at": "2026-11-30T22:11:29+05:30",
+    "expires_at": "2026-11-30T22:11:29+05:30"
+  },
+  {
     "symbol": "HCLTECH.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2409,110 +2544,5 @@
     "escalation_id": "esc_7015b2779144",
     "created_at": "2026-11-05T19:00:06+05:30",
     "expires_at": "2026-11-05T19:00:06+05:30"
-  },
-  {
-    "symbol": "FINCABLES.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -8.4% since last observation.",
-    "trigger_ids": [
-      "trg_da721ea6fefc"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_b72e9da721ef",
-    "created_at": "2026-11-05T19:00:06+05:30",
-    "expires_at": "2026-11-05T19:00:06+05:30"
-  },
-  {
-    "symbol": "WELSPUNLIV.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +15.6% since last observation.",
-    "trigger_ids": [
-      "trg_921aaaa6dfbc",
-      "trg_1b604c4dc9fe"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "WELSPUNLIV.NS",
-      "score": 66.8,
-      "label": "WATCH",
-      "previous_label": null,
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 66.8/100 -> WATCH [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['mean_reversion', 'volatility_risk', 'portfolio_fit'] negative.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_559efa7de447",
-    "created_at": "2026-11-05T19:00:06+05:30",
-    "expires_at": "2026-11-05T19:00:06+05:30"
-  },
-  {
-    "symbol": "MCX.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -5.0% vs previous close.",
-    "trigger_ids": [
-      "trg_81f97d2137fa"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_3fcd2f3b3858",
-    "created_at": "2026-11-04T21:12:47+05:30",
-    "expires_at": "2026-11-04T21:12:47+05:30"
-  },
-  {
-    "symbol": "SAREGAMA.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +13.3% vs previous close.",
-    "trigger_ids": [
-      "trg_0148b4e6c106"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_033a34c6d64d",
-    "created_at": "2026-11-04T21:12:47+05:30",
-    "expires_at": "2026-11-04T21:12:47+05:30"
-  },
-  {
-    "symbol": "PVRINOX.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +3.5% vs previous close.",
-    "trigger_ids": [
-      "trg_be793432674c"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_4047bc726444",
-    "created_at": "2026-11-04T21:12:47+05:30",
-    "expires_at": "2026-11-04T21:12:47+05:30"
   }
 ]

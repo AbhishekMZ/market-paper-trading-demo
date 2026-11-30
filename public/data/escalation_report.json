@@ -1,14 +1,131 @@
 {
-  "as_of": "2026-11-27T23:08:33+05:30",
+  "as_of": "2026-11-30T22:11:30+05:30",
   "checkpoint": "close",
   "open_escalations": [
     {
-      "symbol": "HCLTECH.NS",
+      "symbol": "KOTAKBANK.NS",
+      "severity": "HIGH",
+      "action_type": "BLOCKED_BY_NEWS",
+      "reason": "High-risk adverse news.",
+      "trigger_ids": [
+        "trg_9e97e5cd7041"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Adverse news — buy blocked.",
+      "escalation_id": "esc_08b63ae8550e",
+      "created_at": "2026-11-30T22:11:29+05:30",
+      "expires_at": "2026-11-30T22:11:29+05:30"
+    },
+    {
+      "symbol": "SONACOMS.NS",
+      "severity": "MEDIUM",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved +4.5% since last observation.",
+      "trigger_ids": [
+        "trg_a07a0a1c5143",
+        "trg_741f821f8b02"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "SONACOMS.NS",
+        "score": 69.0,
+        "label": "WATCH",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 69.0/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+        "strengthened": false
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_40ee46a3991d",
+      "created_at": "2026-11-30T22:11:29+05:30",
+      "expires_at": "2026-11-30T22:11:29+05:30"
+    },
+    {
+      "symbol": "DIVISLAB.NS",
+      "severity": "MEDIUM",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved +5.2% since last observation.",
+      "trigger_ids": [
+        "trg_e3ec473126f0",
+        "trg_83206297dd05"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "DIVISLAB.NS",
+        "score": 45.2,
+        "label": "DO_NOT_BUY",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 45.2/100 -> DO_NOT_BUY [regime NEUTRAL]. Top: relative_strength=100, trend_following=83, news_event_risk=65. Penalties: extreme_daily_move. Disagreement: ['trend_following', 'relative_strength'] positive vs ['volatility_risk', 'portfolio_fit'] negative.",
+        "strengthened": false
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: DO_NOT_BUY — not a buy.",
+      "escalation_id": "esc_3fbf5f0f1c7f",
+      "created_at": "2026-11-30T22:11:29+05:30",
+      "expires_at": "2026-11-30T22:11:29+05:30"
+    },
+    {
+      "symbol": "GLAND.NS",
+      "severity": "MEDIUM",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved +3.2% since last observation.",
+      "trigger_ids": [
+        "trg_9e38533ce5cc",
+        "trg_f08112303d4d"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "GLAND.NS",
+        "score": 65.8,
+        "label": "WATCH",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 65.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+        "strengthened": false
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_abd451245f4b",
+      "created_at": "2026-11-30T22:11:29+05:30",
+      "expires_at": "2026-11-30T22:11:29+05:30"
+    },
+    {
+      "symbol": "REDINGTON.NS",
       "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -3.0% vs previous close.",
+      "reason": "Gap -2.6% vs previous close.",
       "trigger_ids": [
-        "trg_34ba10a25eb5"
+        "trg_336c7abfbea4"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -16,11 +133,17 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_1264ed05d9fd",
-      "created_at": "2026-11-27T23:08:33+05:30",
-      "expires_at": "2026-11-27T23:08:33+05:30"
+      "escalation_id": "esc_0fe2887ee530",
+      "created_at": "2026-11-30T22:11:29+05:30",
+      "expires_at": "2026-11-30T22:11:29+05:30"
     }
   ],
   "actions_taken": [],
-  "blocked_actions": []
+  "blocked_actions": [
+    {
+      "symbol": "KOTAKBANK.NS",
+      "blocked_by": "NEWS",
+      "trigger": "HIGH_RISK_NEWS"
+    }
+  ]
 }
