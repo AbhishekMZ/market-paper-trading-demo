@@ -152,17 +152,6 @@ class PortfolioManager:
         storage.save_state("portfolio", pf)
         return pf
 
-
-def _split_factor(prev: float, last: float):
-    """Return N when last looks like a 1:N split of prev (within 8%)."""
-    if prev <= 0 or last <= 0 or prev <= last:
-        return None
-    ratio = prev / last
-    for n in (2, 3, 4, 5, 10):
-        if abs(ratio - n) / n <= 0.08:
-            return n
-    return None
-
     # ------------------------------------------------------------------ #
     # Summary for reports / dashboard
     # ------------------------------------------------------------------ #
