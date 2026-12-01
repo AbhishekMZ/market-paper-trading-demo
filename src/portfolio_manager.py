@@ -97,6 +97,8 @@ class PortfolioManager:
                 last = prev
             last = float(last)
             # Reject anomalous marks: keep the last-known-good price, flag, record.
+            # A jump that matches a 1:N split is applied (quantity up, average down)
+            # so the mark can update instead of being frozen as a data anomaly.
             jump_pct = abs(last - prev) / prev * 100.0 if prev else 0.0
             split = _split_factor(float(prev or 0), last)
             split_applied = False
@@ -150,17 +152,6 @@ class PortfolioManager:
         storage.save_state("portfolio", pf)
         return pf
 
-
-def _split_factor(prev: float, last: float):
-    """Return N when last looks like a 1:N split of prev (within 8%)."""
-    if prev <= 0 or last <= 0 or prev <= last:
-        return None
-    ratio = prev / last
-    for n in (2, 3, 4, 5, 10):
-        if abs(ratio - n) / n <= 0.08:
-            return n
-    return None
-
     # ------------------------------------------------------------------ #
     # Summary for reports / dashboard
     # ------------------------------------------------------------------ #
@@ -194,3 +185,14 @@ def _split_factor(prev: float, last: float):
             "positions": positions,
             "closed": closed,
         }
+
+
+def _split_factor(prev: float, last: float):
+    """Return N when last looks like a 1:N split of prev (within 8%)."""
+    if prev <= 0 or last <= 0 or prev <= last:
+        return None
+    ratio = prev / last
+    for n in (2, 3, 4, 5, 10):
+        if abs(ratio - n) / n <= 0.08:
+            return n
+    return None

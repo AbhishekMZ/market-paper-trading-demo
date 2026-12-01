@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-12-02T01:20:32+05:30",
+  "kind": "PRICE_ONLY_HISTORICAL_REPLAY",
+  "disclaimer": "DESCRIPTIVE ONLY \u2014 NOT A PROFITABILITY CLAIM. Price-based strategies only; no news overlay, no regime/portfolio gating, no costs. Point-in-time (no look-ahead). Survivorship bias: uses the CURRENT index membership. See docs/strategy_validation_principles.md.",
+  "params": {
+    "lookback": "2y",
+    "window_bars": 22,
+    "forward_horizon_bars": 20,
+    "step_bars": 5,
+    "buy_threshold": 70.0,
+    "strategies_used": [
+      "breakout",
+      "mean_reversion",
+      "relative_strength",
+      "trend_following",
+      "volatility_risk"
+    ],
+    "renormalized_weights": {
+      "trend_following": 18.0,
+      "relative_strength": 20.0,
+      "mean_reversion": 4.0,
+      "breakout": 8.0,
+      "volatility_risk": 12.0
+    }
+  },
+  "coverage": {
+    "symbols_scored": 499,
+    "symbols_skipped_insufficient_data": 1,
+    "total_episodes": 41203
+  },
+  "by_score_band": {
+    "buy_grade": {
+      "count": 8972,
+      "avg_forward_return_pct": 0.618,
+      "hit_rate_pct": 49.4,
+      "best_pct": 83.138,
+      "worst_pct": -57.033
+    },
+    "watch_grade": {
+      "count": 5784,
+      "avg_forward_return_pct": 0.88,
+      "hit_rate_pct": 49.8,
+      "best_pct": 94.1,
+      "worst_pct": -54.145
+    },
+    "hold_grade": {
+      "count": 4788,
+      "avg_forward_return_pct": 0.657,
+      "hit_rate_pct": 48.5,
+      "best_pct": 61.155,
+      "worst_pct": -73.463
+    },
+    "low_grade": {
+      "count": 21659,
+      "avg_forward_return_pct": 1.241,
+      "hit_rate_pct": 51.2,
+      "best_pct": 71.15,
+      "worst_pct": -69.37
+    }
+  },
+  "buy_grade_vs_rest_edge_pct": -0.472
+}
