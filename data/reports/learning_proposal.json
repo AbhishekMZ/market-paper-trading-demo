@@ -1,0 +1,58 @@
+{
+  "as_of": "2026-10-03T17:29:19+05:30",
+  "kind": "LEARNING_PROPOSAL",
+  "status": "PROPOSAL - not applied",
+  "label": "PROPOSAL",
+  "applied": false,
+  "auto_apply": false,
+  "live_trading": "DISABLED",
+  "sample": {
+    "matured_episodes": 3,
+    "total_tracked_episodes": 5,
+    "paper_trades": 0,
+    "decision_edge_pct": null,
+    "readiness_verdict": "NOT_ENOUGH_DATA",
+    "min_matured_episodes_required": 20
+  },
+  "current_config": {
+    "hybrid_scoring.buy_threshold": 70,
+    "hybrid_scoring.watch_threshold": 60,
+    "hybrid_scoring.neutral_min_confidence": 0.5,
+    "hybrid_scoring.weights": {
+      "trend_following": 18,
+      "relative_strength": 20,
+      "market_regime": 16,
+      "volatility_risk": 12,
+      "news_event_risk": 14,
+      "portfolio_fit": 8,
+      "mean_reversion": 4,
+      "breakout": 8
+    }
+  },
+  "proposals": [],
+  "skipped": [
+    {
+      "key": "hybrid_scoring.buy_threshold",
+      "reason": "insufficient matured episodes (3 < 20)"
+    },
+    {
+      "key": "hybrid_scoring.weights.*",
+      "reason": "insufficient matured episodes (3 < 20)"
+    }
+  ],
+  "notes": [
+    "PROPOSAL - not applied",
+    "auto_apply is false — this engine never writes scoring.yml.",
+    "live_trading remains DISABLED.",
+    "Shadow acted-vs-declined edge: 1.0% (context only)."
+  ],
+  "inputs_used": {
+    "decision_quality": true,
+    "threshold_analysis": true,
+    "attribution": true,
+    "forward_returns": true,
+    "price_replay": false
+  },
+  "how_to_apply": "Human only: review proposals, then `mmg.py profile apply <name>` or `mmg.py config set scoring <path> <value>`. This command never mutates scoring.yml.",
+  "disclaimer": "PROPOSAL — not applied. Live trading remains DISABLED."
+}
