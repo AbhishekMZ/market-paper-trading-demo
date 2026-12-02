@@ -143,11 +143,37 @@ def save_state(name: str, data: Any) -> None:
 # --------------------------------------------------------------------------- #
 # Audit log (append-only JSONL)
 # --------------------------------------------------------------------------- #
+# GitHub rejects any blob over 100 MB. A full NIFTY 500 run writes one audit
+# line per symbol, so the jsonl walks into that limit and the data commit
+# never lands. Keep a recent tail well under the cap. The dashboard only
+# exports the last 500 lines.
+_AUDIT_MAX_BYTES = 8 * 1024 * 1024
+_AUDIT_KEEP_LINES = 4000
+
+
 def append_audit(record: dict) -> dict:
     """Append a single audit record. Always stamps a timestamp."""
     record = {"ts": now_ist_iso(), **record}
     append_jsonl(AUDIT_LOG_PATH, record)
+    _trim_audit_log()
     return record
+
+
+def _trim_audit_log() -> None:
+    """Drop old audit lines once the file exceeds _AUDIT_MAX_BYTES."""
+    try:
+        if os.path.getsize(AUDIT_LOG_PATH) <= _AUDIT_MAX_BYTES:
+            return
+    except OSError:
+        return
+    from collections import deque
+    keep: deque = deque(maxlen=_AUDIT_KEEP_LINES)
+    with open(AUDIT_LOG_PATH, "r", encoding="utf-8") as fh:
+        for line in fh:
+            if line.strip():
+                keep.append(line if line.endswith("\n") else line + "\n")
+    with open(AUDIT_LOG_PATH, "w", encoding="utf-8") as fh:
+        fh.writelines(keep)
 
 
 def read_audit(limit: int | None = None) -> list:

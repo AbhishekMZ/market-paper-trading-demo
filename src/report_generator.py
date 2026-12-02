@@ -105,7 +105,22 @@ class ReportGenerator:
     # ------------------------------------------------------------------ #
     def write_warning(self, checkpoint: str, message: str, api_usage: Dict[str, Any]) -> Dict[str, Any]:
         storage.ensure_dirs()
+        # A holiday/weekend skip used to replace the whole report with this stub.
+        # The dashboard's first page reads signals and portfolio from it, so a
+        # skip wiped every call until the next full scan managed to push.
+        path = os.path.join(storage.REPORTS_DIR, "latest_report.json")
+        previous: Dict[str, Any] = {}
+        if os.path.exists(path):
+            try:
+                import json
+                with open(path, "r", encoding="utf-8") as fh:
+                    loaded = json.load(fh)
+                if isinstance(loaded, dict):
+                    previous = loaded
+            except (OSError, ValueError):
+                previous = {}
         payload = {
+            **previous,
             "generated_at": now_ist_iso(),
             "date": today_ist_str(),
             "checkpoint": checkpoint,
@@ -113,7 +128,7 @@ class ReportGenerator:
             "warning": message,
             "api_usage": api_usage,
         }
-        write_json(os.path.join(storage.REPORTS_DIR, "latest_report.json"), payload)
+        write_json(path, payload)
         with open(os.path.join(storage.REPORTS_DIR, "latest_report.md"), "w", encoding="utf-8") as fh:
             fh.write(f"# Paper Trading — Warning\n\n_{payload['generated_at']}_\n\n> {message}\n")
         return payload
