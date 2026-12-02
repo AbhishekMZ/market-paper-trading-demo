@@ -1,14 +1,14 @@
 {
   "month": "2026-12",
-  "calls_total": 4,
+  "calls_total": 6,
   "daily": {
     "2026-12-01": 2,
-    "2026-12-02": 2
+    "2026-12-02": 4
   },
   "warnings": [],
   "provider": "yfinance",
   "budget_enabled": false,
   "note": "yfinance has no API key/quota; polite limits applied.",
-  "calls_today": 2,
-  "last_updated": "2026-12-02T05:21:37+05:30"
+  "calls_today": 4,
+  "last_updated": "2026-12-02T10:23:07+05:30"
 }

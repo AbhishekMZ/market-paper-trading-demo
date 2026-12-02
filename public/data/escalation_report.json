@@ -1,23 +1,23 @@
 {
-  "as_of": "2026-12-02T05:21:37+05:30",
+  "as_of": "2026-12-02T10:23:07+05:30",
   "checkpoint": "open",
   "open_escalations": [
     {
-      "symbol": "SONACOMS.NS",
-      "severity": "MEDIUM",
+      "symbol": "GESHIP.NS",
+      "severity": "HIGH",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +4.5% since last observation.",
+      "reason": "Moved +7.0% since last observation.",
       "trigger_ids": [
-        "trg_c1c99a5208cf",
-        "trg_f2fdb8b6ce50"
+        "trg_94aaa1a543ee",
+        "trg_3805701b3ab7"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": true,
       "focused_analysis_result": {
-        "symbol": "SONACOMS.NS",
-        "score": 69.0,
+        "symbol": "GESHIP.NS",
+        "score": 70.0,
         "label": "WATCH",
-        "previous_label": "WATCH",
+        "previous_label": null,
         "valid_opportunity": false,
         "action_allowed": false,
         "manual_review": false,
@@ -25,89 +25,23 @@
         "news_risk_level": "NONE",
         "data_quality_verdict": "OK",
         "market_regime": "NEUTRAL",
-        "reason": "Final 69.0/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+        "reason": "Final 70.0/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=92, news_event_risk=65. Disagreement: ['trend_following', 'relative_strength', 'news_event_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
         "strengthened": false
       },
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_f6421e3b9064",
-      "created_at": "2026-12-02T05:21:37+05:30",
-      "expires_at": "2026-12-02T05:21:37+05:30"
-    },
-    {
-      "symbol": "DIVISLAB.NS",
-      "severity": "MEDIUM",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +5.2% since last observation.",
-      "trigger_ids": [
-        "trg_3b6600989a34",
-        "trg_6ae311b6cb75"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "DIVISLAB.NS",
-        "score": 45.2,
-        "label": "DO_NOT_BUY",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 45.2/100 -> DO_NOT_BUY [regime NEUTRAL]. Top: relative_strength=100, trend_following=83, news_event_risk=65. Penalties: extreme_daily_move. Disagreement: ['trend_following', 'relative_strength'] positive vs ['volatility_risk', 'portfolio_fit'] negative.",
-        "strengthened": false
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: DO_NOT_BUY — not a buy.",
-      "escalation_id": "esc_f0a5e3b7f118",
-      "created_at": "2026-12-02T05:21:37+05:30",
-      "expires_at": "2026-12-02T05:21:37+05:30"
-    },
-    {
-      "symbol": "GLAND.NS",
-      "severity": "MEDIUM",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +3.2% since last observation.",
-      "trigger_ids": [
-        "trg_9dadbef08b68",
-        "trg_18777bb8d6d4"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "GLAND.NS",
-        "score": 65.8,
-        "label": "WATCH",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 65.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-        "strengthened": false
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_b45913556246",
-      "created_at": "2026-12-02T05:21:37+05:30",
-      "expires_at": "2026-12-02T05:21:37+05:30"
+      "escalation_id": "esc_abe4ac746889",
+      "created_at": "2026-12-02T10:23:07+05:30",
+      "expires_at": "2026-12-02T10:23:07+05:30"
     },
     {
       "symbol": "REDINGTON.NS",
-      "severity": "LOW",
+      "severity": "MEDIUM",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -2.6% vs previous close.",
+      "reason": "Moved -3.0% since last observation.",
       "trigger_ids": [
-        "trg_f32f6e1d3f31"
+        "trg_63969ffb488d"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -115,27 +49,42 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_c4c30632cec7",
-      "created_at": "2026-12-02T05:21:37+05:30",
-      "expires_at": "2026-12-02T05:21:37+05:30"
+      "escalation_id": "esc_ccc13e92e411",
+      "created_at": "2026-12-02T10:23:07+05:30",
+      "expires_at": "2026-12-02T10:23:07+05:30"
     },
     {
-      "symbol": "FSL.NS",
-      "severity": "LOW",
+      "symbol": "THELEELA.NS",
+      "severity": "MEDIUM",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -2.6% vs previous close.",
+      "reason": "Moved +3.8% since last observation.",
       "trigger_ids": [
-        "trg_79ce46219eeb"
+        "trg_3b6aa9b36f12",
+        "trg_7bd9b43dc0b3"
       ],
       "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "THELEELA.NS",
+        "score": 70.0,
+        "label": "WATCH",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 70.0/100 -> WATCH [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative. Strategy conflict kept as BUY: trend and relative strength both agree. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
+        "strengthened": false
+      },
       "manual_review_required": false,
       "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_2d9e46c73fc1",
-      "created_at": "2026-12-02T05:21:37+05:30",
-      "expires_at": "2026-12-02T05:21:37+05:30"
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_30a76efd28ad",
+      "created_at": "2026-12-02T10:23:07+05:30",
+      "expires_at": "2026-12-02T10:23:07+05:30"
     }
   ],
   "actions_taken": [],
