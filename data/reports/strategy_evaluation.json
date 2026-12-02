@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-11-03T02:10:37+05:30",
-  "portfolio_max_drawdown_pct": -84.35,
+  "as_of": "2026-12-02T23:33:59+05:30",
+  "portfolio_max_drawdown_pct": -13.49,
   "total_signals": 2000,
-  "total_paper_trades": 8,
+  "total_paper_trades": 10,
   "strategies": {
     "trend_following": {
-      "signals_generated": 1948,
+      "signals_generated": 1956,
       "paper_trades_triggered": 0,
       "wins": 0,
       "losses": 0,
@@ -13,13 +13,13 @@
       "average_gain": 0.0,
       "average_loss": 0.0,
       "false_positive_count": 0,
-      "avoided_bad_trade_count": 1427,
-      "average_score_contribution": 26.0,
+      "avoided_bad_trade_count": 1258,
+      "average_score_contribution": 32.4,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
     },
     "relative_strength": {
-      "signals_generated": 1948,
+      "signals_generated": 1956,
       "paper_trades_triggered": 0,
       "wins": 0,
       "losses": 0,
@@ -27,13 +27,13 @@
       "average_gain": 0.0,
       "average_loss": 0.0,
       "false_positive_count": 0,
-      "avoided_bad_trade_count": 1241,
-      "average_score_contribution": 33.6,
+      "avoided_bad_trade_count": 1280,
+      "average_score_contribution": 31.0,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
     },
     "mean_reversion": {
-      "signals_generated": 1948,
+      "signals_generated": 1956,
       "paper_trades_triggered": 0,
       "wins": 0,
       "losses": 0,
@@ -41,13 +41,13 @@
       "average_gain": 0.0,
       "average_loss": 0.0,
       "false_positive_count": 0,
-      "avoided_bad_trade_count": 1342,
-      "average_score_contribution": 43.8,
+      "avoided_bad_trade_count": 1247,
+      "average_score_contribution": 44.8,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
     },
     "breakout": {
-      "signals_generated": 1948,
+      "signals_generated": 1956,
       "paper_trades_triggered": 0,
       "wins": 0,
       "losses": 0,
@@ -56,12 +56,12 @@
       "average_loss": 0.0,
       "false_positive_count": 0,
       "avoided_bad_trade_count": 0,
-      "average_score_contribution": 48.7,
+      "average_score_contribution": 49.1,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
     },
     "volatility_risk": {
-      "signals_generated": 1948,
+      "signals_generated": 1956,
       "paper_trades_triggered": 0,
       "wins": 0,
       "losses": 0,
@@ -69,8 +69,8 @@
       "average_gain": 0.0,
       "average_loss": 0.0,
       "false_positive_count": 0,
-      "avoided_bad_trade_count": 959,
-      "average_score_contribution": 35.4,
+      "avoided_bad_trade_count": 913,
+      "average_score_contribution": 37.0,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
     },
@@ -83,8 +83,22 @@
       "average_gain": 0.0,
       "average_loss": 0.0,
       "false_positive_count": 0,
-      "avoided_bad_trade_count": 72,
-      "average_score_contribution": 77.6,
+      "avoided_bad_trade_count": 71,
+      "average_score_contribution": 77.5,
+      "confidence_accuracy": null,
+      "notes": "No paper trades yet attributed; acting mainly as a filter."
+    },
+    "news_event_risk": {
+      "signals_generated": 431,
+      "paper_trades_triggered": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "average_gain": 0.0,
+      "average_loss": 0.0,
+      "false_positive_count": 0,
+      "avoided_bad_trade_count": 2,
+      "average_score_contribution": 65.0,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
     }

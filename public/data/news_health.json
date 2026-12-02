@@ -1,14 +1,16 @@
 {
-  "providers_used": [],
+  "providers_used": [
+    "yfinance"
+  ],
   "symbols_assessed": 500,
-  "symbols_with_news": 0,
-  "total_items": 0,
-  "blocked_buys": 0,
+  "symbols_with_news": 431,
+  "total_items": 1691,
+  "blocked_buys": 3,
   "critical_count": 0,
-  "high_count": 0,
+  "high_count": 3,
   "alerts_this_run": 0,
   "newsapi_enabled": false,
-  "last_run": "2026-11-03T02:10:36+05:30",
-  "checkpoint": "open",
-  "overall": "NORMAL"
+  "last_run": "2026-12-02T23:33:58+05:30",
+  "checkpoint": "close",
+  "overall": "ELEVATED"
 }

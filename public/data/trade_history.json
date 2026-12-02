@@ -10470,5 +10470,39 @@
     "signal_id": "sig_897cfcda7e02",
     "timestamp": "2026-10-14T16:15:46+05:30",
     "realized_pnl": 0.0
+  },
+  {
+    "order_id": "ord_baa169108d80",
+    "symbol": "GESHIP.NS",
+    "side": "SELL",
+    "status": "FILLED",
+    "quantity": 1,
+    "filled_quantity": 1,
+    "price": 1662.2,
+    "amount": 1662.2,
+    "is_paper": true,
+    "broker_adapter": "paper",
+    "message": "Paper EXIT filled.",
+    "reason": "Paper cash buffer: free ₹1788 (20% of book).",
+    "signal_id": null,
+    "timestamp": "2026-12-02T23:33:58+05:30",
+    "realized_pnl": 123.0
+  },
+  {
+    "order_id": "ord_c8e79fcb3f02",
+    "symbol": "FSL.NS",
+    "side": "SELL",
+    "status": "FILLED",
+    "quantity": 1,
+    "filled_quantity": 1,
+    "price": 272.4,
+    "amount": 272.4,
+    "is_paper": true,
+    "broker_adapter": "paper",
+    "message": "Paper EXIT filled.",
+    "reason": "Paper cash buffer: free ₹126 (20% of book).",
+    "signal_id": null,
+    "timestamp": "2026-12-02T23:33:58+05:30",
+    "realized_pnl": -16.05
   }
 ]

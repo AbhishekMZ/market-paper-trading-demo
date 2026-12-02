@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-11-05T18:57:42+05:30",
+  "as_of": "2026-12-02T23:33:58+05:30",
   "starting_capital": 10000.0,
   "monthly_capital": 10000.0,
-  "cash": 8.41,
-  "holdings_value": 1616.76,
-  "total_value": 1625.17,
-  "realized_pnl": -1124.8,
-  "unrealized_pnl": 91.5,
+  "cash": 1943.01,
+  "holdings_value": 7039.14,
+  "total_value": 8982.15,
+  "realized_pnl": -1017.85,
+  "unrealized_pnl": 0.0,
   "positions": [
     {
       "symbol": "ITC.NS",
@@ -22,7 +22,7 @@
       "bot_owned": true,
       "opened_at": "2026-06-23T11:14:27+05:30",
       "risk_status": "OK",
-      "data_status": "OK"
+      "data_status": "DATA_ANOMALY"
     },
     {
       "symbol": "WELSPUNLIV.NS",
@@ -38,7 +38,7 @@
       "bot_owned": true,
       "opened_at": "2026-10-14T16:15:46+05:30",
       "risk_status": "OK",
-      "data_status": "OK"
+      "data_status": "DATA_ANOMALY"
     },
     {
       "symbol": "REDINGTON.NS",
@@ -54,7 +54,7 @@
       "bot_owned": true,
       "opened_at": "2026-10-14T16:15:46+05:30",
       "risk_status": "OK",
-      "data_status": "OK"
+      "data_status": "DATA_ANOMALY"
     },
     {
       "symbol": "FINCABLES.NS",
@@ -70,39 +70,7 @@
       "bot_owned": true,
       "opened_at": "2026-10-14T16:15:46+05:30",
       "risk_status": "OK",
-      "data_status": "OK"
-    },
-    {
-      "symbol": "GESHIP.NS",
-      "exchange": "NSE",
-      "name": "GESHIP.NS",
-      "quantity": 1,
-      "avg_price": 1539.2,
-      "invested": 1539.2,
-      "last_price": 1539.2,
-      "current_value": 1539.2,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
-      "bot_owned": true,
-      "opened_at": "2026-10-14T16:15:46+05:30",
-      "risk_status": "OK",
-      "data_status": "OK"
-    },
-    {
-      "symbol": "FSL.NS",
-      "exchange": "NSE",
-      "name": "FSL.NS",
-      "quantity": 1,
-      "avg_price": 288.45,
-      "invested": 288.45,
-      "last_price": 288.45,
-      "current_value": 288.45,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
-      "bot_owned": true,
-      "opened_at": "2026-10-14T16:15:46+05:30",
-      "risk_status": "OK",
-      "data_status": "OK"
+      "data_status": "DATA_ANOMALY"
     }
   ],
   "closed_positions": [
@@ -118,8 +86,34 @@
       "closed_at": "2026-10-14T16:15:46+05:30",
       "bot_owned": true,
       "reason": "Paper exit: COLPAL.NS at -13.43% breaches the -10% review level. No automatic sell — flagged for manual review."
+    },
+    {
+      "symbol": "GESHIP.NS",
+      "exchange": "NSE",
+      "quantity": 1,
+      "avg_price": 1539.2,
+      "exit_price": 1662.2,
+      "realized_pnl": 123.0,
+      "realized_pnl_pct": 7.99,
+      "opened_at": "2026-10-14T16:15:46+05:30",
+      "closed_at": "2026-12-02T23:33:58+05:30",
+      "bot_owned": true,
+      "reason": "Paper cash buffer: free ₹1788 (20% of book)."
+    },
+    {
+      "symbol": "FSL.NS",
+      "exchange": "NSE",
+      "quantity": 1,
+      "avg_price": 288.45,
+      "exit_price": 272.4,
+      "realized_pnl": -16.05,
+      "realized_pnl_pct": -5.56,
+      "opened_at": "2026-10-14T16:15:46+05:30",
+      "closed_at": "2026-12-02T23:33:58+05:30",
+      "bot_owned": true,
+      "reason": "Paper cash buffer: free ₹126 (20% of book)."
     }
   ],
   "peak_total_value": 10382.7,
-  "max_drawdown_pct": -84.35
+  "max_drawdown_pct": -13.49
 }
