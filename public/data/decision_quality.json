@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-03T10:23:18+05:30",
-  "checkpoint": "open",
+  "as_of": "2026-12-03T12:44:05+05:30",
+  "checkpoint": "mid",
   "enabled": true,
   "metrics": {
     "total_tracked_episodes": 5500,
@@ -10,10 +10,10 @@
     "action_rate_pct": 0.0,
     "avg_forward_return_acted_pct": 0.0,
     "avg_forward_return_not_acted_pct": 0.26,
-    "decision_edge_pct": 0.31,
-    "buy_grade_hit_rate_pct": 0.0,
-    "buy_grade_avg_return_pct": -6.52,
-    "benchmark_outperformance_pct": -10.6,
+    "decision_edge_pct": 0.28,
+    "buy_grade_hit_rate_pct": 33.3,
+    "buy_grade_avg_return_pct": -1.96,
+    "benchmark_outperformance_pct": -10.04,
     "benchmark_verdict": "BEHIND"
   },
   "evidence_summary": {
@@ -43,14 +43,14 @@
     ],
     "takeaways": [
       "Evidence maturity is 100.0% of the configured minimum sample.",
-      "Decision edge is 0.31% acted vs declined candidates.",
+      "Decision edge is 0.28% acted vs declined candidates.",
       "Benchmark verdict is BEHIND.",
-      "Paper portfolio outperformance is -10.6% vs NIFTY 50.",
-      "Blocked names rose 0.41% on average — blocking had a cost (still paper-safe).",
-      "Observer has run 357 time(s) with noise score 0.85."
+      "Paper portfolio outperformance is -10.04% vs NIFTY 50.",
+      "Blocked names rose 0.25% on average — blocking had a cost (still paper-safe).",
+      "Observer has run 358 time(s) with noise score 0.85."
     ],
     "watch_items": [
-      "Benchmark outperformance -10.6% (target 0.0%); buy-grade avg fwd return -6.52%.",
+      "Benchmark outperformance -10.04% (target 0.0%); buy-grade avg fwd return -1.96%.",
       "Top observed strategy so far: portfolio_fit (0.26% avg forward return).",
       "Best observed score threshold so far: 70 (descriptive only; no auto-tuning).",
       "Live trading remains DISABLED regardless of evidence summary."
@@ -59,28 +59,28 @@
     "auto_tuning": "DISABLED"
   },
   "forward_returns": {
-    "as_of": "2026-12-03T10:23:18+05:30",
+    "as_of": "2026-12-03T12:44:05+05:30",
     "open_episodes": 500,
     "matured_episodes": 5000,
     "total_episodes": 5500,
     "by_score_band": {
       "buy_grade": {
         "count": 3,
-        "rated": 1,
-        "avg_return_pct": -6.52,
-        "hit_rate_pct": 0.0
+        "rated": 3,
+        "avg_return_pct": -1.96,
+        "hit_rate_pct": 33.3
       },
       "watch_grade": {
         "count": 572,
-        "rated": 564,
-        "avg_return_pct": -0.31,
-        "hit_rate_pct": 40.6
+        "rated": 572,
+        "avg_return_pct": -0.28,
+        "hit_rate_pct": 40.9
       },
       "low_grade": {
         "count": 4925,
-        "rated": 4901,
+        "rated": 4924,
         "avg_return_pct": 0.32,
-        "hit_rate_pct": 43.1
+        "hit_rate_pct": 42.9
       }
     },
     "acted": {
@@ -91,9 +91,9 @@
     },
     "not_acted": {
       "count": 5500,
-      "rated": 5466,
+      "rated": 5499,
       "avg_return_pct": 0.26,
-      "hit_rate_pct": 42.8
+      "hit_rate_pct": 42.7
     }
   },
   "shadow": {
@@ -105,49 +105,20 @@
     },
     "shadow_candidates": {
       "count": 588,
-      "rated": 577,
-      "avg_return_pct": -0.31,
-      "hit_rate_pct": 40.9
+      "rated": 588,
+      "avg_return_pct": -0.28,
+      "hit_rate_pct": 41.2
     },
     "blocked": {
       "count": 15,
-      "rated": 13,
-      "avg_return_pct": 0.41,
-      "hit_rate_pct": 61.5
+      "rated": 15,
+      "avg_return_pct": 0.25,
+      "hit_rate_pct": 53.3
     },
-    "acted_vs_shadow_edge_pct": 0.31,
+    "acted_vs_shadow_edge_pct": 0.28,
     "decision_note": "Not enough matured episodes on both sides to compare yet.",
-    "block_note": "Blocked names rose 0.41% on average — blocking had a cost (still paper-safe).",
+    "block_note": "Blocked names rose 0.25% on average — blocking had a cost (still paper-safe).",
     "shadow_examples": [
-      {
-        "symbol": "DIVISLAB.NS",
-        "name": "Divi's Laboratories Ltd.",
-        "signal_id": "sig_68f2508a98d8",
-        "label_at_open": "WATCH",
-        "score": 70.2,
-        "checkpoint": "close",
-        "contributors": [
-          "trend_following",
-          "relative_strength",
-          "mean_reversion",
-          "breakout",
-          "volatility_risk",
-          "portfolio_fit"
-        ],
-        "news_risk_level": "NONE",
-        "news_blocked": false,
-        "data_quality_verdict": "OK",
-        "acted": false,
-        "entry_date": "2026-11-02",
-        "entry_price": 9945.5,
-        "last_price": 12450.0,
-        "last_update": "2026-12-03",
-        "runs_tracked": 3,
-        "forward_return_pct": 25.18,
-        "max_return_pct": 25.18,
-        "min_return_pct": -1.66,
-        "status": "OPEN"
-      },
       {
         "symbol": "ABDL.NS",
         "name": "Allied Blenders and Distillers Ltd.",
@@ -169,20 +140,20 @@
         "acted": false,
         "entry_date": "2026-11-02",
         "entry_price": 708.25,
-        "last_price": 881.4,
+        "last_price": 891.4,
         "last_update": "2026-12-03",
-        "runs_tracked": 3,
-        "forward_return_pct": 24.45,
-        "max_return_pct": 24.45,
+        "runs_tracked": 4,
+        "forward_return_pct": 25.86,
+        "max_return_pct": 25.86,
         "min_return_pct": -1.41,
         "status": "OPEN"
       },
       {
-        "symbol": "IGIL.NS",
-        "name": "International Gemological Institute Ltd.",
-        "signal_id": "sig_9c6dbb4452f3",
+        "symbol": "DIVISLAB.NS",
+        "name": "Divi's Laboratories Ltd.",
+        "signal_id": "sig_68f2508a98d8",
         "label_at_open": "WATCH",
-        "score": 66.7,
+        "score": 70.2,
         "checkpoint": "close",
         "contributors": [
           "trend_following",
@@ -197,71 +168,13 @@
         "data_quality_verdict": "OK",
         "acted": false,
         "entry_date": "2026-11-02",
-        "entry_price": 398.25,
-        "last_price": 493.75,
+        "entry_price": 9945.5,
+        "last_price": 12510.0,
         "last_update": "2026-12-03",
-        "runs_tracked": 3,
-        "forward_return_pct": 23.98,
-        "max_return_pct": 23.98,
-        "min_return_pct": -0.13,
-        "status": "OPEN"
-      },
-      {
-        "symbol": "PNB.NS",
-        "name": "Punjab National Bank",
-        "signal_id": "sig_e7b9bcc0fea9",
-        "label_at_open": "WATCH",
-        "score": 69.1,
-        "checkpoint": "close",
-        "contributors": [
-          "trend_following",
-          "relative_strength",
-          "mean_reversion",
-          "breakout",
-          "volatility_risk",
-          "portfolio_fit"
-        ],
-        "news_risk_level": "NONE",
-        "news_blocked": false,
-        "data_quality_verdict": "OK",
-        "acted": false,
-        "entry_date": "2026-11-02",
-        "entry_price": 123.06,
-        "last_price": 149.83,
-        "last_update": "2026-12-03",
-        "runs_tracked": 3,
-        "forward_return_pct": 21.75,
-        "max_return_pct": 21.75,
-        "min_return_pct": -0.17,
-        "status": "OPEN"
-      },
-      {
-        "symbol": "SAILIFE.NS",
-        "name": "Sai Life Sciences Ltd.",
-        "signal_id": "sig_0508ce7d7dd7",
-        "label_at_open": "WATCH",
-        "score": 66.8,
-        "checkpoint": "close",
-        "contributors": [
-          "trend_following",
-          "relative_strength",
-          "mean_reversion",
-          "breakout",
-          "volatility_risk",
-          "portfolio_fit"
-        ],
-        "news_risk_level": "NONE",
-        "news_blocked": false,
-        "data_quality_verdict": "OK",
-        "acted": false,
-        "entry_date": "2026-11-02",
-        "entry_price": 1542.3,
-        "last_price": 1877.5,
-        "last_update": "2026-12-03",
-        "runs_tracked": 3,
-        "forward_return_pct": 21.73,
-        "max_return_pct": 21.73,
-        "min_return_pct": 0.0,
+        "runs_tracked": 4,
+        "forward_return_pct": 25.79,
+        "max_return_pct": 25.79,
+        "min_return_pct": -1.66,
         "status": "OPEN"
       },
       {
@@ -285,12 +198,128 @@
         "acted": false,
         "entry_date": "2026-11-02",
         "entry_price": 3249.0,
-        "last_price": 3930.0,
+        "last_price": 4070.0,
         "last_update": "2026-12-03",
-        "runs_tracked": 3,
-        "forward_return_pct": 20.96,
-        "max_return_pct": 20.96,
+        "runs_tracked": 4,
+        "forward_return_pct": 25.27,
+        "max_return_pct": 25.27,
         "min_return_pct": -1.85,
+        "status": "OPEN"
+      },
+      {
+        "symbol": "IGIL.NS",
+        "name": "International Gemological Institute Ltd.",
+        "signal_id": "sig_9c6dbb4452f3",
+        "label_at_open": "WATCH",
+        "score": 66.7,
+        "checkpoint": "close",
+        "contributors": [
+          "trend_following",
+          "relative_strength",
+          "mean_reversion",
+          "breakout",
+          "volatility_risk",
+          "portfolio_fit"
+        ],
+        "news_risk_level": "NONE",
+        "news_blocked": false,
+        "data_quality_verdict": "OK",
+        "acted": false,
+        "entry_date": "2026-11-02",
+        "entry_price": 398.25,
+        "last_price": 492.75,
+        "last_update": "2026-12-03",
+        "runs_tracked": 4,
+        "forward_return_pct": 23.73,
+        "max_return_pct": 23.98,
+        "min_return_pct": -0.13,
+        "status": "OPEN"
+      },
+      {
+        "symbol": "SAILIFE.NS",
+        "name": "Sai Life Sciences Ltd.",
+        "signal_id": "sig_0508ce7d7dd7",
+        "label_at_open": "WATCH",
+        "score": 66.8,
+        "checkpoint": "close",
+        "contributors": [
+          "trend_following",
+          "relative_strength",
+          "mean_reversion",
+          "breakout",
+          "volatility_risk",
+          "portfolio_fit"
+        ],
+        "news_risk_level": "NONE",
+        "news_blocked": false,
+        "data_quality_verdict": "OK",
+        "acted": false,
+        "entry_date": "2026-11-02",
+        "entry_price": 1542.3,
+        "last_price": 1860.4,
+        "last_update": "2026-12-03",
+        "runs_tracked": 4,
+        "forward_return_pct": 20.63,
+        "max_return_pct": 21.73,
+        "min_return_pct": 0.0,
+        "status": "OPEN"
+      },
+      {
+        "symbol": "PNB.NS",
+        "name": "Punjab National Bank",
+        "signal_id": "sig_e7b9bcc0fea9",
+        "label_at_open": "WATCH",
+        "score": 69.1,
+        "checkpoint": "close",
+        "contributors": [
+          "trend_following",
+          "relative_strength",
+          "mean_reversion",
+          "breakout",
+          "volatility_risk",
+          "portfolio_fit"
+        ],
+        "news_risk_level": "NONE",
+        "news_blocked": false,
+        "data_quality_verdict": "OK",
+        "acted": false,
+        "entry_date": "2026-11-02",
+        "entry_price": 123.06,
+        "last_price": 146.42,
+        "last_update": "2026-12-03",
+        "runs_tracked": 4,
+        "forward_return_pct": 18.98,
+        "max_return_pct": 21.75,
+        "min_return_pct": -0.17,
+        "status": "OPEN"
+      },
+      {
+        "symbol": "BSE.NS",
+        "name": "BSE Ltd.",
+        "signal_id": "sig_adc27f365f9a",
+        "label_at_open": "WATCH",
+        "score": 65.6,
+        "checkpoint": "close",
+        "contributors": [
+          "trend_following",
+          "relative_strength",
+          "mean_reversion",
+          "breakout",
+          "volatility_risk",
+          "portfolio_fit"
+        ],
+        "news_risk_level": "NONE",
+        "news_blocked": false,
+        "data_quality_verdict": "OK",
+        "acted": false,
+        "entry_date": "2026-11-02",
+        "entry_price": 3490.0,
+        "last_price": 4069.5,
+        "last_update": "2026-12-03",
+        "runs_tracked": 4,
+        "forward_return_pct": 16.6,
+        "max_return_pct": 16.6,
+        "min_return_pct": 0.0,
         "status": "OPEN"
       },
       {
@@ -314,65 +343,28 @@
         "acted": false,
         "entry_date": "2026-11-02",
         "entry_price": 1191.0,
-        "last_price": 1360.4,
+        "last_price": 1363.6,
         "last_update": "2026-12-03",
-        "runs_tracked": 3,
-        "forward_return_pct": 14.22,
-        "max_return_pct": 14.22,
+        "runs_tracked": 4,
+        "forward_return_pct": 14.49,
+        "max_return_pct": 14.49,
         "min_return_pct": -2.36,
-        "status": "OPEN"
-      },
-      {
-        "symbol": "UNIONBANK.NS",
-        "name": "Union Bank of India",
-        "signal_id": "sig_d9009d6a5683",
-        "label_at_open": "BUY_SMALL_PAPER",
-        "score": 71.0,
-        "checkpoint": "close",
-        "contributors": [
-          "trend_following",
-          "relative_strength",
-          "mean_reversion",
-          "breakout",
-          "volatility_risk",
-          "portfolio_fit"
-        ],
-        "news_risk_level": "NONE",
-        "news_blocked": false,
-        "data_quality_verdict": "OK",
-        "acted": false,
-        "entry_date": "2026-11-02",
-        "entry_price": 186.0,
-        "last_price": 212.15,
-        "last_update": "2026-12-03",
-        "runs_tracked": 3,
-        "forward_return_pct": 14.06,
-        "max_return_pct": 14.06,
-        "min_return_pct": 0.0,
         "status": "OPEN"
       }
     ]
   },
   "benchmark": {
-    "as_of": "2026-12-03T10:23:18+05:30",
+    "as_of": "2026-12-03T12:44:05+05:30",
     "ready": true,
-    "points": 289,
+    "points": 290,
     "from_date": "2026-06-23",
     "to_date": "2026-12-03",
     "benchmark_name": "NIFTY 50",
-    "benchmark_return_pct": 0.42,
+    "benchmark_return_pct": -0.14,
     "portfolio_return_pct": -10.18,
-    "outperformance_pct": -10.6,
+    "outperformance_pct": -10.04,
     "verdict": "BEHIND",
     "history": [
-      {
-        "date": "2026-10-02",
-        "ts": "2026-10-02T18:26:54+05:30",
-        "checkpoint": "close",
-        "nifty_close": 22421.94921875,
-        "portfolio_total": 8657.1,
-        "starting_capital": 10000.0
-      },
       {
         "date": "2026-10-02",
         "ts": "2026-10-02T22:29:01+05:30",
@@ -844,6 +836,14 @@
         "nifty_close": 25779.849609375,
         "portfolio_total": 8982.15,
         "starting_capital": 10000.0
+      },
+      {
+        "date": "2026-12-03",
+        "ts": "2026-12-03T12:44:05+05:30",
+        "checkpoint": "mid",
+        "nifty_close": 25636.349609375,
+        "portfolio_total": 8982.15,
+        "starting_capital": 10000.0
       }
     ]
   },
@@ -851,83 +851,83 @@
     "leaderboard": [
       {
         "strategy": "portfolio_fit",
-        "episodes": 5466,
-        "wins": 2340,
+        "episodes": 5499,
+        "wins": 2348,
         "avg_forward_return_pct": 0.26,
-        "hit_rate_pct": 42.8,
+        "hit_rate_pct": 42.7,
         "rank": 1
       },
       {
         "strategy": "trend_following",
-        "episodes": 5340,
-        "wins": 2287,
+        "episodes": 5373,
+        "wins": 2294,
         "avg_forward_return_pct": 0.25,
-        "hit_rate_pct": 42.8,
+        "hit_rate_pct": 42.7,
         "rank": 2
       },
       {
         "strategy": "relative_strength",
-        "episodes": 5340,
-        "wins": 2287,
+        "episodes": 5373,
+        "wins": 2294,
         "avg_forward_return_pct": 0.25,
-        "hit_rate_pct": 42.8,
+        "hit_rate_pct": 42.7,
         "rank": 3
       },
       {
         "strategy": "mean_reversion",
-        "episodes": 5340,
-        "wins": 2287,
+        "episodes": 5373,
+        "wins": 2294,
         "avg_forward_return_pct": 0.25,
-        "hit_rate_pct": 42.8,
+        "hit_rate_pct": 42.7,
         "rank": 4
       },
       {
         "strategy": "breakout",
-        "episodes": 5340,
-        "wins": 2287,
+        "episodes": 5373,
+        "wins": 2294,
         "avg_forward_return_pct": 0.25,
-        "hit_rate_pct": 42.8,
+        "hit_rate_pct": 42.7,
         "rank": 5
       },
       {
         "strategy": "volatility_risk",
-        "episodes": 5340,
-        "wins": 2287,
+        "episodes": 5373,
+        "wins": 2294,
         "avg_forward_return_pct": 0.25,
-        "hit_rate_pct": 42.8,
+        "hit_rate_pct": 42.7,
         "rank": 6
       },
       {
         "strategy": "news_event_risk",
-        "episodes": 515,
-        "wins": 31,
-        "avg_forward_return_pct": 0.07,
-        "hit_rate_pct": 6.0,
+        "episodes": 546,
+        "wins": 42,
+        "avg_forward_return_pct": 0.05,
+        "hit_rate_pct": 7.7,
         "rank": 7
       }
     ],
-    "rated_episodes": 5466,
+    "rated_episodes": 5499,
     "note": "Ranked by average forward return of contributing signals. Indicative only; small sample."
   },
   "threshold_analysis": {
     "table": [
       {
         "threshold": 70,
-        "would_buy_count": 167,
-        "avg_forward_return_pct": -0.27,
-        "hit_rate_pct": 35.9
+        "would_buy_count": 173,
+        "avg_forward_return_pct": -0.24,
+        "hit_rate_pct": 37.6
       },
       {
         "threshold": 75,
-        "would_buy_count": 29,
-        "avg_forward_return_pct": -1.67,
-        "hit_rate_pct": 27.6
+        "would_buy_count": 32,
+        "avg_forward_return_pct": -1.49,
+        "hit_rate_pct": 31.2
       },
       {
         "threshold": 80,
-        "would_buy_count": 1,
-        "avg_forward_return_pct": -6.52,
-        "hit_rate_pct": 0.0
+        "would_buy_count": 3,
+        "avg_forward_return_pct": -1.96,
+        "hit_rate_pct": 33.3
       },
       {
         "threshold": 85,
@@ -943,21 +943,21 @@
       }
     ],
     "best_threshold_observed": 70,
-    "rated_episodes": 5466,
+    "rated_episodes": 5499,
     "auto_tuning": "DISABLED",
     "note": "Descriptive only. The live buy threshold is fixed in config/scoring.yml and is NEVER changed automatically in v1."
   },
   "observation": {
-    "observation_runs": 357,
-    "triggers_detected": 1654,
-    "escalations_created": 1032,
+    "observation_runs": 358,
+    "triggers_detected": 1655,
+    "escalations_created": 1033,
     "paper_actions_from_triggers": 0,
     "blocked_actions_from_triggers": 159,
     "useful_triggers": 159,
     "emails_sent_total": 0,
     "alert_noise_score": 0.85,
-    "avg_triggers_per_run": 4.63,
-    "last_run": "2026-12-02T23:35:17+05:30",
+    "avg_triggers_per_run": 4.62,
+    "last_run": "2026-12-03T10:24:34+05:30",
     "note": "Observation adds value when triggers lead to actions or protective blocks, not just alerts."
   },
   "readiness": {
@@ -979,7 +979,7 @@
       "distinct_days": 98
     },
     "reasons": [
-      "Benchmark outperformance -10.6% (target 0.0%); buy-grade avg fwd return -6.52%."
+      "Benchmark outperformance -10.04% (target 0.0%); buy-grade avg fwd return -1.96%."
     ],
     "live_trading": "DISABLED",
     "note": "Readiness describes evidence maturity only. v1 stays paper-trading regardless of this verdict."

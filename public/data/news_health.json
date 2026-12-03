@@ -1,17 +1,16 @@
 {
   "providers_used": [
-    "gdelt",
     "yfinance"
   ],
   "symbols_assessed": 500,
-  "symbols_with_news": 431,
-  "total_items": 1691,
+  "symbols_with_news": 432,
+  "total_items": 1689,
   "blocked_buys": 3,
   "critical_count": 0,
   "high_count": 3,
   "alerts_this_run": 0,
   "newsapi_enabled": false,
-  "last_run": "2026-12-03T10:23:17+05:30",
-  "checkpoint": "open",
+  "last_run": "2026-12-03T12:44:04+05:30",
+  "checkpoint": "mid",
   "overall": "ELEVATED"
 }

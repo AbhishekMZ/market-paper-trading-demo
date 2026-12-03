@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-03T10:24:34+05:30",
-  "checkpoint": "open",
+  "as_of": "2026-12-03T12:45:22+05:30",
+  "checkpoint": "mid",
   "open_escalations": [
     {
-      "symbol": "UNIONBANK.NS",
-      "severity": "LOW",
+      "symbol": "THELEELA.NS",
+      "severity": "MEDIUM",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -3.0% vs previous close.",
+      "reason": "Moved -5.7% since last observation.",
       "trigger_ids": [
-        "trg_e20d67499b3a"
+        "trg_4486a241a710"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -16,9 +16,9 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_5f0208e9b83e",
-      "created_at": "2026-12-03T10:24:34+05:30",
-      "expires_at": "2026-12-03T10:24:34+05:30"
+      "escalation_id": "esc_5ae98c0df025",
+      "created_at": "2026-12-03T12:45:22+05:30",
+      "expires_at": "2026-12-03T12:45:22+05:30"
     }
   ],
   "actions_taken": [],

@@ -1,5 +1,23 @@
 [
   {
+    "symbol": "THELEELA.NS",
+    "severity": "MEDIUM",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved -5.7% since last observation.",
+    "trigger_ids": [
+      "trg_4486a241a710"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_5ae98c0df025",
+    "created_at": "2026-12-03T12:45:22+05:30",
+    "expires_at": "2026-12-03T12:45:22+05:30"
+  },
+  {
     "symbol": "UNIONBANK.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2576,38 +2594,5 @@
     "escalation_id": "esc_dc38e472f8bc",
     "created_at": "2026-11-09T23:16:56+05:30",
     "expires_at": "2026-11-09T23:16:56+05:30"
-  },
-  {
-    "symbol": "SAREGAMA.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +4.5% since last observation.",
-    "trigger_ids": [
-      "trg_0c7fc7b2d213",
-      "trg_5aac5d1f975e"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "SAREGAMA.NS",
-      "score": 62.2,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 62.2/100 -> WATCH [regime NEUTRAL]. Top: portfolio_fit=80, trend_following=76, relative_strength=67.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_3235bc26ebd9",
-    "created_at": "2026-11-09T19:37:22+05:30",
-    "expires_at": "2026-11-09T19:37:22+05:30"
   }
 ]

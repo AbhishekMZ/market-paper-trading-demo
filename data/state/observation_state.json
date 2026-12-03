@@ -1,11 +1,11 @@
 {
   "symbols": {
     "ITC.NS": {
-      "last_price": 300.95001220703125,
-      "change_pct": -0.8402,
+      "last_price": 298.5,
+      "change_pct": -1.6474,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:23:27+05:30"
+      "updated_at": "2026-12-03T12:44:14+05:30"
     },
     "RELIANCE.NS": {
       "last_price": 1324.199951171875,
@@ -169,11 +169,11 @@
       "updated_at": "2026-11-02T19:02:28+05:30"
     },
     "SONACOMS.NS": {
-      "last_price": 951.0,
-      "change_pct": 1.2618,
+      "last_price": 952.0,
+      "change_pct": 1.3683,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:24:34+05:30"
+      "updated_at": "2026-12-03T12:45:21+05:30"
     },
     "DEEPAKNTR.NS": {
       "last_price": 1788.199951171875,
@@ -624,11 +624,11 @@
       "updated_at": "2026-08-04T18:17:51+05:30"
     },
     "SHYAMMETL.NS": {
-      "last_price": 1362.0,
-      "change_pct": 0.1176,
+      "last_price": 1364.199951171875,
+      "change_pct": 0.2793,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:24:00+05:30"
+      "updated_at": "2026-12-03T12:44:40+05:30"
     },
     "SIEMENS.NS": {
       "last_price": 4019.0,
@@ -680,11 +680,11 @@
       "updated_at": "2026-07-27T16:26:45+05:30"
     },
     "PERSISTENT.NS": {
-      "last_price": 6199.0,
-      "change_pct": -1.4467,
+      "last_price": 6180.0,
+      "change_pct": -1.7488,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:23:52+05:30"
+      "updated_at": "2026-12-03T12:44:40+05:30"
     },
     "HEXT.NS": {
       "last_price": 572.25,
@@ -897,11 +897,11 @@
       "updated_at": "2026-08-03T14:22:40+05:30"
     },
     "ANANDRATHI.NS": {
-      "last_price": 2421.699951171875,
-      "change_pct": -0.8313,
+      "last_price": 2417.800048828125,
+      "change_pct": -0.991,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:24:25+05:30"
+      "updated_at": "2026-12-03T12:45:13+05:30"
     },
     "ASHOKLEY.NS": {
       "last_price": 175.63999938964844,
@@ -1086,18 +1086,18 @@
       "updated_at": "2026-08-26T16:51:24+05:30"
     },
     "UNIONBANK.NS": {
-      "last_price": 209.42999267578125,
-      "change_pct": -2.9743,
+      "last_price": 207.97000122070312,
+      "change_pct": -3.6507,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:24:34+05:30"
+      "updated_at": "2026-12-03T12:45:22+05:30"
     },
     "ETERNAL.NS": {
-      "last_price": 375.5,
-      "change_pct": 0.5086,
+      "last_price": 373.1000061035156,
+      "change_pct": -0.1338,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:24:09+05:30"
+      "updated_at": "2026-12-03T12:44:48+05:30"
     },
     "IRCTC.NS": {
       "last_price": 519.9500122070312,
@@ -1352,11 +1352,11 @@
       "updated_at": "2026-09-03T20:28:15+05:30"
     },
     "THELEELA.NS": {
-      "last_price": 737.0,
-      "change_pct": 3.3806,
+      "last_price": 695.0999755859375,
+      "change_pct": -2.4968,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-02T10:22:09+05:30"
+      "updated_at": "2026-12-03T12:44:56+05:30"
     },
     "CYIENT.NS": {
       "last_price": 1156.699951171875,
@@ -1387,11 +1387,11 @@
       "updated_at": "2026-09-03T20:29:01+05:30"
     },
     "KOTAKBANK.NS": {
-      "last_price": 514.5999755859375,
-      "change_pct": -0.9813,
+      "last_price": 514.2000122070312,
+      "change_pct": -1.0583,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:24:17+05:30"
+      "updated_at": "2026-12-03T12:45:05+05:30"
     },
     "PNBHOUSING.NS": {
       "last_price": 1165.4000244140625,
@@ -1429,11 +1429,11 @@
       "updated_at": "2026-10-22T15:25:34+05:30"
     },
     "REDINGTON.NS": {
-      "last_price": 319.45001220703125,
-      "change_pct": 1.6062,
+      "last_price": 316.25,
+      "change_pct": 0.5884,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:23:27+05:30"
+      "updated_at": "2026-12-03T12:44:15+05:30"
     },
     "SAPPHIRE.NS": {
       "last_price": 242.33999633789062,
@@ -1674,11 +1674,11 @@
       "updated_at": "2026-09-04T15:31:53+05:30"
     },
     "WELSPUNLIV.NS": {
-      "last_price": 289.70001220703125,
-      "change_pct": 0.329,
+      "last_price": 290.8500061035156,
+      "change_pct": 0.7273,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:23:27+05:30"
+      "updated_at": "2026-12-03T12:44:14+05:30"
     },
     "BEML.NS": {
       "last_price": 2013.300048828125,
@@ -1814,11 +1814,11 @@
       "updated_at": "2026-09-22T20:44:37+05:30"
     },
     "GESHIP.NS": {
-      "last_price": 1646.800048828125,
-      "change_pct": -0.9265,
+      "last_price": 1652.4000244140625,
+      "change_pct": -0.5896,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:23:52+05:30"
+      "updated_at": "2026-12-03T12:44:39+05:30"
     },
     "TATACOMM.NS": {
       "last_price": 1799.300048828125,
@@ -1849,11 +1849,11 @@
       "updated_at": "2026-09-25T21:17:48+05:30"
     },
     "FINCABLES.NS": {
-      "last_price": 1231.699951171875,
-      "change_pct": 1.2578,
+      "last_price": 1197.5999755859375,
+      "change_pct": -1.5455,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:23:35+05:30"
+      "updated_at": "2026-12-03T12:44:23+05:30"
     },
     "EMMVEE.NS": {
       "last_price": 339.75,
@@ -1933,11 +1933,11 @@
       "updated_at": "2026-09-21T16:36:37+05:30"
     },
     "ABDL.NS": {
-      "last_price": 890.5,
-      "change_pct": 2.0981,
+      "last_price": 890.2999877929688,
+      "change_pct": 2.0752,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:24:34+05:30"
+      "updated_at": "2026-12-03T12:45:21+05:30"
     },
     "HDBFS.NS": {
       "last_price": 678.0,
@@ -2185,11 +2185,11 @@
       "updated_at": "2026-10-06T17:59:46+05:30"
     },
     "COFORGE.NS": {
-      "last_price": 2066.5,
-      "change_pct": 0.1697,
+      "last_price": 2072.300048828125,
+      "change_pct": 0.4508,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-03T10:23:44+05:30"
+      "updated_at": "2026-12-03T12:44:31+05:30"
     },
     "FSL.NS": {
       "last_price": 273.1499938964844,
@@ -2241,6 +2241,6 @@
       "updated_at": "2026-11-02T22:53:14+05:30"
     }
   },
-  "last_observation_at": "2026-12-03T10:24:34+05:30",
+  "last_observation_at": "2026-12-03T12:45:22+05:30",
   "last_regime": "RISK_ON"
 }
