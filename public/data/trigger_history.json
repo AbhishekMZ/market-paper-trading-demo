@@ -1,5 +1,26 @@
 [
   {
+    "symbol": "THELEELA.NS",
+    "trigger_type": "GAP_MOVE",
+    "severity": "LOW",
+    "reason": "Gap -4.3% vs previous close.",
+    "company_name": "Leela Palaces Hotels & Resorts Ltd.",
+    "status": "DETECTED",
+    "source": "observation",
+    "price_at_detection": 686.9500122070312,
+    "previous_price": null,
+    "change_pct": -4.2512,
+    "market_regime": "RISK_ON",
+    "news_event_ids": [],
+    "data_quality_flags": [],
+    "recommended_next_step": "Watch the down gap.",
+    "requires_focused_analysis": false,
+    "blocks_action": false,
+    "created_escalation_id": "esc_576964c4d615",
+    "trigger_id": "trg_555d5eeb4abf",
+    "detected_at": "2026-12-03T14:50:35+05:30"
+  },
+  {
     "symbol": "UNIONBANK.NS",
     "trigger_type": "GAP_MOVE",
     "severity": "LOW",
@@ -6277,26 +6298,5 @@
     "created_escalation_id": "esc_647c8ce11200",
     "trigger_id": "trg_52c7ad7918da",
     "detected_at": "2026-10-27T16:36:04+05:30"
-  },
-  {
-    "symbol": "LAURUSLABS.NS",
-    "trigger_type": "GAP_MOVE",
-    "severity": "LOW",
-    "reason": "Gap +4.0% vs previous close.",
-    "company_name": "Laurus Labs Ltd.",
-    "status": "DETECTED",
-    "source": "observation",
-    "price_at_detection": 2142.0,
-    "previous_price": null,
-    "change_pct": 4.0361,
-    "market_regime": "NEUTRAL",
-    "news_event_ids": [],
-    "data_quality_flags": [],
-    "recommended_next_step": "",
-    "requires_focused_analysis": false,
-    "blocks_action": false,
-    "created_escalation_id": "esc_6be6462ad1ea",
-    "trigger_id": "trg_7ec28dc381e7",
-    "detected_at": "2026-10-27T16:36:03+05:30"
   }
 ]

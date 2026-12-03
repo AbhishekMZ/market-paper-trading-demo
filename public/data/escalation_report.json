@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-03T12:45:22+05:30",
-  "checkpoint": "mid",
+  "as_of": "2026-12-03T14:51:17+05:30",
+  "checkpoint": "close",
   "open_escalations": [
     {
       "symbol": "THELEELA.NS",
-      "severity": "MEDIUM",
+      "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Moved -5.7% since last observation.",
+      "reason": "Gap -4.3% vs previous close.",
       "trigger_ids": [
-        "trg_4486a241a710"
+        "trg_555d5eeb4abf"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -16,9 +16,9 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_5ae98c0df025",
-      "created_at": "2026-12-03T12:45:22+05:30",
-      "expires_at": "2026-12-03T12:45:22+05:30"
+      "escalation_id": "esc_576964c4d615",
+      "created_at": "2026-12-03T14:51:17+05:30",
+      "expires_at": "2026-12-03T14:51:17+05:30"
     }
   ],
   "actions_taken": [],

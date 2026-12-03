@@ -1,5 +1,14 @@
 [
   {
+    "ts": "2026-12-03T12:45:22+05:30",
+    "event": "OBSERVATION_RUN",
+    "checkpoint": "mid",
+    "triggers": 2,
+    "escalations": 1,
+    "actions": 0,
+    "blocked": 0
+  },
+  {
     "ts": "2026-12-03T12:44:04+05:30",
     "event": "SIGNAL_EVALUATED",
     "symbol": "THERMAX.NS",
@@ -14529,33 +14538,6 @@
     "broker_adapter": "paper",
     "execution_mode": "paper",
     "estimated_costs": 29.48,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-03T12:44:04+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "ABDL.NS",
-    "market_regime": "RISK_ON",
-    "final_recommendation": "WATCH",
-    "final_score": 88.4,
-    "strategy_contributions": {
-      "trend_following": 100.0,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 99.8,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "WATCH",
-    "reason": "Final 88.4/100 -> WATCH [regime RISK_ON]. Top: trend_following=100, relative_strength=100, volatility_risk=100. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 34.53,
     "warnings": [],
     "conflicts": []
   }

@@ -1,37 +1,5 @@
 [
   {
-    "symbol": "WELSPUNLIV.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +4.5% vs previous close.",
-    "trigger_ids": [
-      "trg_fa93b717cc7d"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "WELSPUNLIV.NS",
-      "score": 67.8,
-      "label": "WATCH",
-      "previous_label": null,
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 67.8/100 -> WATCH [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['volatility_risk', 'portfolio_fit'] negative.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_dc38e472f8bc",
-    "created_at": "2026-11-09T23:16:56+05:30",
-    "expires_at": "2026-11-09T23:16:56+05:30"
-  },
-  {
     "symbol": "FINCABLES.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2594,5 +2562,23 @@
     "escalation_id": "esc_5ae98c0df025",
     "created_at": "2026-12-03T12:45:22+05:30",
     "expires_at": "2026-12-03T12:45:22+05:30"
+  },
+  {
+    "symbol": "THELEELA.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -4.3% vs previous close.",
+    "trigger_ids": [
+      "trg_555d5eeb4abf"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_576964c4d615",
+    "created_at": "2026-12-03T14:51:17+05:30",
+    "expires_at": "2026-12-03T14:51:17+05:30"
   }
 ]
