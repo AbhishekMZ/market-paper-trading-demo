@@ -1,27 +1,6 @@
 [
   {
     "symbol": "ITC.NS",
-    "trigger_type": "LARGE_MOVE",
-    "severity": "MEDIUM",
-    "reason": "Moved +3.1% since last observation.",
-    "company_name": "ITC.NS",
-    "status": "DETECTED",
-    "source": "observation",
-    "price_at_detection": 266.0,
-    "previous_price": null,
-    "change_pct": 3.14,
-    "market_regime": "NEUTRAL",
-    "news_event_ids": [],
-    "data_quality_flags": [],
-    "recommended_next_step": "",
-    "requires_focused_analysis": false,
-    "blocks_action": false,
-    "created_escalation_id": "esc_169cbcd88214",
-    "trigger_id": "trg_98e42905b04d",
-    "detected_at": "2026-10-13T01:44:53+05:30"
-  },
-  {
-    "symbol": "ITC.NS",
     "trigger_type": "GAP_MOVE",
     "severity": "LOW",
     "reason": "Gap +4.3% vs previous close.",
@@ -10498,5 +10477,26 @@
     "created_escalation_id": null,
     "trigger_id": "trg_e2953c6af0ae",
     "detected_at": "2026-12-02T23:35:17+05:30"
+  },
+  {
+    "symbol": "UNIONBANK.NS",
+    "trigger_type": "GAP_MOVE",
+    "severity": "LOW",
+    "reason": "Gap -3.0% vs previous close.",
+    "company_name": "Union Bank of India",
+    "status": "DETECTED",
+    "source": "observation",
+    "price_at_detection": 209.42999267578125,
+    "previous_price": null,
+    "change_pct": -2.9743,
+    "market_regime": "RISK_ON",
+    "news_event_ids": [],
+    "data_quality_flags": [],
+    "recommended_next_step": "Watch the down gap.",
+    "requires_focused_analysis": false,
+    "blocks_action": false,
+    "created_escalation_id": "esc_5f0208e9b83e",
+    "trigger_id": "trg_e20d67499b3a",
+    "detected_at": "2026-12-03T10:24:34+05:30"
   }
 ]

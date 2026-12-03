@@ -1,6 +1,27 @@
 [
   {
     "symbol": "UNIONBANK.NS",
+    "trigger_type": "GAP_MOVE",
+    "severity": "LOW",
+    "reason": "Gap -3.0% vs previous close.",
+    "company_name": "Union Bank of India",
+    "status": "DETECTED",
+    "source": "observation",
+    "price_at_detection": 209.42999267578125,
+    "previous_price": null,
+    "change_pct": -2.9743,
+    "market_regime": "RISK_ON",
+    "news_event_ids": [],
+    "data_quality_flags": [],
+    "recommended_next_step": "Watch the down gap.",
+    "requires_focused_analysis": false,
+    "blocks_action": false,
+    "created_escalation_id": "esc_5f0208e9b83e",
+    "trigger_id": "trg_e20d67499b3a",
+    "detected_at": "2026-12-03T10:24:34+05:30"
+  },
+  {
+    "symbol": "UNIONBANK.NS",
     "trigger_type": "LARGE_MOVE",
     "severity": "HIGH",
     "reason": "Moved +13.3% since last observation.",
@@ -6277,26 +6298,5 @@
     "created_escalation_id": "esc_a5121d5b9524",
     "trigger_id": "trg_79afc9391af8",
     "detected_at": "2026-10-26T22:52:53+05:30"
-  },
-  {
-    "symbol": "COHANCE.NS",
-    "trigger_type": "GAP_MOVE",
-    "severity": "LOW",
-    "reason": "Gap +3.0% vs previous close.",
-    "company_name": "Cohance Lifesciences Ltd.",
-    "status": "DETECTED",
-    "source": "observation",
-    "price_at_detection": 463.54998779296875,
-    "previous_price": null,
-    "change_pct": 3.0455,
-    "market_regime": "NEUTRAL",
-    "news_event_ids": [],
-    "data_quality_flags": [],
-    "recommended_next_step": "",
-    "requires_focused_analysis": false,
-    "blocks_action": false,
-    "created_escalation_id": "esc_21fe879e92f3",
-    "trigger_id": "trg_28b874939a3a",
-    "detected_at": "2026-10-26T22:52:52+05:30"
   }
 ]
