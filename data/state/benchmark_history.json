@@ -2326,5 +2326,13 @@
     "nifty_close": 25636.349609375,
     "portfolio_total": 8982.15,
     "starting_capital": 10000.0
+  },
+  {
+    "date": "2026-12-03",
+    "ts": "2026-12-03T18:08:54+05:30",
+    "checkpoint": "close",
+    "nifty_close": 25648.5,
+    "portfolio_total": 8982.15,
+    "starting_capital": 10000.0
   }
 ]
