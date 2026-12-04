@@ -1,5 +1,77 @@
 [
   {
+    "symbol": "CPPLUS.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.1% vs previous close.",
+    "trigger_ids": [
+      "trg_0c57a6fa63dc"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_a0e3d8662d17",
+    "created_at": "2026-12-04T20:56:29+05:30",
+    "expires_at": "2026-12-04T20:56:29+05:30"
+  },
+  {
+    "symbol": "TRENT.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -2.6% vs previous close.",
+    "trigger_ids": [
+      "trg_7a1573943d3d"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_dfab07fc258b",
+    "created_at": "2026-12-04T20:56:29+05:30",
+    "expires_at": "2026-12-04T20:56:29+05:30"
+  },
+  {
+    "symbol": "FINCABLES.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -2.8% vs previous close.",
+    "trigger_ids": [
+      "trg_94acdd5d1888"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_84edf52e95cb",
+    "created_at": "2026-12-04T20:56:29+05:30",
+    "expires_at": "2026-12-04T20:56:29+05:30"
+  },
+  {
+    "symbol": "REDINGTON.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -2.5% vs previous close.",
+    "trigger_ids": [
+      "trg_bc4b3fb417d9"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_43c6e0e6c69e",
+    "created_at": "2026-12-04T20:56:29+05:30",
+    "expires_at": "2026-12-04T20:56:29+05:30"
+  },
+  {
     "symbol": "PTCIL.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2439,120 +2511,5 @@
     "escalation_id": "esc_a9c0bb348806",
     "created_at": "2026-11-12T19:25:15+05:30",
     "expires_at": "2026-11-12T19:25:15+05:30"
-  },
-  {
-    "symbol": "REDINGTON.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +5.0% vs previous close.",
-    "trigger_ids": [
-      "trg_1d38c1f3c3ac"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "REDINGTON.NS",
-      "score": 44.5,
-      "label": "DO_NOT_BUY",
-      "previous_label": null,
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 44.5/100 -> DO_NOT_BUY [regime NEUTRAL]. Top: news_event_risk=65, mean_reversion=52, relative_strength=49. Disagreement: ['news_event_risk'] positive vs ['trend_following', 'volatility_risk', 'portfolio_fit'] negative.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: DO_NOT_BUY — not a buy.",
-    "escalation_id": "esc_87882eb021e0",
-    "created_at": "2026-11-11T21:03:27+05:30",
-    "expires_at": "2026-11-11T21:03:27+05:30"
-  },
-  {
-    "symbol": "SAREGAMA.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -2.8% vs previous close.",
-    "trigger_ids": [
-      "trg_18cea626e5c9"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_24a24338f7fe",
-    "created_at": "2026-11-11T18:37:30+05:30",
-    "expires_at": "2026-11-11T18:37:30+05:30"
-  },
-  {
-    "symbol": "REDINGTON.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +5.0% since last observation.",
-    "trigger_ids": [
-      "trg_e90e841305d1",
-      "trg_4d99976d80b9"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "REDINGTON.NS",
-      "score": 44.5,
-      "label": "DO_NOT_BUY",
-      "previous_label": null,
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 44.5/100 -> DO_NOT_BUY [regime NEUTRAL]. Top: news_event_risk=65, mean_reversion=52, relative_strength=49. Disagreement: ['news_event_risk'] positive vs ['trend_following', 'volatility_risk', 'portfolio_fit'] negative.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: DO_NOT_BUY — not a buy.",
-    "escalation_id": "esc_2773f62f1ba6",
-    "created_at": "2026-11-11T18:37:30+05:30",
-    "expires_at": "2026-11-11T18:37:30+05:30"
-  },
-  {
-    "symbol": "GLAND.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +4.2% vs previous close.",
-    "trigger_ids": [
-      "trg_744a7793a272"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "GLAND.NS",
-      "score": 65.8,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 65.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_ee04be59f0de",
-    "created_at": "2026-11-10T21:16:10+05:30",
-    "expires_at": "2026-11-10T21:16:10+05:30"
   }
 ]

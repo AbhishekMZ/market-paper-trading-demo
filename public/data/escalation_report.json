@@ -1,33 +1,14 @@
 {
-  "as_of": "2026-12-04T11:52:09+05:30",
-  "checkpoint": "open",
+  "as_of": "2026-12-04T20:56:29+05:30",
+  "checkpoint": "close",
   "open_escalations": [
-    {
-      "symbol": "TRENT.NS",
-      "severity": "MEDIUM",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved -3.1% since last observation.",
-      "trigger_ids": [
-        "trg_ee44cbc40542",
-        "trg_835d6c0eb2a3"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_02684e8b229e",
-      "created_at": "2026-12-04T11:52:09+05:30",
-      "expires_at": "2026-12-04T11:52:09+05:30"
-    },
     {
       "symbol": "REDINGTON.NS",
       "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -2.6% vs previous close.",
+      "reason": "Gap -2.5% vs previous close.",
       "trigger_ids": [
-        "trg_6c81d09d6364"
+        "trg_bc4b3fb417d9"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -35,35 +16,17 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_605f784a9d4d",
-      "created_at": "2026-12-04T11:52:09+05:30",
-      "expires_at": "2026-12-04T11:52:09+05:30"
+      "escalation_id": "esc_43c6e0e6c69e",
+      "created_at": "2026-12-04T20:56:29+05:30",
+      "expires_at": "2026-12-04T20:56:29+05:30"
     },
     {
       "symbol": "FINCABLES.NS",
       "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -3.7% vs previous close.",
-      "trigger_ids": [
-        "trg_917ec434918c"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_8f3351c4b13f",
-      "created_at": "2026-12-04T11:52:09+05:30",
-      "expires_at": "2026-12-04T11:52:09+05:30"
-    },
-    {
-      "symbol": "ABDL.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
       "reason": "Gap -2.8% vs previous close.",
       "trigger_ids": [
-        "trg_568b34c9de13"
+        "trg_94acdd5d1888"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -71,41 +34,45 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_b76fb692892f",
-      "created_at": "2026-12-04T11:52:09+05:30",
-      "expires_at": "2026-12-04T11:52:09+05:30"
+      "escalation_id": "esc_84edf52e95cb",
+      "created_at": "2026-12-04T20:56:29+05:30",
+      "expires_at": "2026-12-04T20:56:29+05:30"
     },
     {
-      "symbol": "PTCIL.NS",
+      "symbol": "TRENT.NS",
       "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Gap +3.5% vs previous close.",
+      "reason": "Gap -2.6% vs previous close.",
       "trigger_ids": [
-        "trg_3fc545ff5eab"
+        "trg_7a1573943d3d"
       ],
       "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "PTCIL.NS",
-        "score": 78.8,
-        "label": "WATCH",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "RISK_ON",
-        "reason": "Final 78.8/100 -> WATCH [regime RISK_ON]. Top: trend_following=100, relative_strength=99, volatility_risk=72. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-        "strengthened": true
-      },
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
       "manual_review_required": false,
       "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_d08dd4590148",
-      "created_at": "2026-12-04T11:52:09+05:30",
-      "expires_at": "2026-12-04T11:52:09+05:30"
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_dfab07fc258b",
+      "created_at": "2026-12-04T20:56:29+05:30",
+      "expires_at": "2026-12-04T20:56:29+05:30"
+    },
+    {
+      "symbol": "CPPLUS.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -3.1% vs previous close.",
+      "trigger_ids": [
+        "trg_0c57a6fa63dc"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_a0e3d8662d17",
+      "created_at": "2026-12-04T20:56:29+05:30",
+      "expires_at": "2026-12-04T20:56:29+05:30"
     }
   ],
   "actions_taken": [],
