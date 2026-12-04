@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T18:08:53+05:30",
+  "as_of": "2026-12-04T11:50:52+05:30",
   "portfolio_max_drawdown_pct": -13.49,
   "total_signals": 2000,
   "total_paper_trades": 10,
@@ -13,8 +13,8 @@
       "average_gain": 0.0,
       "average_loss": 0.0,
       "false_positive_count": 0,
-      "avoided_bad_trade_count": 820,
-      "average_score_contribution": 47.6,
+      "avoided_bad_trade_count": 829,
+      "average_score_contribution": 47.5,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
     },
@@ -27,8 +27,8 @@
       "average_gain": 0.0,
       "average_loss": 0.0,
       "false_positive_count": 0,
-      "avoided_bad_trade_count": 1394,
-      "average_score_contribution": 24.4,
+      "avoided_bad_trade_count": 1413,
+      "average_score_contribution": 24.1,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
     },
@@ -41,7 +41,7 @@
       "average_gain": 0.0,
       "average_loss": 0.0,
       "false_positive_count": 0,
-      "avoided_bad_trade_count": 1036,
+      "avoided_bad_trade_count": 1038,
       "average_score_contribution": 46.1,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
@@ -61,7 +61,7 @@
       "notes": "No paper trades yet attributed; acting mainly as a filter."
     },
     "news_event_risk": {
-      "signals_generated": 1726,
+      "signals_generated": 1727,
       "paper_trades_triggered": 0,
       "wins": 0,
       "losses": 0,
@@ -83,8 +83,8 @@
       "average_gain": 0.0,
       "average_loss": 0.0,
       "false_positive_count": 0,
-      "avoided_bad_trade_count": 696,
-      "average_score_contribution": 44.2,
+      "avoided_bad_trade_count": 689,
+      "average_score_contribution": 45.0,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
     },
