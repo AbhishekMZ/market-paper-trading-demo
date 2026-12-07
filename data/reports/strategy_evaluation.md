@@ -1,6 +1,6 @@
 # Strategy Evaluation
 
-_As of 2026-12-05T00:36:28+05:30_
+_As of 2026-12-07T21:49:14+05:30_
 
 - Total signals: **2000**
 - Total paper trades: **10**
@@ -11,9 +11,9 @@ _As of 2026-12-05T00:36:28+05:30_
 | Strategy | Signals | Trades | Wins | Losses | Win% | Avg Gain | Avg Loss | Avoided Bad | Avg Score | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
 | breakout | 1980 | 0 | 0 | 0 | 0.0 | 0.0 | 0.0 | 0 | 50.1 | No paper trades yet attributed; acting mainly as a filter. |
-| mean_reversion | 1980 | 0 | 0 | 0 | 0.0 | 0.0 | 0.0 | 1044 | 46.2 | No paper trades yet attributed; acting mainly as a filter. |
-| news_event_risk | 1727 | 0 | 0 | 0 | 0.0 | 0.0 | 0.0 | 8 | 65.0 | No paper trades yet attributed; acting mainly as a filter. |
-| portfolio_fit | 2000 | 0 | 0 | 0 | 0.0 | 0.0 | 0.0 | 67 | 77.1 | No paper trades yet attributed; acting mainly as a filter. |
-| relative_strength | 1980 | 0 | 0 | 0 | 0.0 | 0.0 | 0.0 | 1447 | 23.5 | No paper trades yet attributed; acting mainly as a filter. |
-| trend_following | 1980 | 0 | 0 | 0 | 0.0 | 0.0 | 0.0 | 847 | 47.3 | No paper trades yet attributed; acting mainly as a filter. |
-| volatility_risk | 1980 | 0 | 0 | 0 | 0.0 | 0.0 | 0.0 | 677 | 46.4 | No paper trades yet attributed; acting mainly as a filter. |
+| mean_reversion | 1980 | 0 | 0 | 0 | 0.0 | 0.0 | 0.0 | 1046 | 46.1 | No paper trades yet attributed; acting mainly as a filter. |
+| news_event_risk | 1727 | 0 | 0 | 0 | 0.0 | 0.0 | 0.0 | 9 | 65.0 | No paper trades yet attributed; acting mainly as a filter. |
+| portfolio_fit | 2000 | 0 | 0 | 0 | 0.0 | 0.0 | 0.0 | 68 | 77.1 | No paper trades yet attributed; acting mainly as a filter. |
+| relative_strength | 1980 | 0 | 0 | 0 | 0.0 | 0.0 | 0.0 | 1470 | 23.2 | No paper trades yet attributed; acting mainly as a filter. |
+| trend_following | 1980 | 0 | 0 | 0 | 0.0 | 0.0 | 0.0 | 845 | 47.6 | No paper trades yet attributed; acting mainly as a filter. |
+| volatility_risk | 1980 | 0 | 0 | 0 | 0.0 | 0.0 | 0.0 | 639 | 48.2 | No paper trades yet attributed; acting mainly as a filter. |
