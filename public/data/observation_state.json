@@ -5,7 +5,7 @@
       "change_pct": 1.0535,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:54:48+05:30"
+      "updated_at": "2026-12-08T02:27:12+05:30"
     },
     "RELIANCE.NS": {
       "last_price": 1324.199951171875,
@@ -173,7 +173,7 @@
       "change_pct": -1.0836,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:55:48+05:30"
+      "updated_at": "2026-12-08T02:29:09+05:30"
     },
     "DEEPAKNTR.NS": {
       "last_price": 1788.199951171875,
@@ -1111,7 +1111,7 @@
       "change_pct": 0.8028,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:55:31+05:30"
+      "updated_at": "2026-12-08T02:28:28+05:30"
     },
     "AARTIIND.NS": {
       "last_price": 536.5499877929688,
@@ -1181,7 +1181,7 @@
       "change_pct": -1.5672,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:55:30+05:30"
+      "updated_at": "2026-12-08T02:28:19+05:30"
     },
     "INDIANB.NS": {
       "last_price": 898.75,
@@ -1272,7 +1272,7 @@
       "change_pct": -0.962,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:55:48+05:30"
+      "updated_at": "2026-12-08T02:29:00+05:30"
     },
     "JUBLFOOD.NS": {
       "last_price": 511.5,
@@ -1356,7 +1356,7 @@
       "change_pct": 0.087,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:55:57+05:30"
+      "updated_at": "2026-12-08T02:29:18+05:30"
     },
     "CYIENT.NS": {
       "last_price": 1156.699951171875,
@@ -1433,7 +1433,7 @@
       "change_pct": -2.5141,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:54:48+05:30"
+      "updated_at": "2026-12-08T02:27:32+05:30"
     },
     "SAPPHIRE.NS": {
       "last_price": 242.33999633789062,
@@ -1482,7 +1482,7 @@
       "change_pct": -0.4785,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:55:22+05:30"
+      "updated_at": "2026-12-08T02:28:10+05:30"
     },
     "ENGINERSIN.NS": {
       "last_price": 289.5,
@@ -1503,7 +1503,7 @@
       "change_pct": -0.5849,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:55:57+05:30"
+      "updated_at": "2026-12-08T02:29:28+05:30"
     },
     "JSWINFRA.NS": {
       "last_price": 333.75,
@@ -1678,7 +1678,7 @@
       "change_pct": -2.4566,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:54:48+05:30"
+      "updated_at": "2026-12-08T02:27:21+05:30"
     },
     "BEML.NS": {
       "last_price": 2013.300048828125,
@@ -1853,7 +1853,7 @@
       "change_pct": -2.8302,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:54:57+05:30"
+      "updated_at": "2026-12-08T02:27:40+05:30"
     },
     "EMMVEE.NS": {
       "last_price": 339.75,
@@ -1937,7 +1937,7 @@
       "change_pct": -2.4496,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:55:05+05:30"
+      "updated_at": "2026-12-08T02:27:51+05:30"
     },
     "HDBFS.NS": {
       "last_price": 678.0,
@@ -2000,7 +2000,7 @@
       "change_pct": -1.5231,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:55:40+05:30"
+      "updated_at": "2026-12-08T02:28:49+05:30"
     },
     "PHOENIXLTD.NS": {
       "last_price": 1993.199951171875,
@@ -2245,16 +2245,16 @@
       "change_pct": -0.2411,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:55:13+05:30"
+      "updated_at": "2026-12-08T02:28:02+05:30"
     },
     "TRENT.NS": {
       "last_price": 3354.300048828125,
       "change_pct": -2.6328,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-08T00:55:31+05:30"
+      "updated_at": "2026-12-08T02:28:40+05:30"
     }
   },
-  "last_observation_at": "2026-12-08T00:55:57+05:30",
+  "last_observation_at": "2026-12-08T02:29:28+05:30",
   "last_regime": "RISK_ON"
 }

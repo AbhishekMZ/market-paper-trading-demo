@@ -1,101 +1,14 @@
 {
-  "as_of": "2026-12-08T00:55:57+05:30",
-  "checkpoint": "close",
+  "as_of": "2026-12-08T02:29:28+05:30",
+  "checkpoint": "open",
   "open_escalations": [
     {
       "symbol": "REDINGTON.NS",
-      "severity": "MEDIUM",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved -4.5% since last observation.",
-      "trigger_ids": [
-        "trg_92e730ba21de",
-        "trg_7248f3472f83"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_134e2822c321",
-      "created_at": "2026-12-08T00:55:57+05:30",
-      "expires_at": "2026-12-08T00:55:57+05:30"
-    },
-    {
-      "symbol": "ACUTAAS.NS",
-      "severity": "MEDIUM",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved -3.6% since last observation.",
-      "trigger_ids": [
-        "trg_4212c622ea80"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_900625622814",
-      "created_at": "2026-12-08T00:55:57+05:30",
-      "expires_at": "2026-12-08T00:55:57+05:30"
-    },
-    {
-      "symbol": "PTCIL.NS",
-      "severity": "MEDIUM",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +3.8% since last observation.",
-      "trigger_ids": [
-        "trg_494622a1f424"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "PTCIL.NS",
-        "score": 69.6,
-        "label": "WATCH",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "RISK_ON",
-        "reason": "Final 69.6/100 -> WATCH [regime RISK_ON]. Top: trend_following=98, volatility_risk=74, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.",
-        "strengthened": true
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_67d411646dad",
-      "created_at": "2026-12-08T00:55:57+05:30",
-      "expires_at": "2026-12-08T00:55:57+05:30"
-    },
-    {
-      "symbol": "DRREDDY.NS",
-      "severity": "MEDIUM",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved -3.7% since last observation.",
-      "trigger_ids": [
-        "trg_8bab545e851c"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_fc0f4f3acc75",
-      "created_at": "2026-12-08T00:55:57+05:30",
-      "expires_at": "2026-12-08T00:55:57+05:30"
-    },
-    {
-      "symbol": "FINCABLES.NS",
       "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -2.8% vs previous close.",
+      "reason": "Gap -2.5% vs previous close.",
       "trigger_ids": [
-        "trg_d25f028ec4a5"
+        "trg_2eb4d21208ab"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -103,9 +16,27 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_cf82f33a6204",
-      "created_at": "2026-12-08T00:55:57+05:30",
-      "expires_at": "2026-12-08T00:55:57+05:30"
+      "escalation_id": "esc_0af561f6717e",
+      "created_at": "2026-12-08T02:29:28+05:30",
+      "expires_at": "2026-12-08T02:29:28+05:30"
+    },
+    {
+      "symbol": "TRENT.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -2.6% vs previous close.",
+      "trigger_ids": [
+        "trg_c7e2e4ee635a"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_b8a87028def6",
+      "created_at": "2026-12-08T02:29:28+05:30",
+      "expires_at": "2026-12-08T02:29:28+05:30"
     }
   ],
   "actions_taken": [],

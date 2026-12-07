@@ -1,7 +1,7 @@
 # Escalation Report
 
-_As of 2026-12-08T00:55:57+05:30_
+_As of 2026-12-08T02:29:28+05:30_
 
-- Open escalations: 5
+- Open escalations: 2
 - Paper actions: 0
 - Blocked actions: 0
