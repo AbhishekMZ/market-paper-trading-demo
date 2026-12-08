@@ -1,5 +1,25 @@
 [
   {
+    "ts": "2026-12-09T00:17:10+05:30",
+    "event": "OBSERVATION_RUN",
+    "checkpoint": "close",
+    "triggers": 6,
+    "escalations": 3,
+    "actions": 0,
+    "blocked": 0
+  },
+  {
+    "ts": "2026-12-09T00:15:38+05:30",
+    "event": "EMAIL",
+    "details": {
+      "daily": {
+        "sent": false,
+        "reason": "Email disabled or credentials/recipient missing.",
+        "recipient": "sahabhi115@gmail.com"
+      }
+    }
+  },
+  {
     "ts": "2026-12-09T00:15:35+05:30",
     "event": "SIGNAL_EVALUATED",
     "symbol": "RRKABEL.NS",
@@ -14494,60 +14514,6 @@
     "broker_adapter": "paper",
     "execution_mode": "paper",
     "estimated_costs": 35.01,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-09T00:15:35+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "ACUTAAS.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "WATCH",
-    "final_score": 79.2,
-    "strategy_contributions": {
-      "trend_following": 89.8,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 92.4,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "WATCH",
-    "reason": "Final 79.2/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=92, trend_following=90. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 30.26,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-09T00:15:35+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "ABDL.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "WATCH",
-    "final_score": 81.7,
-    "strategy_contributions": {
-      "trend_following": 100.0,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 97.3,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "WATCH",
-    "reason": "Final 81.7/100 -> WATCH [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, volatility_risk=97. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 33.42,
     "warnings": [],
     "conflicts": []
   }
