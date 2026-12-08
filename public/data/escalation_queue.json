@@ -1,5 +1,37 @@
 [
   {
+    "symbol": "ACUTAAS.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +3.8% vs previous close.",
+    "trigger_ids": [
+      "trg_84e4eca4823d"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "ACUTAAS.NS",
+      "score": 78.0,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 78.0/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, volatility_risk=82. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_a11b37928409",
+    "created_at": "2026-12-09T04:06:15+05:30",
+    "expires_at": "2026-12-09T04:06:15+05:30"
+  },
+  {
     "symbol": "REDINGTON.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2513,38 +2545,6 @@
     "email_sent": false,
     "final_decision": "Logged for observation.",
     "escalation_id": "esc_a1741169cd8f",
-    "created_at": "2026-11-20T19:35:08+05:30",
-    "expires_at": "2026-11-20T19:35:08+05:30"
-  },
-  {
-    "symbol": "KOTAKBANK.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +2.5% vs previous close.",
-    "trigger_ids": [
-      "trg_8567444a06f6"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "KOTAKBANK.NS",
-      "score": 70.6,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 70.6/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=89, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative. Strategy conflict kept as BUY: trend and relative strength both agree. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_f7e0dc1034aa",
     "created_at": "2026-11-20T19:35:08+05:30",
     "expires_at": "2026-11-20T19:35:08+05:30"
   }
