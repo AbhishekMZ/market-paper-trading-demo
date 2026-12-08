@@ -1,5 +1,139 @@
 [
   {
+    "symbol": "GESHIP.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.9% vs previous close.",
+    "trigger_ids": [
+      "trg_354918ca6119"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_423d3c97300a",
+    "created_at": "2026-12-08T22:10:25+05:30",
+    "expires_at": "2026-12-08T22:10:25+05:30"
+  },
+  {
+    "symbol": "REDINGTON.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.1% vs previous close.",
+    "trigger_ids": [
+      "trg_f4217ed9346c"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_a0f125101a53",
+    "created_at": "2026-12-08T22:10:25+05:30",
+    "expires_at": "2026-12-08T22:10:25+05:30"
+  },
+  {
+    "symbol": "ATHERENERG.NS",
+    "severity": "MEDIUM",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +4.4% since last observation.",
+    "trigger_ids": [
+      "trg_7a48ec3e072e",
+      "trg_517a17221770"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "ATHERENERG.NS",
+      "score": 76.1,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 76.1/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_189a852d21cc",
+    "created_at": "2026-12-08T22:10:25+05:30",
+    "expires_at": "2026-12-08T22:10:25+05:30"
+  },
+  {
+    "symbol": "GROWW.NS",
+    "severity": "HIGH",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +18.2% since last observation.",
+    "trigger_ids": [
+      "trg_25a953063d94"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "GROWW.NS",
+      "score": 78.3,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 78.3/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, volatility_risk=85. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_a3dbbb45c25d",
+    "created_at": "2026-12-08T22:10:25+05:30",
+    "expires_at": "2026-12-08T22:10:25+05:30"
+  },
+  {
+    "symbol": "ASAHIINDIA.NS",
+    "severity": "HIGH",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +6.4% since last observation.",
+    "trigger_ids": [
+      "trg_1a094d6cbb0a",
+      "trg_e8b7a10b04a9"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "ASAHIINDIA.NS",
+      "score": 75.6,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 75.6/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_e0eb7d0776ca",
+    "created_at": "2026-12-08T22:10:25+05:30",
+    "expires_at": "2026-12-08T22:10:25+05:30"
+  },
+  {
     "symbol": "TRENT.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2385,97 +2519,5 @@
     "escalation_id": "esc_136c477eeeac",
     "created_at": "2026-11-18T22:12:20+05:30",
     "expires_at": "2026-11-18T22:12:20+05:30"
-  },
-  {
-    "symbol": "FINCABLES.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.6% vs previous close.",
-    "trigger_ids": [
-      "trg_9c3470946c88"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_f552af8fd82f",
-    "created_at": "2026-11-18T22:12:20+05:30",
-    "expires_at": "2026-11-18T22:12:20+05:30"
-  },
-  {
-    "symbol": "WELSPUNLIV.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.6% vs previous close.",
-    "trigger_ids": [
-      "trg_ac94a9221cce"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_49c0c9b9a1dd",
-    "created_at": "2026-11-18T22:12:20+05:30",
-    "expires_at": "2026-11-18T22:12:20+05:30"
-  },
-  {
-    "symbol": "INDHOTEL.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -2.9% vs previous close.",
-    "trigger_ids": [
-      "trg_fe6b466ce612"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_61b05eb90bd1",
-    "created_at": "2026-11-18T19:46:07+05:30",
-    "expires_at": "2026-11-18T19:46:07+05:30"
-  },
-  {
-    "symbol": "FSL.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -4.6% since last observation.",
-    "trigger_ids": [
-      "trg_410a8e161559",
-      "trg_dd543496f740"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_34df465e614a",
-    "created_at": "2026-11-18T19:46:07+05:30",
-    "expires_at": "2026-11-18T19:46:07+05:30"
-  },
-  {
-    "symbol": "FINCABLES.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -3.6% since last observation.",
-    "trigger_ids": [
-      "trg_980d4ece8ec6",
-      "trg_4f2d909f00a6"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_7f90aa0e9f35",
-    "created_at": "2026-11-18T19:46:07+05:30",
-    "expires_at": "2026-11-18T19:46:07+05:30"
   }
 ]

@@ -1,14 +1,112 @@
 {
-  "as_of": "2026-12-08T05:34:50+05:30",
-  "checkpoint": "open",
+  "as_of": "2026-12-08T22:10:25+05:30",
+  "checkpoint": "close",
   "open_escalations": [
+    {
+      "symbol": "ASAHIINDIA.NS",
+      "severity": "HIGH",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved +6.4% since last observation.",
+      "trigger_ids": [
+        "trg_1a094d6cbb0a",
+        "trg_e8b7a10b04a9"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "ASAHIINDIA.NS",
+        "score": 75.6,
+        "label": "WATCH",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 75.6/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
+        "strengthened": true
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_e0eb7d0776ca",
+      "created_at": "2026-12-08T22:10:25+05:30",
+      "expires_at": "2026-12-08T22:10:25+05:30"
+    },
+    {
+      "symbol": "GROWW.NS",
+      "severity": "HIGH",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved +18.2% since last observation.",
+      "trigger_ids": [
+        "trg_25a953063d94"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "GROWW.NS",
+        "score": 78.3,
+        "label": "WATCH",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 78.3/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, volatility_risk=85. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
+        "strengthened": true
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_a3dbbb45c25d",
+      "created_at": "2026-12-08T22:10:25+05:30",
+      "expires_at": "2026-12-08T22:10:25+05:30"
+    },
+    {
+      "symbol": "ATHERENERG.NS",
+      "severity": "MEDIUM",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved +4.4% since last observation.",
+      "trigger_ids": [
+        "trg_7a48ec3e072e",
+        "trg_517a17221770"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "ATHERENERG.NS",
+        "score": 76.1,
+        "label": "WATCH",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 76.1/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
+        "strengthened": true
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_189a852d21cc",
+      "created_at": "2026-12-08T22:10:25+05:30",
+      "expires_at": "2026-12-08T22:10:25+05:30"
+    },
     {
       "symbol": "REDINGTON.NS",
       "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -2.5% vs previous close.",
+      "reason": "Gap -3.1% vs previous close.",
       "trigger_ids": [
-        "trg_a049ed8a7a8d"
+        "trg_f4217ed9346c"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -16,17 +114,17 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_14f766840e67",
-      "created_at": "2026-12-08T05:34:50+05:30",
-      "expires_at": "2026-12-08T05:34:50+05:30"
+      "escalation_id": "esc_a0f125101a53",
+      "created_at": "2026-12-08T22:10:25+05:30",
+      "expires_at": "2026-12-08T22:10:25+05:30"
     },
     {
-      "symbol": "FINCABLES.NS",
+      "symbol": "GESHIP.NS",
       "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -2.8% vs previous close.",
+      "reason": "Gap -3.9% vs previous close.",
       "trigger_ids": [
-        "trg_36c68c7d2abd"
+        "trg_354918ca6119"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -34,27 +132,9 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_c08ed85fc05c",
-      "created_at": "2026-12-08T05:34:50+05:30",
-      "expires_at": "2026-12-08T05:34:50+05:30"
-    },
-    {
-      "symbol": "TRENT.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -2.6% vs previous close.",
-      "trigger_ids": [
-        "trg_9e2386ab8cce"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_31e0b301f872",
-      "created_at": "2026-12-08T05:34:50+05:30",
-      "expires_at": "2026-12-08T05:34:50+05:30"
+      "escalation_id": "esc_423d3c97300a",
+      "created_at": "2026-12-08T22:10:25+05:30",
+      "expires_at": "2026-12-08T22:10:25+05:30"
     }
   ],
   "actions_taken": [],
