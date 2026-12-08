@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T00:54:37+05:30",
+  "as_of": "2026-12-08T05:33:30+05:30",
   "portfolio_max_drawdown_pct": -13.49,
   "total_signals": 2000,
   "total_paper_trades": 10,
@@ -13,8 +13,8 @@
       "average_gain": 0.0,
       "average_loss": 0.0,
       "false_positive_count": 0,
-      "avoided_bad_trade_count": 834,
-      "average_score_contribution": 48.0,
+      "avoided_bad_trade_count": 823,
+      "average_score_contribution": 48.3,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
     },
@@ -27,7 +27,7 @@
       "average_gain": 0.0,
       "average_loss": 0.0,
       "false_positive_count": 0,
-      "avoided_bad_trade_count": 1476,
+      "avoided_bad_trade_count": 1482,
       "average_score_contribution": 23.1,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
@@ -41,7 +41,7 @@
       "average_gain": 0.0,
       "average_loss": 0.0,
       "false_positive_count": 0,
-      "avoided_bad_trade_count": 1046,
+      "avoided_bad_trade_count": 1045,
       "average_score_contribution": 46.0,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
@@ -56,12 +56,12 @@
       "average_loss": 0.0,
       "false_positive_count": 0,
       "avoided_bad_trade_count": 0,
-      "average_score_contribution": 50.1,
+      "average_score_contribution": 50.2,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
     },
     "news_event_risk": {
-      "signals_generated": 1727,
+      "signals_generated": 1726,
       "paper_trades_triggered": 0,
       "wins": 0,
       "losses": 0,
@@ -83,8 +83,8 @@
       "average_gain": 0.0,
       "average_loss": 0.0,
       "false_positive_count": 0,
-      "avoided_bad_trade_count": 614,
-      "average_score_contribution": 49.1,
+      "avoided_bad_trade_count": 573,
+      "average_score_contribution": 50.3,
       "confidence_accuracy": null,
       "notes": "No paper trades yet attributed; acting mainly as a filter."
     },

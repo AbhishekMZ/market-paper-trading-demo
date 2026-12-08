@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T02:29:28+05:30",
+  "as_of": "2026-12-08T05:34:50+05:30",
   "checkpoint": "open",
   "open_escalations": [
     {
@@ -8,7 +8,7 @@
       "action_type": "OBSERVE_ONLY",
       "reason": "Gap -2.5% vs previous close.",
       "trigger_ids": [
-        "trg_2eb4d21208ab"
+        "trg_a049ed8a7a8d"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -16,9 +16,27 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_0af561f6717e",
-      "created_at": "2026-12-08T02:29:28+05:30",
-      "expires_at": "2026-12-08T02:29:28+05:30"
+      "escalation_id": "esc_14f766840e67",
+      "created_at": "2026-12-08T05:34:50+05:30",
+      "expires_at": "2026-12-08T05:34:50+05:30"
+    },
+    {
+      "symbol": "FINCABLES.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -2.8% vs previous close.",
+      "trigger_ids": [
+        "trg_36c68c7d2abd"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_c08ed85fc05c",
+      "created_at": "2026-12-08T05:34:50+05:30",
+      "expires_at": "2026-12-08T05:34:50+05:30"
     },
     {
       "symbol": "TRENT.NS",
@@ -26,7 +44,7 @@
       "action_type": "OBSERVE_ONLY",
       "reason": "Gap -2.6% vs previous close.",
       "trigger_ids": [
-        "trg_c7e2e4ee635a"
+        "trg_9e2386ab8cce"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -34,9 +52,9 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_b8a87028def6",
-      "created_at": "2026-12-08T02:29:28+05:30",
-      "expires_at": "2026-12-08T02:29:28+05:30"
+      "escalation_id": "esc_31e0b301f872",
+      "created_at": "2026-12-08T05:34:50+05:30",
+      "expires_at": "2026-12-08T05:34:50+05:30"
     }
   ],
   "actions_taken": [],
