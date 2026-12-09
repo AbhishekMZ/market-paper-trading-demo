@@ -1,5 +1,26 @@
 [
   {
+    "symbol": "REDINGTON.NS",
+    "trigger_type": "GAP_MOVE",
+    "severity": "LOW",
+    "reason": "Gap -3.1% vs previous close.",
+    "company_name": "REDINGTON.NS",
+    "status": "DETECTED",
+    "source": "observation",
+    "price_at_detection": 314.79998779296875,
+    "previous_price": null,
+    "change_pct": -3.0788,
+    "market_regime": "NEUTRAL",
+    "news_event_ids": [],
+    "data_quality_flags": [],
+    "recommended_next_step": "Watch the down gap.",
+    "requires_focused_analysis": false,
+    "blocks_action": false,
+    "created_escalation_id": "esc_a3263889d87a",
+    "trigger_id": "trg_fd9bbef84c0f",
+    "detected_at": "2026-12-10T02:34:38+05:30"
+  },
+  {
     "symbol": "ATHERENERG.NS",
     "trigger_type": "GAP_MOVE",
     "severity": "LOW",
@@ -6277,26 +6298,5 @@
     "created_escalation_id": "esc_e39c1f302cd9",
     "trigger_id": "trg_0440c60bec75",
     "detected_at": "2026-11-03T18:11:59+05:30"
-  },
-  {
-    "symbol": "GLAND.NS",
-    "trigger_type": "GAP_MOVE",
-    "severity": "LOW",
-    "reason": "Gap +3.0% vs previous close.",
-    "company_name": "Gland Pharma Ltd.",
-    "status": "DETECTED",
-    "source": "observation",
-    "price_at_detection": 3158.89990234375,
-    "previous_price": null,
-    "change_pct": 3.0098,
-    "market_regime": "NEUTRAL",
-    "news_event_ids": [],
-    "data_quality_flags": [],
-    "recommended_next_step": "",
-    "requires_focused_analysis": false,
-    "blocks_action": false,
-    "created_escalation_id": null,
-    "trigger_id": "trg_67f2543dedd8",
-    "detected_at": "2026-11-03T18:11:34+05:30"
   }
 ]

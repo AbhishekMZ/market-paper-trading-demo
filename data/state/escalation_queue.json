@@ -1,23 +1,5 @@
 [
   {
-    "symbol": "KOTAKBANK.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -2.5% vs previous close.",
-    "trigger_ids": [
-      "trg_95841cd3acda"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_86368a83bb8f",
-    "created_at": "2026-11-23T21:17:17+05:30",
-    "expires_at": "2026-11-23T21:17:17+05:30"
-  },
-  {
     "symbol": "PVRINOX.NS",
     "severity": "LOW",
     "action_type": "MANUAL_REVIEW",
@@ -2549,5 +2531,23 @@
     "escalation_id": "esc_e3804ef949ef",
     "created_at": "2026-12-10T00:35:48+05:30",
     "expires_at": "2026-12-10T00:35:48+05:30"
+  },
+  {
+    "symbol": "REDINGTON.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.1% vs previous close.",
+    "trigger_ids": [
+      "trg_fd9bbef84c0f"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_a3263889d87a",
+    "created_at": "2026-12-10T02:35:54+05:30",
+    "expires_at": "2026-12-10T02:35:54+05:30"
   }
 ]

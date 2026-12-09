@@ -1,15 +1,14 @@
 {
-  "as_of": "2026-12-10T00:35:48+05:30",
-  "checkpoint": "close",
+  "as_of": "2026-12-10T02:35:54+05:30",
+  "checkpoint": "open",
   "open_escalations": [
     {
       "symbol": "REDINGTON.NS",
-      "severity": "MEDIUM",
+      "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Moved -3.1% since last observation.",
+      "reason": "Gap -3.1% vs previous close.",
       "trigger_ids": [
-        "trg_463b36e8fd1e",
-        "trg_e504e2bdc2d2"
+        "trg_fd9bbef84c0f"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -17,74 +16,9 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_565fad74a6ad",
-      "created_at": "2026-12-10T00:35:48+05:30",
-      "expires_at": "2026-12-10T00:35:48+05:30"
-    },
-    {
-      "symbol": "DRREDDY.NS",
-      "severity": "MEDIUM",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +4.6% since last observation.",
-      "trigger_ids": [
-        "trg_4f08ec39ef8b"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "DRREDDY.NS",
-        "score": 75.8,
-        "label": "WATCH",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 75.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=97, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-        "strengthened": true
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_f9e7ffd486b8",
-      "created_at": "2026-12-10T00:35:48+05:30",
-      "expires_at": "2026-12-10T00:35:48+05:30"
-    },
-    {
-      "symbol": "ATHERENERG.NS",
-      "severity": "MEDIUM",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +5.0% since last observation.",
-      "trigger_ids": [
-        "trg_cf08f82df91d",
-        "trg_a1ead679ef3a"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "ATHERENERG.NS",
-        "score": 76.1,
-        "label": "WATCH",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 76.1/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-        "strengthened": false
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_e3804ef949ef",
-      "created_at": "2026-12-10T00:35:48+05:30",
-      "expires_at": "2026-12-10T00:35:48+05:30"
+      "escalation_id": "esc_a3263889d87a",
+      "created_at": "2026-12-10T02:35:54+05:30",
+      "expires_at": "2026-12-10T02:35:54+05:30"
     }
   ],
   "actions_taken": [],

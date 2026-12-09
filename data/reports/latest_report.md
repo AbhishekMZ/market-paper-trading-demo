@@ -1,4 +1,4 @@
-# 📄 Paper Trading Report — 2026-12-10 (close)
+# 📄 Paper Trading Report — 2026-12-10 (open)
 
 > **PAPER TRADING ONLY — fake money. Live trading is DISABLED.**
 
@@ -17,10 +17,10 @@
 - None this checkpoint.
 
 ## 👀 Watchlist
-ABDL.NS(81.3), THELEELA.NS(80.5), ACUTAAS.NS(79.5), GROWW.NS(79.3), CPPLUS.NS(79.0), BSE.NS(78.8), MOTILALOFS.NS(78.3), ATHERENERG.NS(77.3), SONACOMS.NS(77.2), MANKIND.NS(77.1), SHYAMMETL.NS(76.7), ASAHIINDIA.NS(76.5), ANGELONE.NS(76.0), JYOTICNC.NS(76.0), PPLPHARMA.NS(75.9), DRREDDY.NS(75.8), COFORGE.NS(75.3), DLF.NS(74.9), KOTAKBANK.NS(74.7), INDHOTEL.NS(74.5), LTTS.NS(74.2), PVRINOX.NS(74.2), PERSISTENT.NS(74.0), GLENMARK.NS(73.4), GESHIP.NS(73.0), MCX.NS(73.0), GLAND.NS(72.5), PETRONET.NS(72.4), TRENT.NS(72.3), ACE.NS(72.1), FORCEMOT.NS(72.0), SAILIFE.NS(72.0), 360ONE.NS(71.8), ITCHOTELS.NS(71.7), WELSPUNLIV.NS(71.7), INDGN.NS(71.5), CYIENT.NS(71.1), WIPRO.NS(71.1), LAURUSLABS.NS(70.9), INFY.NS(70.7), PHOENIXLTD.NS(70.7), PNB.NS(70.7), COHANCE.NS(70.6), UNOMINDA.NS(70.6), HONASA.NS(70.4), SYNGENE.NS(70.3), ANANDRATHI.NS(70.1), BLUESTARCO.NS(70.1), TECHM.NS(70.1), ZENSARTECH.NS(69.7), BANKINDIA.NS(69.5), IGIL.NS(69.5), LEMONTREE.NS(69.4), EIHOTEL.NS(69.2), UNIONBANK.NS(69.2), ICICIBANK.NS(68.8), TCS.NS(68.4), NAVINFLUOR.NS(68.0), HDFCBANK.NS(67.8), AUROPHARMA.NS(67.6), BANKBARODA.NS(67.5), FSL.NS(67.4), DIVISLAB.NS(67.3), BEML.NS(67.2), EMCURE.NS(67.1), HCLTECH.NS(67.0), NYKAA.NS(65.7), ANURAS.NS(65.3), GAIL.NS(65.3), INDIGO.NS(65.0), KALYANKJIL.NS(65.0), FLUOROCHEM.NS(64.5), HEG.NS(63.9), ICICIAMC.NS(63.9), ICICIPRULI.NS(63.9), MEESHO.NS(63.9), AXISBANK.NS(63.8), SAREGAMA.NS(63.8), RKFORGE.NS(63.3), TATACHEM.NS(62.8), HINDPETRO.NS(62.4), PATANJALI.NS(62.4), NH.NS(62.3), PRESTIGE.NS(62.0), KPRMILL.NS(61.8), POONAWALLA.NS(61.8), SUNTV.NS(61.8), TATACONSUM.NS(61.8), MSUMI.NS(61.7), BOSCHLTD.NS(61.2), HINDUNILVR.NS(61.2), CENTRALBK.NS(61.0), SIGNATURE.NS(60.9), SBIN.NS(60.6), HAL.NS(60.5), ADANIPORTS.NS(60.4)
+ABDL.NS(81.3), THELEELA.NS(80.5), ACUTAAS.NS(79.5), MOTILALOFS.NS(79.5), GROWW.NS(79.3), BSE.NS(78.8), SONACOMS.NS(77.2), MANKIND.NS(77.1), SHYAMMETL.NS(76.7), ATHERENERG.NS(76.1), ANGELONE.NS(76.0), JYOTICNC.NS(76.0), PPLPHARMA.NS(75.9), DRREDDY.NS(75.8), COFORGE.NS(75.3), ASAHIINDIA.NS(75.1), DLF.NS(74.9), KOTAKBANK.NS(74.7), INDHOTEL.NS(74.5), LTTS.NS(74.2), PVRINOX.NS(74.2), ETERNAL.NS(74.0), PERSISTENT.NS(74.0), GLENMARK.NS(73.4), GESHIP.NS(73.0), MCX.NS(73.0), MAHABANK.NS(72.8), GLAND.NS(72.5), PETRONET.NS(72.4), TRENT.NS(72.3), ACE.NS(72.1), SAILIFE.NS(72.0), 360ONE.NS(71.8), ENGINERSIN.NS(71.8), ITCHOTELS.NS(71.7), WELSPUNLIV.NS(71.7), PWL.NS(71.6), INDGN.NS(71.5), CYIENT.NS(71.1), WIPRO.NS(71.1), LAURUSLABS.NS(70.9), ZENSARTECH.NS(70.9), BANKINDIA.NS(70.7), INFY.NS(70.7), PNB.NS(70.7), COHANCE.NS(70.6), UNOMINDA.NS(70.6), HONASA.NS(70.4), SYNGENE.NS(70.3), ANANDRATHI.NS(70.1), BLUESTARCO.NS(70.1), TECHM.NS(70.1), IGIL.NS(69.5), PHOENIXLTD.NS(69.5), LEMONTREE.NS(69.4), EIHOTEL.NS(69.2), UNIONBANK.NS(69.2), ICICIBANK.NS(68.8), TCS.NS(68.4), HCLTECH.NS(68.2), HDFCBANK.NS(67.8), AUROPHARMA.NS(67.6), ZENTEC.NS(67.6), BANKBARODA.NS(67.5), FSL.NS(67.4), DIVISLAB.NS(67.3), BEML.NS(67.2), EMCURE.NS(67.1), TATAELXSI.NS(67.1), NAVINFLUOR.NS(66.8), NYKAA.NS(65.7), FLUOROCHEM.NS(65.7), ANURAS.NS(65.3), GAIL.NS(65.3), INDIGO.NS(65.0), KALYANKJIL.NS(65.0), HEG.NS(63.9), ICICIAMC.NS(63.9), ICICIPRULI.NS(63.9), MEESHO.NS(63.9), AXISBANK.NS(63.8), SAREGAMA.NS(63.8), RKFORGE.NS(63.3), TATACHEM.NS(62.8), HINDPETRO.NS(62.4), PATANJALI.NS(62.4), NH.NS(62.3), PRESTIGE.NS(62.0), KPRMILL.NS(61.8), POONAWALLA.NS(61.8), TATACONSUM.NS(61.8), MSUMI.NS(61.7), BOSCHLTD.NS(61.2), HINDUNILVR.NS(61.2), CENTRALBK.NS(61.0), SUNTV.NS(60.7), SBIN.NS(60.6), HAL.NS(60.5), ADANIPORTS.NS(60.4)
 
 ## 🚫 Do-not-buy
-CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.NS(49.5), KIMS.NS(49.3), OBEROIRLTY.NS(49.3), ZENTEC.NS(49.3), TVSMOTOR.NS(49.2), SOBHA.NS(49.1), ACMESOLAR.NS(49.0), CARTRADE.NS(49.0), GRAVITA.NS(49.0), LODHA.NS(49.0), SYRMA.NS(49.0), AJANTPHARM.NS(48.9), PINELABS.NS(48.9), ASIANPAINT.NS(48.8), BEL.NS(48.8), ABB.NS(48.7), ERIS.NS(48.7), BDL.NS(48.6), ELGIEQUIP.NS(48.5), GICRE.NS(48.5), MAXHEALTH.NS(48.5), SIEMENS.NS(48.5), CHOLAHLDNG.NS(48.4), IEX.NS(48.4), PARADEEP.NS(48.4), VTL.NS(48.4), VBL.NS(48.4), CAMS.NS(48.3), GODREJPROP.NS(48.2), DATAPATTNS.NS(48.1), GVT&D.NS(48.0), HINDZINC.NS(48.0), IRCON.NS(48.0), BHEL.NS(47.9), JSWINFRA.NS(47.9), JINDALSTEL.NS(47.8), BLUEDART.NS(47.7), PNBHOUSING.NS(47.7), NUVAMA.NS(47.6), CASTROLIND.NS(47.5), TIMKEN.NS(47.5), DOMS.NS(47.4), POLYMED.NS(47.4), UTIAMC.NS(47.4), WHIRLPOOL.NS(47.4), KAJARIACER.NS(47.3), NEULANDLAB.NS(47.3), LTF.NS(47.1), MINDACORP.NS(47.1), ABCAPITAL.NS(47.0), ASTERDM.NS(46.9), BELRISE.NS(46.8), LTFOODS.NS(46.8), MAZDOCK.NS(46.8), BLUEJET.NS(46.7), BRIGADE.NS(46.7), DABUR.NS(46.7), UPL.NS(46.7), GALLANTT.NS(46.6), NETWEB.NS(46.6), RAINBOW.NS(46.6), SCHNEIDER.NS(46.6), IGL.NS(46.5), JAINREC.NS(46.4), SUNPHARMA.NS(46.4), TATACOMM.NS(46.3), WELCORP.NS(46.3), CCL.NS(46.2), TBOTEK.NS(46.1), UCOBANK.NS(46.1), UBL.NS(46.1), APOLLOTYRE.NS(46.0), JSWCEMENT.NS(46.0), PGEL.NS(46.0), CEMPRO.NS(45.9), JUBLINGREA.NS(45.9), HEXT.NS(45.8), MARUTI.NS(45.8), NBCC.NS(45.8), OFSS.NS(45.6), MGL.NS(45.5), RAILTEL.NS(45.4), ABBOTINDIA.NS(45.3), DCMSHRIRAM.NS(45.3), IOB.NS(45.3), NEWGEN.NS(45.3), TORNTPOWER.NS(45.3), ATGL.NS(45.2), TITAGARH.NS(45.2), NTPCGREEN.NS(45.1), JIOFIN.NS(45.0), TORNTPHARM.NS(45.0), GILLETTE.NS(44.9), MOTHERSON.NS(44.8), YESBANK.NS(44.8), ARE&M.NS(44.7), BALRAMCHIN.NS(44.7), CIEINDIA.NS(44.7), GMRAIRPORT.NS(44.7), JMFINANCIL.NS(44.7), IDEA.NS(44.7), INDUSTOWER.NS(44.6), JUBLFOOD.NS(44.6), ZEEL.NS(44.5), CGCL.NS(44.4), HUDCO.NS(44.4), IDBI.NS(44.4), INDUSINDBK.NS(44.4), TARIL.NS(44.4), IPCALAB.NS(44.3), NHPC.NS(44.3), POLICYBZR.NS(44.3), HSCL.NS(44.2), DEVYANI.NS(44.1), NCC.NS(44.1), NAVA.NS(44.1), SCI.NS(44.1), BAJAJFINSV.NS(44.0), BATAINDIA.NS(44.0), CARBORUNIV.NS(44.0), COALINDIA.NS(44.0), PFIZER.NS(44.0), TENNIND.NS(44.0), BANDHANBNK.NS(43.9), BIKAJI.NS(43.9), JBCHEPHARM.NS(43.9), JSL.NS(43.9), MUTHOOTFIN.NS(43.9), SBICARD.NS(43.9), TIINDIA.NS(43.9), BERGEPAINT.NS(43.7), CGPOWER.NS(43.7), GRANULES.NS(43.7), JKCEMENT.NS(43.7), ABREL.NS(43.6), LUPIN.NS(43.6), EIDPARRY.NS(43.5), OLECTRA.NS(43.5), WAAREEENER.NS(43.5), HINDALCO.NS(43.4), IDFCFIRSTB.NS(43.3), JSWENERGY.NS(43.3), SARDAEN.NS(43.3), SPLPETRO.NS(43.3), RITES.NS(43.2), SAPPHIRE.NS(43.2), ZYDUSWELL.NS(43.2), JINDALSAW.NS(43.1), TATATECH.NS(43.1), AARTIIND.NS(43.0), AMBER.NS(43.0), IRFC.NS(43.0), NIVABUPA.NS(43.0), AADHARHFC.NS(42.9), BAJAJHFL.NS(42.9), CHENNPETRO.NS(42.9), GPIL.NS(42.9), M&MFIN.NS(42.9), OIL.NS(42.9), ADANIENT.NS(42.8), CANFINHOME.NS(42.8), CLEAN.NS(42.8), NAM-INDIA.NS(42.8), USHAMART.NS(42.8), AUBANK.NS(42.7), CHAMBLFERT.NS(42.7), VEDL.NS(42.7), APARINDS.NS(42.6), ASTRAL.NS(42.6), DMART.NS(42.6), HBLENGINE.NS(42.6), SJVN.NS(42.6), ONESOURCE.NS(42.5), SBFC.NS(42.5), SHRIRAMFIN.NS(42.5), JUBLPHARMA.NS(42.4), ASHOKLEY.NS(42.3), COCHINSHIP.NS(42.3), HEROMOTOCO.NS(42.3), HINDCOPPER.NS(42.3), CONCOR.NS(42.2), HAVELLS.NS(42.2), NLCINDIA.NS(42.1), PIDILITIND.NS(42.1), ADANIPOWER.NS(42.0), CESC.NS(42.0), GRASIM.NS(42.0), RECLTD.NS(42.0), SONATSOFTW.NS(42.0), BPCL.NS(41.9), FORTIS.NS(41.9), SAIL.NS(41.9), SUZLON.NS(41.9), AMBUJACEM.NS(41.8), EMMVEE.NS(41.8), IKS.NS(41.7), MFSL.NS(41.7), TECHNOE.NS(41.7), AWL.NS(41.6), TITAN.NS(41.6), ECLERX.NS(41.6), MAPMYINDIA.NS(41.5), CRISIL.NS(41.5), IRCTC.NS(41.5), TMCV.NS(41.5), TRAVELFOOD.NS(41.5), FINCABLES.NS(41.4), NATIONALUM.NS(41.4), ONGC.NS(41.4), PIRAMALFIN.NS(41.4), RVNL.NS(41.4), ACC.NS(41.3), GODREJCP.NS(41.3), GMDCLTD.NS(41.3), SCHAEFFLER.NS(41.3), SWANCORP.NS(41.3), BBTC.NS(41.2), FEDERALBNK.NS(41.2), FACT.NS(41.2), HOMEFIRST.NS(41.2), NMDC.NS(41.0), SOLARINDS.NS(40.9), POWERGRID.NS(40.8), NIACL.NS(40.8), NSLNISP.NS(40.7), MRPL.NS(40.6), JBMA.NS(40.5), RAMCOCEM.NS(40.5), BHARTIHEXA.NS(40.4), PFC.NS(40.4), SUPREMEIND.NS(40.3), EXIDEIND.NS(40.2), CUB.NS(39.9), GODIGIT.NS(39.9), LINDEINDIA.NS(39.9), NESTLEIND.NS(39.8), CONCORDBIO.NS(39.7), IRB.NS(39.7), KARURVYSYA.NS(39.7), MMTC.NS(39.7), J&KBANK.NS(39.6), SUNDARMFIN.NS(39.6), BRITANNIA.NS(39.5), PAYTM.NS(39.5), ABLBL.NS(39.4), ATUL.NS(39.4), KEC.NS(39.2), BHARATFORG.NS(39.1), JPPOWER.NS(39.1), ADANIENSOL.NS(39.0), TATAPOWER.NS(39.0), ADANIGREEN.NS(38.9), NTPC.NS(38.9), POWERINDIA.NS(38.8), INDIAMART.NS(38.8), AAVAS.NS(38.7), BAYERCROP.NS(38.7), ESCORTS.NS(38.7), KIRLOSENG.NS(38.6), AIAENG.NS(38.5), GODFRYPHLP.NS(38.5), PCBL.NS(38.4), CUMMINSIND.NS(38.3), ITI.NS(38.3), ABFRL.NS(38.2), INTELLECT.NS(38.1), ALKEM.NS(38.0), DALBHARAT.NS(38.0), PREMIERENE.NS(38.0), SUMICHEM.NS(38.0), MRF.NS(37.9), REDINGTON.NS(37.9), LLOYDSME.NS(37.8), RPOWER.NS(37.8), FIVESTAR.NS(37.7), JWL.NS(37.6), SHREECEM.NS(37.6), TATAINVEST.NS(37.6), ABSLAMC.NS(37.5), HFCL.NS(37.5), TRITURBINE.NS(37.5), THERMAX.NS(37.4), GODREJIND.NS(37.2), INOXWIND.NS(37.2), TEJASNET.NS(37.0), ANANTRAJ.NS(36.9), FIRSTCRY.NS(36.9), HYUNDAI.NS(36.9), RHIM.NS(36.9), TEGA.NS(36.6), LATENTVIEW.NS(36.5), POLYCAB.NS(36.5), KEI.NS(36.4), ZFCVINDIA.NS(35.8), CAPLIPOINT.NS(35.7), BAJAJ-AUTO.NS(35.6), 3MINDIA.NS(35.4), CREDITACC.NS(35.4), INDIACEM.NS(35.4), IFCI.NS(35.3), HDBFS.NS(35.2), MANAPPURAM.NS(35.1), IIFL.NS(35.0), TMPV.NS(35.0), VMM.NS(34.7), AFCONS.NS(34.5), APTUS.NS(34.5), COLPAL.NS(34.1), TATASTEEL.NS(33.8), BAJAJHLDNG.NS(33.3), TTML.NS(33.1), PIIND.NS(32.9), PTCIL.NS(32.7), CROMPTON.NS(32.5), HONAUT.NS(32.0), RRKABEL.NS(32.0), KPITTECH.NS(31.6), KAYNES.NS(31.3), SWIGGY.NS(31.2), APLAPOLLO.NS(29.7), CANHLIFE.NS(29.7), JSWDULUX.NS(29.7), NAUKRI.NS(27.9), ENDURANCE.NS(27.3), PAGEIND.NS(26.9), SAMMAANCAP.NS(25.5), OLAELEC.NS(20.9), DIXON.NS(18.9)
+KPITTECH.NS(49.8), CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), VBL.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.NS(49.5), KIMS.NS(49.3), OBEROIRLTY.NS(49.3), TVSMOTOR.NS(49.2), SOBHA.NS(49.1), ACMESOLAR.NS(49.0), CARTRADE.NS(49.0), GRAVITA.NS(49.0), LODHA.NS(49.0), SYRMA.NS(49.0), AJANTPHARM.NS(48.9), PINELABS.NS(48.9), VOLTAS.NS(48.9), ASIANPAINT.NS(48.8), BEL.NS(48.8), ABB.NS(48.7), ERIS.NS(48.7), BDL.NS(48.6), ELGIEQUIP.NS(48.5), GICRE.NS(48.5), MAXHEALTH.NS(48.5), SIEMENS.NS(48.5), CHOLAHLDNG.NS(48.4), IEX.NS(48.4), PARADEEP.NS(48.4), VTL.NS(48.4), CAMS.NS(48.3), HINDZINC.NS(48.0), IRCON.NS(48.0), BHEL.NS(47.9), JSWINFRA.NS(47.9), SCHNEIDER.NS(47.8), BLUEDART.NS(47.7), PNBHOUSING.NS(47.7), JAINREC.NS(47.6), NUVAMA.NS(47.6), CASTROLIND.NS(47.5), TIMKEN.NS(47.5), DOMS.NS(47.4), POLYMED.NS(47.4), UTIAMC.NS(47.4), WHIRLPOOL.NS(47.4), KAJARIACER.NS(47.3), NEULANDLAB.NS(47.3), APOLLOTYRE.NS(47.2), PGEL.NS(47.2), LTF.NS(47.1), MINDACORP.NS(47.1), ABCAPITAL.NS(47.0), GODREJPROP.NS(47.0), HEXT.NS(47.0), ASTERDM.NS(46.9), BELRISE.NS(46.8), GVT&D.NS(46.8), LTFOODS.NS(46.8), MAZDOCK.NS(46.8), BLUEJET.NS(46.7), DABUR.NS(46.7), UPL.NS(46.7), GALLANTT.NS(46.6), JINDALSTEL.NS(46.6), NETWEB.NS(46.6), RAINBOW.NS(46.6), IGL.NS(46.5), SUNPHARMA.NS(46.4), TATACOMM.NS(46.3), WELCORP.NS(46.3), CCL.NS(46.2), NAUKRI.NS(46.2), TBOTEK.NS(46.1), UCOBANK.NS(46.1), UBL.NS(46.1), JSWCEMENT.NS(46.0), YESBANK.NS(46.0), BALRAMCHIN.NS(45.9), CEMPRO.NS(45.9), JUBLINGREA.NS(45.9), MARUTI.NS(45.8), NBCC.NS(45.8), ENDURANCE.NS(45.6), INDUSINDBK.NS(45.6), OFSS.NS(45.6), BRIGADE.NS(45.5), MGL.NS(45.5), RAILTEL.NS(45.4), ABBOTINDIA.NS(45.3), DCMSHRIRAM.NS(45.3), IOB.NS(45.3), NEWGEN.NS(45.3), TORNTPOWER.NS(45.3), ATGL.NS(45.2), TITAGARH.NS(45.2), NTPCGREEN.NS(45.1), JIOFIN.NS(45.0), TORNTPHARM.NS(45.0), GILLETTE.NS(44.9), MOTHERSON.NS(44.8), ARE&M.NS(44.7), CIEINDIA.NS(44.7), GMRAIRPORT.NS(44.7), JMFINANCIL.NS(44.7), IDEA.NS(44.7), INDUSTOWER.NS(44.6), JUBLFOOD.NS(44.6), ZEEL.NS(44.5), CGCL.NS(44.4), HUDCO.NS(44.4), IDBI.NS(44.4), TARIL.NS(44.4), IPCALAB.NS(44.3), NHPC.NS(44.3), POLICYBZR.NS(44.3), DEVYANI.NS(44.1), NCC.NS(44.1), NAVA.NS(44.1), SCI.NS(44.1), BAJAJFINSV.NS(44.0), BATAINDIA.NS(44.0), CARBORUNIV.NS(44.0), COALINDIA.NS(44.0), PFIZER.NS(44.0), BANDHANBNK.NS(43.9), BIKAJI.NS(43.9), JBCHEPHARM.NS(43.9), JSL.NS(43.9), MUTHOOTFIN.NS(43.9), SBICARD.NS(43.9), TIINDIA.NS(43.9), BERGEPAINT.NS(43.7), CGPOWER.NS(43.7), GRANULES.NS(43.7), JKCEMENT.NS(43.7), SAMMAANCAP.NS(43.7), ABREL.NS(43.6), LUPIN.NS(43.6), EIDPARRY.NS(43.5), OLECTRA.NS(43.5), HINDALCO.NS(43.4), IDFCFIRSTB.NS(43.3), JSWENERGY.NS(43.3), SARDAEN.NS(43.3), SPLPETRO.NS(43.3), RITES.NS(43.2), SAPPHIRE.NS(43.2), SONATSOFTW.NS(43.2), ZYDUSWELL.NS(43.2), JINDALSAW.NS(43.1), TATATECH.NS(43.1), AARTIIND.NS(43.0), IRFC.NS(43.0), NIVABUPA.NS(43.0), AADHARHFC.NS(42.9), BAJAJHFL.NS(42.9), CHENNPETRO.NS(42.9), GPIL.NS(42.9), IKS.NS(42.9), M&MFIN.NS(42.9), OIL.NS(42.9), ADANIENT.NS(42.8), CANFINHOME.NS(42.8), CLEAN.NS(42.8), NAM-INDIA.NS(42.8), TENNIND.NS(42.8), USHAMART.NS(42.8), AUBANK.NS(42.7), CHAMBLFERT.NS(42.7), VEDL.NS(42.7), APARINDS.NS(42.6), ASTRAL.NS(42.6), DMART.NS(42.6), HBLENGINE.NS(42.6), SJVN.NS(42.6), ONESOURCE.NS(42.5), SBFC.NS(42.5), SHRIRAMFIN.NS(42.5), JUBLPHARMA.NS(42.4), ASHOKLEY.NS(42.3), COCHINSHIP.NS(42.3), HEROMOTOCO.NS(42.3), HINDCOPPER.NS(42.3), WAAREEENER.NS(42.3), CONCOR.NS(42.2), HAVELLS.NS(42.2), NLCINDIA.NS(42.1), PIDILITIND.NS(42.1), CESC.NS(42.0), GRASIM.NS(42.0), RECLTD.NS(42.0), BPCL.NS(41.9), FORTIS.NS(41.9), SAIL.NS(41.9), SUZLON.NS(41.9), AMBER.NS(41.8), AMBUJACEM.NS(41.8), EMMVEE.NS(41.8), MFSL.NS(41.7), TECHNOE.NS(41.7), AWL.NS(41.6), ECLERX.NS(41.6), MAPMYINDIA.NS(41.5), CRISIL.NS(41.5), IRCTC.NS(41.5), TMCV.NS(41.5), TRAVELFOOD.NS(41.5), EXIDEIND.NS(41.4), FINCABLES.NS(41.4), NATIONALUM.NS(41.4), ONGC.NS(41.4), PIRAMALFIN.NS(41.4), RVNL.NS(41.4), ACC.NS(41.3), GODREJCP.NS(41.3), GMDCLTD.NS(41.3), SCHAEFFLER.NS(41.3), SWANCORP.NS(41.3), BBTC.NS(41.2), FEDERALBNK.NS(41.2), FACT.NS(41.2), HOMEFIRST.NS(41.2), NMDC.NS(41.0), SOLARINDS.NS(40.9), ADANIENSOL.NS(40.8), POWERGRID.NS(40.8), NIACL.NS(40.8), NSLNISP.NS(40.7), MRPL.NS(40.6), JBMA.NS(40.5), RAMCOCEM.NS(40.5), BHARTIHEXA.NS(40.4), PFC.NS(40.4), TITAN.NS(40.4), SUPREMEIND.NS(40.3), CUB.NS(39.9), GODIGIT.NS(39.9), LINDEINDIA.NS(39.9), NESTLEIND.NS(39.8), CONCORDBIO.NS(39.7), IRB.NS(39.7), KARURVYSYA.NS(39.7), MMTC.NS(39.7), J&KBANK.NS(39.6), SUNDARMFIN.NS(39.6), BRITANNIA.NS(39.5), PAYTM.NS(39.5), ABLBL.NS(39.4), ATUL.NS(39.4), ANTHEM.NS(39.3), KEC.NS(39.2), JPPOWER.NS(39.1), TATAPOWER.NS(39.0), ADANIGREEN.NS(38.9), NTPC.NS(38.9), POWERINDIA.NS(38.8), INDIAMART.NS(38.8), AAVAS.NS(38.7), BAYERCROP.NS(38.7), ESCORTS.NS(38.7), HFCL.NS(38.7), GODREJIND.NS(38.6), KIRLOSENG.NS(38.6), AIAENG.NS(38.5), GODFRYPHLP.NS(38.5), PCBL.NS(38.4), CUMMINSIND.NS(38.3), ITI.NS(38.3), ABFRL.NS(38.2), INTELLECT.NS(38.1), ALKEM.NS(38.0), DALBHARAT.NS(38.0), DIXON.NS(38.0), PREMIERENE.NS(38.0), SUMICHEM.NS(38.0), MRF.NS(37.9), RPOWER.NS(37.8), FIVESTAR.NS(37.7), JWL.NS(37.6), SHREECEM.NS(37.6), TATAINVEST.NS(37.6), ABSLAMC.NS(37.5), TRITURBINE.NS(37.5), THERMAX.NS(37.4), OLAELEC.NS(37.3), INOXWIND.NS(37.2), TEJASNET.NS(37.0), ANANTRAJ.NS(36.9), FIRSTCRY.NS(36.9), HYUNDAI.NS(36.9), RHIM.NS(36.9), REDINGTON.NS(36.7), LLOYDSME.NS(36.6), TEGA.NS(36.6), ZFCVINDIA.NS(35.8), CAPLIPOINT.NS(35.7), BAJAJ-AUTO.NS(35.6), 3MINDIA.NS(35.4), CREDITACC.NS(35.4), INDIACEM.NS(35.4), POLYCAB.NS(35.3), HDBFS.NS(35.2), KEI.NS(35.2), LATENTVIEW.NS(35.1), MANAPPURAM.NS(35.1), IIFL.NS(35.0), TMPV.NS(35.0), GABRIEL.NS(34.7), VMM.NS(34.7), APTUS.NS(34.5), COLPAL.NS(34.1), PIIND.NS(34.1), IFCI.NS(33.9), TATASTEEL.NS(33.8), BAJAJHLDNG.NS(33.3), TTML.NS(33.1), CROMPTON.NS(32.5), SWIGGY.NS(32.4), DATAPATTNS.NS(32.0), HONAUT.NS(32.0), KAYNES.NS(31.3), APLAPOLLO.NS(29.7), CANHLIFE.NS(29.7), JSWDULUX.NS(29.7), PAGEIND.NS(26.9), HSCL.NS(25.9), BHARATFORG.NS(24.0), ADANIPOWER.NS(23.4), AFCONS.NS(19.3), PTCIL.NS(15.6), RRKABEL.NS(15.0)
 
 ## 🧠 Strategy contribution summary
 - trend_following: avg 50/100 (weight 18)
@@ -35,45 +35,44 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - GESHIP.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'news_event_risk', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - MCX.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - PETRONET.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'news_event_risk', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
-- FORCEMOT.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
 - SAILIFE.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'news_event_risk', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - WELSPUNLIV.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative.
 - INDGN.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'news_event_risk', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - CYIENT.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - LAURUSLABS.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
+- ZENSARTECH.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - INFY.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
-- PHOENIXLTD.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - PNB.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - COHANCE.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - BLUESTARCO.NS: Disagreement: ['trend_following', 'relative_strength', 'news_event_risk', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - TECHM.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
-- ZENSARTECH.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
-- BANKINDIA.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - IGIL.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
+- PHOENIXLTD.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - EIHOTEL.NS: Disagreement: ['trend_following', 'relative_strength', 'news_event_risk', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - ICICIBANK.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - TCS.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
-- NAVINFLUOR.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['volatility_risk', 'portfolio_fit'] negative.
+- HCLTECH.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - HDFCBANK.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - BANKBARODA.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - DIVISLAB.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['volatility_risk', 'portfolio_fit'] negative.
 - BEML.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
-- HCLTECH.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
-- KALYANKJIL.NS: Disagreement: ['trend_following', 'relative_strength', 'news_event_risk', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
+- TATAELXSI.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
+- NAVINFLUOR.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['volatility_risk', 'portfolio_fit'] negative.
 - FLUOROCHEM.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
+- KALYANKJIL.NS: Disagreement: ['trend_following', 'relative_strength', 'news_event_risk', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - AXISBANK.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - RKFORGE.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - TATACHEM.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - PRESTIGE.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - KPRMILL.NS: Disagreement: ['trend_following', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- SUNTV.NS: Disagreement: ['relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - TATACONSUM.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - BOSCHLTD.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['volatility_risk', 'portfolio_fit'] negative.
 - HINDUNILVR.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
-- SIGNATURE.NS: Disagreement: ['trend_following', 'relative_strength', 'news_event_risk', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
+- SUNTV.NS: Disagreement: ['relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - SBIN.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - ADANIPORTS.NS: Disagreement: ['trend_following', 'breakout', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - LALPATHLAB.NS: Disagreement: ['trend_following', 'breakout', 'news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- SIGNATURE.NS: Disagreement: ['trend_following', 'relative_strength', 'news_event_risk', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - MARICO.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - ITC.NS: Disagreement: ['trend_following', 'relative_strength'] positive vs ['volatility_risk', 'portfolio_fit'] negative.
 - CRAFTSMAN.NS: Disagreement: ['trend_following', 'breakout', 'volatility_risk'] positive vs ['relative_strength', 'portfolio_fit'] negative.
@@ -81,50 +80,44 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - CEATLTD.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - JKTYRE.NS: Disagreement: ['trend_following', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - BHARTIARTL.NS: Disagreement: ['portfolio_fit'] positive vs ['volatility_risk'] negative.
-- ANTHEM.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
-- SRF.NS: Disagreement: ['trend_following', 'news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - URBANCO.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - KFINTECH.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - AFFLE.NS: Disagreement: ['trend_following', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- STARHEALTH.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
-- WOCKPHARMA.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- TRIDENT.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - MEDANTA.NS: Disagreement: ['trend_following', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - AEGISVOPAK.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- SRF.NS: Disagreement: ['trend_following', 'news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - DEEPAKFERT.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - GRAPHITE.NS: Disagreement: ['trend_following', 'breakout', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - LENSKART.NS: Disagreement: ['breakout', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - EICHERMOT.NS: Disagreement: ['trend_following', 'news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - AIIL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- ETERNAL.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
+- STARHEALTH.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - MPHASIS.NS: Disagreement: ['portfolio_fit'] positive vs ['volatility_risk'] negative.
-- TRIDENT.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - CDSL.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - BALKRISIND.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- PWL.NS: Disagreement: ['trend_following', 'relative_strength', 'news_event_risk', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - RBLBANK.NS: Disagreement: ['trend_following', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - LICHSGFIN.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - LT.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- MAHABANK.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - HDFCLIFE.NS: Disagreement: ['portfolio_fit'] positive vs ['volatility_risk'] negative.
 - IREDA.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
+- WOCKPHARMA.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'mean_reversion', 'volatility_risk'] negative.
 - APOLLOHOSP.NS: Disagreement: ['trend_following', 'breakout', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - SAGILITY.NS: Disagreement: ['trend_following', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - CHOLAFIN.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - M&M.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - RELIANCE.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- ENGINERSIN.NS: Disagreement: ['trend_following', 'relative_strength', 'news_event_risk', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - ELECON.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - LICI.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- TATAELXSI.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - COROMANDEL.NS: Disagreement: ['trend_following', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - ULTRACEMCO.NS: Disagreement: ['trend_following', 'news_event_risk'] positive vs ['volatility_risk', 'portfolio_fit'] negative.
 - AEGISLOG.NS: Disagreement: ['trend_following', 'news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - LGEINDIA.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
+- FORCEMOT.NS: Disagreement: ['trend_following', 'relative_strength'] positive vs ['portfolio_fit'] negative.
 - CHOICEIN.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - JSWSTEEL.NS: Disagreement: ['trend_following', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - NUVOCO.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - BIOCON.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- GABRIEL.NS: Disagreement: ['portfolio_fit'] positive vs ['volatility_risk'] negative.
 - ENRIN.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - LTM.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - NATCOPHARM.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
@@ -133,12 +126,13 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - VIJAYA.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - BLS.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - KPIL.NS: Disagreement: ['mean_reversion', 'news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- VOLTAS.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - BAJFINANCE.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - GRSE.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- KPITTECH.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - CHALET.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - GLAXO.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - UNITDSPR.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- VBL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - DEEPAKNTR.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - TATACAP.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - KIMS.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
@@ -152,6 +146,7 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - SYRMA.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - AJANTPHARM.NS: Disagreement: ['mean_reversion', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - PINELABS.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- VOLTAS.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - ASIANPAINT.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - BEL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - ABB.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
@@ -165,18 +160,15 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - IEX.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - PARADEEP.NS: Disagreement: ['mean_reversion', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - VTL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- VBL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - CAMS.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- GODREJPROP.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- DATAPATTNS.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'mean_reversion'] negative.
-- GVT&D.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - HINDZINC.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - IRCON.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - BHEL.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - JSWINFRA.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- JINDALSTEL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
+- SCHNEIDER.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - BLUEDART.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - PNBHOUSING.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- JAINREC.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - NUVAMA.NS: Disagreement: ['mean_reversion', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - CASTROLIND.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - TIMKEN.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
@@ -186,39 +178,45 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - WHIRLPOOL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - KAJARIACER.NS: Disagreement: ['mean_reversion', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - NEULANDLAB.NS: Disagreement: ['volatility_risk'] positive vs ['relative_strength', 'portfolio_fit'] negative.
+- APOLLOTYRE.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
+- PGEL.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - LTF.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - MINDACORP.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - ABCAPITAL.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
+- GODREJPROP.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
+- HEXT.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - ASTERDM.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - BELRISE.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- GVT&D.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - LTFOODS.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - MAZDOCK.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - BLUEJET.NS: Disagreement: ['mean_reversion', 'news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
-- BRIGADE.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - DABUR.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - UPL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - GALLANTT.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- JINDALSTEL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - NETWEB.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - RAINBOW.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
-- SCHNEIDER.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - IGL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
-- JAINREC.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - SUNPHARMA.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - TATACOMM.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - WELCORP.NS: Disagreement: ['mean_reversion', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - CCL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- NAUKRI.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - TBOTEK.NS: Disagreement: ['mean_reversion', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - UCOBANK.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - UBL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
-- APOLLOTYRE.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - JSWCEMENT.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
-- PGEL.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- YESBANK.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- BALRAMCHIN.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - CEMPRO.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - JUBLINGREA.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- HEXT.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - MARUTI.NS: Disagreement: ['trend_following'] positive vs ['relative_strength', 'volatility_risk', 'portfolio_fit'] negative.
 - NBCC.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- ENDURANCE.NS: Disagreement: ['trend_following', 'news_event_risk', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
+- INDUSINDBK.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - OFSS.NS: Disagreement: ['mean_reversion', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- BRIGADE.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - MGL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - RAILTEL.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - DCMSHRIRAM.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
@@ -232,9 +230,7 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - TORNTPHARM.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - GILLETTE.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - MOTHERSON.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
-- YESBANK.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - ARE&M.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- BALRAMCHIN.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - CIEINDIA.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - GMRAIRPORT.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - JMFINANCIL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
@@ -245,12 +241,10 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - CGCL.NS: Disagreement: ['mean_reversion', 'news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - HUDCO.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - IDBI.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- INDUSINDBK.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - TARIL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - IPCALAB.NS: Disagreement: ['mean_reversion', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - NHPC.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - POLICYBZR.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
-- HSCL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - DEVYANI.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - NCC.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - NAVA.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
@@ -260,7 +254,6 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - CARBORUNIV.NS: Disagreement: ['mean_reversion', 'news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - COALINDIA.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - PFIZER.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- TENNIND.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - BANDHANBNK.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - BIKAJI.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - JSL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
@@ -271,11 +264,11 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - CGPOWER.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - GRANULES.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - JKCEMENT.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
+- SAMMAANCAP.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - ABREL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - LUPIN.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - EIDPARRY.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - OLECTRA.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- WAAREEENER.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - HINDALCO.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - IDFCFIRSTB.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - JSWENERGY.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
@@ -283,23 +276,25 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - SPLPETRO.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - RITES.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - SAPPHIRE.NS: Disagreement: ['mean_reversion', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- SONATSOFTW.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - ZYDUSWELL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - JINDALSAW.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - TATATECH.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - AARTIIND.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- AMBER.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - IRFC.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - NIVABUPA.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - AADHARHFC.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - BAJAJHFL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - CHENNPETRO.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - GPIL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
+- IKS.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - M&MFIN.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - OIL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - ADANIENT.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - CANFINHOME.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - CLEAN.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - NAM-INDIA.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- TENNIND.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - USHAMART.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - AUBANK.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - CHAMBLFERT.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
@@ -317,32 +312,31 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - COCHINSHIP.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - HEROMOTOCO.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - HINDCOPPER.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- CONCOR.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- WAAREEENER.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- CONCOR.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - HAVELLS.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - NLCINDIA.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - PIDILITIND.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
-- ADANIPOWER.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - CESC.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - GRASIM.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - RECLTD.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- SONATSOFTW.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - BPCL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - FORTIS.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - SAIL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - SUZLON.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- AMBER.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - AMBUJACEM.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - EMMVEE.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- IKS.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - MFSL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - TECHNOE.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - AWL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- TITAN.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - ECLERX.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - MAPMYINDIA.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - CRISIL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - IRCTC.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - TMCV.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - TRAVELFOOD.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- EXIDEIND.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - FINCABLES.NS: Disagreement: ['mean_reversion', 'volatility_risk'] positive vs ['trend_following', 'relative_strength', 'portfolio_fit'] negative.
 - NATIONALUM.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - ONGC.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
@@ -359,6 +353,7 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - HOMEFIRST.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - NMDC.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - SOLARINDS.NS: Disagreement: ['news_event_risk'] positive vs ['relative_strength', 'portfolio_fit'] negative.
+- ADANIENSOL.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - POWERGRID.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - NIACL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - NSLNISP.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
@@ -367,8 +362,8 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - RAMCOCEM.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - BHARTIHEXA.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - PFC.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- TITAN.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - SUPREMEIND.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- EXIDEIND.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - CUB.NS: Disagreement: ['mean_reversion', 'news_event_risk', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - GODIGIT.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - LINDEINDIA.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
@@ -383,10 +378,9 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - PAYTM.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - ABLBL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - ATUL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- ANTHEM.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['mean_reversion', 'volatility_risk'] negative.
 - KEC.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- BHARATFORG.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'mean_reversion', 'volatility_risk'] negative.
 - JPPOWER.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- ADANIENSOL.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'mean_reversion'] negative.
 - TATAPOWER.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - ADANIGREEN.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - NTPC.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
@@ -394,6 +388,8 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - AAVAS.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - BAYERCROP.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - ESCORTS.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
+- HFCL.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
+- GODREJIND.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - KIRLOSENG.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - AIAENG.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - GODFRYPHLP.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
@@ -406,96 +402,95 @@ CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), DEEPAKNTR.NS(49.5), TATACAP.
 - DALBHARAT.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - PREMIERENE.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - SUMICHEM.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- REDINGTON.NS: Disagreement: ['news_event_risk'] positive vs ['trend_following', 'relative_strength', 'portfolio_fit'] negative.
-- LLOYDSME.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - RPOWER.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - FIVESTAR.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - JWL.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - TATAINVEST.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - ABSLAMC.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- HFCL.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - TRITURBINE.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - THERMAX.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- GODREJIND.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
+- OLAELEC.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - INOXWIND.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - TEJASNET.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - ANANTRAJ.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - FIRSTCRY.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - HYUNDAI.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - RHIM.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
+- REDINGTON.NS: Disagreement: ['news_event_risk'] positive vs ['trend_following', 'relative_strength', 'portfolio_fit'] negative.
+- LLOYDSME.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - TEGA.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- LATENTVIEW.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- POLYCAB.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
-- KEI.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - ZFCVINDIA.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - CAPLIPOINT.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - 3MINDIA.NS: Disagreement: ['volatility_risk'] positive vs ['trend_following', 'relative_strength', 'portfolio_fit'] negative.
 - CREDITACC.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - INDIACEM.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- IFCI.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- POLYCAB.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - HDBFS.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
+- KEI.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
+- LATENTVIEW.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - MANAPPURAM.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - IIFL.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - TMPV.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
+- GABRIEL.NS: Disagreement: ['portfolio_fit'] positive vs ['volatility_risk'] negative.
 - VMM.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
-- AFCONS.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - APTUS.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - COLPAL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
+- PIIND.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- IFCI.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - TATASTEEL.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - TTML.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- PIIND.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - CROMPTON.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
-- HONAUT.NS: Disagreement: ['volatility_risk'] positive vs ['trend_following', 'relative_strength', 'portfolio_fit'] negative.
-- RRKABEL.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
-- KPITTECH.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
-- KAYNES.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - SWIGGY.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
+- DATAPATTNS.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
+- HONAUT.NS: Disagreement: ['volatility_risk'] positive vs ['trend_following', 'relative_strength', 'portfolio_fit'] negative.
+- KAYNES.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - APLAPOLLO.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - CANHLIFE.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - JSWDULUX.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
-- NAUKRI.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
-- ENDURANCE.NS: Disagreement: ['trend_following', 'news_event_risk', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
-- SAMMAANCAP.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
-- OLAELEC.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
+- HSCL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
+- BHARATFORG.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
+- ADANIPOWER.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'mean_reversion'] negative.
+- AFCONS.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
+- RRKABEL.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 
 ## 🤔 Why no trade (selected)
 - ABDL.NS (WATCH, 81.3): Final 81.3/100 -> WATCH [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, volatility_risk=94. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).
 - THELEELA.NS (WATCH, 80.5): Final 80.5/100 -> WATCH [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, volatility_risk=87. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).
 - ACUTAAS.NS (WATCH, 79.5): Final 79.5/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=94, trend_following=90. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).
+- MOTILALOFS.NS (WATCH, 79.5): Final 79.5/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, volatility_risk=88. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).
 - GROWW.NS (WATCH, 79.3): Final 79.3/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=92, trend_following=90. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).
-- CPPLUS.NS (WATCH, 79.0): Final 79.0/100 -> WATCH [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).
 - BSE.NS (WATCH, 78.8): Final 78.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=92, volatility_risk=85. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).
-- MOTILALOFS.NS (WATCH, 78.3): Final 78.3/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).
-- ATHERENERG.NS (WATCH, 77.3): Final 77.3/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).
+- SONACOMS.NS (WATCH, 77.2): Final 77.2/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).
+- MANKIND.NS (WATCH, 77.1): Final 77.1/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=93, trend_following=87. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).
 
 ## 📊 Market-data usage
-- Provider: `yfinance` · calls today: 0 · total this month: 9549 (no API-key quota)
+- Provider: `yfinance` · calls today: 502 · total this month: 10051 (no API-key quota)
 
 ## 🧪 Data-quality warnings
 - Already held — adding would require averaging (blocked) and reduces diversification.
 - DataQuality:DATA_INSUFFICIENT
 - No relevant news; strategy does not contribute.
-- Share price ₹10304 exceeds per-trade cap ₹10000.
-- Share price ₹11424 exceeds per-trade cap ₹10000.
-- Share price ₹11508 exceeds per-trade cap ₹10000.
-- Share price ₹12235 exceeds per-trade cap ₹10000.
-- Share price ₹12554 exceeds per-trade cap ₹10000.
-- Share price ₹12628 exceeds per-trade cap ₹10000.
-- Share price ₹128070 exceeds per-trade cap ₹10000.
-- Share price ₹12895 exceeds per-trade cap ₹10000.
-- Share price ₹13500 exceeds per-trade cap ₹10000.
-- Share price ₹15817 exceeds per-trade cap ₹10000.
-- Share price ₹20200 exceeds per-trade cap ₹10000.
-- Share price ₹21620 exceeds per-trade cap ₹10000.
-- Share price ₹23725 exceeds per-trade cap ₹10000.
-- Share price ₹23870 exceeds per-trade cap ₹10000.
-- Share price ₹24070 exceeds per-trade cap ₹10000.
-- Share price ₹27840 exceeds per-trade cap ₹10000.
-- Share price ₹28270 exceeds per-trade cap ₹10000.
-- Share price ₹29035 exceeds per-trade cap ₹10000.
-- Share price ₹31100 exceeds per-trade cap ₹10000.
-- Share price ₹31705 exceeds per-trade cap ₹10000.
-- Share price ₹56900 exceeds per-trade cap ₹10000.
+- Share price ₹10250 exceeds per-trade cap ₹10000.
+- Share price ₹11410 exceeds per-trade cap ₹10000.
+- Share price ₹11507 exceeds per-trade cap ₹10000.
+- Share price ₹12307 exceeds per-trade cap ₹10000.
+- Share price ₹12559 exceeds per-trade cap ₹10000.
+- Share price ₹12705 exceeds per-trade cap ₹10000.
+- Share price ₹128520 exceeds per-trade cap ₹10000.
+- Share price ₹13625 exceeds per-trade cap ₹10000.
+- Share price ₹13666 exceeds per-trade cap ₹10000.
+- Share price ₹15661 exceeds per-trade cap ₹10000.
+- Share price ₹20250 exceeds per-trade cap ₹10000.
+- Share price ₹21760 exceeds per-trade cap ₹10000.
+- Share price ₹24025 exceeds per-trade cap ₹10000.
+- Share price ₹24190 exceeds per-trade cap ₹10000.
+- Share price ₹24815 exceeds per-trade cap ₹10000.
+- Share price ₹27825 exceeds per-trade cap ₹10000.
+- Share price ₹28175 exceeds per-trade cap ₹10000.
+- Share price ₹29250 exceeds per-trade cap ₹10000.
+- Share price ₹31780 exceeds per-trade cap ₹10000.
+- Share price ₹31895 exceeds per-trade cap ₹10000.
+- Share price ₹56475 exceeds per-trade cap ₹10000.
 - Trailing 50-session average unavailable; the 1-month graph is not used as the trend.
 - Trailing 60-session excess return unavailable; one-day move is not used.
 - Trailing averages unavailable; a short pullback on the 1-month graph is not used.
