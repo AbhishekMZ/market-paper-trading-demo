@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-10T06:46:10+05:30",
+  "as_of": "2026-12-11T02:17:52+05:30",
   "starting_capital": 10000.0,
   "monthly_capital": 10000.0,
-  "cash": 703.31,
-  "holdings_value": 7039.14,
-  "total_value": 8982.15,
-  "realized_pnl": -1017.85,
+  "cash": 5.94,
+  "holdings_value": 8957.71,
+  "total_value": 8963.65,
+  "realized_pnl": -1036.35,
   "unrealized_pnl": 0.0,
   "positions": [
     {
@@ -73,20 +73,38 @@
       "data_status": "DATA_ANOMALY"
     },
     {
-      "symbol": "ASAHIINDIA.NS",
+      "symbol": "ABDL.NS",
       "exchange": "NSE",
-      "name": "ASAHIINDIA.NS",
+      "name": "ABDL.NS",
+      "quantity": 2,
+      "avg_price": 840.55,
+      "invested": 1681.1,
+      "last_price": 840.55,
+      "current_value": 1681.1,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": -0.0,
+      "bot_owned": true,
+      "opened_at": "2026-12-11T02:17:52+05:30",
+      "signal_id": "sig_0638bd0e6bc4",
+      "risk_status": "OK",
+      "data_status": "OK"
+    },
+    {
+      "symbol": "GROWW.NS",
+      "exchange": "NSE",
+      "name": "GROWW.NS",
       "quantity": 1,
-      "avg_price": 1239.7,
-      "invested": 1239.7,
-      "last_price": 1239.7,
-      "current_value": 1239.7,
+      "avg_price": 237.47,
+      "invested": 237.47,
+      "last_price": 237.47,
+      "current_value": 237.47,
       "unrealized_pnl": 0.0,
       "unrealized_pnl_pct": 0.0,
       "bot_owned": true,
-      "opened_at": "2026-12-10T06:46:10+05:30",
-      "signal_id": "sig_069488b416a3",
-      "risk_status": "OK"
+      "opened_at": "2026-12-11T02:17:52+05:30",
+      "signal_id": "sig_591a75257286",
+      "risk_status": "OK",
+      "data_status": "OK"
     }
   ],
   "closed_positions": [
@@ -128,8 +146,21 @@
       "closed_at": "2026-12-02T23:33:58+05:30",
       "bot_owned": true,
       "reason": "Paper cash buffer: free ₹126 (20% of book)."
+    },
+    {
+      "symbol": "ASAHIINDIA.NS",
+      "exchange": "NSE",
+      "quantity": 1,
+      "avg_price": 1239.7,
+      "exit_price": 1221.2,
+      "realized_pnl": -18.5,
+      "realized_pnl_pct": -1.49,
+      "opened_at": "2026-12-10T06:46:10+05:30",
+      "closed_at": "2026-12-11T02:17:52+05:30",
+      "bot_owned": true,
+      "reason": "Paper cash buffer: free ₹1089 (20% of book)."
     }
   ],
   "peak_total_value": 10382.7,
-  "max_drawdown_pct": -13.49
+  "max_drawdown_pct": -13.67
 }
