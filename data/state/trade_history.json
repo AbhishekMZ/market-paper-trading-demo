@@ -10504,5 +10504,22 @@
     "signal_id": null,
     "timestamp": "2026-12-02T23:33:58+05:30",
     "realized_pnl": -16.05
+  },
+  {
+    "order_id": "ord_62729dab6039",
+    "symbol": "ASAHIINDIA.NS",
+    "side": "BUY",
+    "status": "FILLED",
+    "quantity": 1,
+    "filled_quantity": 1,
+    "price": 1239.7,
+    "amount": 1239.7,
+    "is_paper": true,
+    "broker_adapter": "paper",
+    "message": "Paper BUY filled at limit price.",
+    "reason": "Final 75.1/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80.",
+    "signal_id": "sig_069488b416a3",
+    "timestamp": "2026-12-10T06:46:10+05:30",
+    "realized_pnl": 0.0
   }
 ]

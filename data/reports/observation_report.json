@@ -1,24 +1,39 @@
 {
-  "as_of": "2026-12-10T04:13:38+05:30",
+  "as_of": "2026-12-10T06:46:10+05:30",
   "checkpoint": "open",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 4,
-  "triggers_this_run": 1,
-  "escalations": 0,
-  "actions_taken": [],
-  "blocked_actions": [],
-  "throttled": 1,
+  "triggers_this_run": 4,
+  "escalations": 3,
+  "actions_taken": [
+    {
+      "symbol": "ASAHIINDIA.NS",
+      "action": "PAPER_BUY",
+      "qty": 1,
+      "price": 1239.7,
+      "amount": 1239.7,
+      "order_id": "ord_62729dab6039"
+    }
+  ],
+  "blocked_actions": [
+    {
+      "symbol": "ATHERENERG.NS",
+      "blocked_by": "RISK_OR_LIMITS",
+      "trigger": "BUY_CANDIDATE_RECHECK"
+    }
+  ],
+  "throttled": 0,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 377,
-    "triggers_detected": 1735,
-    "escalations_created": 1086,
-    "paper_actions_from_triggers": 0,
-    "blocked_actions_from_triggers": 159,
+    "observation_runs": 378,
+    "triggers_detected": 1739,
+    "escalations_created": 1089,
+    "paper_actions_from_triggers": 1,
+    "blocked_actions_from_triggers": 160,
     "emails_sent_total": 0,
-    "last_run": "2026-12-10T04:13:38+05:30",
+    "last_run": "2026-12-10T06:46:10+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -30,16 +45,16 @@
       "REDINGTON.NS",
       "FINCABLES.NS",
       "ABDL.NS",
-      "ACUTAAS.NS",
       "GROWW.NS",
       "MOTILALOFS.NS",
+      "ACUTAAS.NS",
       "THELEELA.NS",
+      "ATHERENERG.NS",
       "ETERNAL.NS",
       "BSE.NS",
+      "ASAHIINDIA.NS",
       "SHYAMMETL.NS",
-      "SONACOMS.NS",
-      "DLF.NS",
-      "DRREDDY.NS"
+      "SONACOMS.NS"
     ],
     "open_positions_observed": [
       "ITC.NS",
@@ -65,22 +80,178 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_22856b4491a7",
-        "detected_at": "2026-12-10T04:11:41+05:30"
+        "created_escalation_id": "esc_b9ba8e2dd938",
+        "trigger_id": "trg_1240861552f6",
+        "detected_at": "2026-12-10T06:44:55+05:30"
+      },
+      {
+        "symbol": "ATHERENERG.NS",
+        "trigger_type": "GAP_MOVE",
+        "severity": "LOW",
+        "reason": "Gap +5.0% vs previous close.",
+        "company_name": "Ather Energy Ltd.",
+        "status": "DETECTED",
+        "source": "observation",
+        "price_at_detection": 2032.9000244140625,
+        "previous_price": null,
+        "change_pct": 4.9672,
+        "market_regime": "NEUTRAL",
+        "news_event_ids": [],
+        "data_quality_flags": [],
+        "recommended_next_step": "Focused re-analysis on an up gap.",
+        "requires_focused_analysis": true,
+        "blocks_action": false,
+        "created_escalation_id": "esc_832c2d207475",
+        "trigger_id": "trg_94358b45f5f2",
+        "detected_at": "2026-12-10T06:45:45+05:30"
+      },
+      {
+        "symbol": "ASAHIINDIA.NS",
+        "trigger_type": "LARGE_MOVE",
+        "severity": "MEDIUM",
+        "reason": "Moved +4.6% since last observation.",
+        "company_name": "Asahi India Glass Ltd.",
+        "status": "DETECTED",
+        "source": "observation",
+        "price_at_detection": 1239.699951171875,
+        "previous_price": null,
+        "change_pct": 4.58,
+        "market_regime": "NEUTRAL",
+        "news_event_ids": [],
+        "data_quality_flags": [],
+        "recommended_next_step": "",
+        "requires_focused_analysis": true,
+        "blocks_action": false,
+        "created_escalation_id": "esc_8ffc1153175d",
+        "trigger_id": "trg_b189d535d25a",
+        "detected_at": "2026-12-10T06:46:10+05:30"
+      },
+      {
+        "symbol": "ASAHIINDIA.NS",
+        "trigger_type": "GAP_MOVE",
+        "severity": "LOW",
+        "reason": "Gap +4.6% vs previous close.",
+        "company_name": "Asahi India Glass Ltd.",
+        "status": "DETECTED",
+        "source": "observation",
+        "price_at_detection": 1239.699951171875,
+        "previous_price": null,
+        "change_pct": 4.5807,
+        "market_regime": "NEUTRAL",
+        "news_event_ids": [],
+        "data_quality_flags": [],
+        "recommended_next_step": "Focused re-analysis on an up gap.",
+        "requires_focused_analysis": true,
+        "blocks_action": false,
+        "created_escalation_id": "esc_8ffc1153175d",
+        "trigger_id": "trg_474e0582f087",
+        "detected_at": "2026-12-10T06:46:10+05:30"
       }
     ],
-    "throttled": [
+    "throttled": [],
+    "escalations": [
+      {
+        "symbol": "ASAHIINDIA.NS",
+        "severity": "MEDIUM",
+        "action_type": "PAPER_BUY_ALLOWED",
+        "reason": "Moved +4.6% since last observation.",
+        "trigger_ids": [
+          "trg_b189d535d25a",
+          "trg_474e0582f087"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": true,
+        "focused_analysis_result": {
+          "symbol": "ASAHIINDIA.NS",
+          "score": 75.1,
+          "label": "BUY_SMALL_PAPER",
+          "previous_label": "WATCH",
+          "valid_opportunity": true,
+          "action_allowed": true,
+          "manual_review": false,
+          "blocked_by": null,
+          "news_risk_level": "NONE",
+          "data_quality_verdict": "OK",
+          "market_regime": "NEUTRAL",
+          "reason": "Final 75.1/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80.",
+          "strengthened": true
+        },
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Swift paper buy: 1 @ ₹1239.7 (all gates passed).",
+        "escalation_id": "esc_8ffc1153175d",
+        "created_at": "2026-12-10T06:46:10+05:30",
+        "expires_at": "2026-12-10T06:46:10+05:30"
+      },
       {
         "symbol": "REDINGTON.NS",
-        "trigger": "GAP_MOVE",
-        "reason": "cooldown"
+        "severity": "LOW",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Gap -3.1% vs previous close.",
+        "trigger_ids": [
+          "trg_1240861552f6"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": false,
+        "focused_analysis_result": null,
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Logged for observation.",
+        "escalation_id": "esc_b9ba8e2dd938",
+        "created_at": "2026-12-10T06:46:10+05:30",
+        "expires_at": "2026-12-10T06:46:10+05:30"
+      },
+      {
+        "symbol": "ATHERENERG.NS",
+        "severity": "LOW",
+        "action_type": "BLOCKED_BY_RISK",
+        "reason": "Gap +5.0% vs previous close.",
+        "trigger_ids": [
+          "trg_94358b45f5f2"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": true,
+        "focused_analysis_result": {
+          "symbol": "ATHERENERG.NS",
+          "score": 76.1,
+          "label": "BUY_SMALL_PAPER",
+          "previous_label": "WATCH",
+          "valid_opportunity": true,
+          "action_allowed": true,
+          "manual_review": false,
+          "blocked_by": null,
+          "news_risk_level": "NONE",
+          "data_quality_verdict": "OK",
+          "market_regime": "NEUTRAL",
+          "reason": "Final 76.1/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80.",
+          "strengthened": true
+        },
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Qualified on score but blocked by risk/limits at execution.",
+        "escalation_id": "esc_832c2d207475",
+        "created_at": "2026-12-10T06:46:10+05:30",
+        "expires_at": "2026-12-10T06:46:10+05:30"
       }
     ],
-    "escalations": [],
-    "actions_taken": [],
-    "blocked_actions": [],
+    "actions_taken": [
+      {
+        "symbol": "ASAHIINDIA.NS",
+        "action": "PAPER_BUY",
+        "qty": 1,
+        "price": 1239.7,
+        "amount": 1239.7,
+        "order_id": "ord_62729dab6039"
+      }
+    ],
+    "blocked_actions": [
+      {
+        "symbol": "ATHERENERG.NS",
+        "blocked_by": "RISK_OR_LIMITS",
+        "trigger": "BUY_CANDIDATE_RECHECK"
+      }
+    ],
     "emails_sent": 0,
-    "as_of": "2026-12-10T04:11:16+05:30"
+    "as_of": "2026-12-10T06:44:46+05:30"
   }
 }

@@ -464,7 +464,7 @@ KPITTECH.NS(49.8), CHALET.NS(49.6), GLAXO.NS(49.6), UNITDSPR.NS(49.6), VBL.NS(49
 - MANKIND.NS (WATCH, 77.1): Final 77.1/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=93, trend_following=87. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).
 
 ## 📊 Market-data usage
-- Provider: `yfinance` · calls today: 502 · total this month: 10051 (no API-key quota)
+- Provider: `yfinance` · calls today: 1006 · total this month: 10555 (no API-key quota)
 
 ## 🧪 Data-quality warnings
 - Already held — adding would require averaging (blocked) and reduces diversification.

@@ -1,7 +1,106 @@
 {
-  "as_of": "2026-12-10T04:13:38+05:30",
+  "as_of": "2026-12-10T06:46:10+05:30",
   "checkpoint": "open",
-  "open_escalations": [],
-  "actions_taken": [],
-  "blocked_actions": []
+  "open_escalations": [
+    {
+      "symbol": "ASAHIINDIA.NS",
+      "severity": "MEDIUM",
+      "action_type": "PAPER_BUY_ALLOWED",
+      "reason": "Moved +4.6% since last observation.",
+      "trigger_ids": [
+        "trg_b189d535d25a",
+        "trg_474e0582f087"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "ASAHIINDIA.NS",
+        "score": 75.1,
+        "label": "BUY_SMALL_PAPER",
+        "previous_label": "WATCH",
+        "valid_opportunity": true,
+        "action_allowed": true,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 75.1/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80.",
+        "strengthened": true
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Swift paper buy: 1 @ ₹1239.7 (all gates passed).",
+      "escalation_id": "esc_8ffc1153175d",
+      "created_at": "2026-12-10T06:46:10+05:30",
+      "expires_at": "2026-12-10T06:46:10+05:30"
+    },
+    {
+      "symbol": "REDINGTON.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -3.1% vs previous close.",
+      "trigger_ids": [
+        "trg_1240861552f6"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_b9ba8e2dd938",
+      "created_at": "2026-12-10T06:46:10+05:30",
+      "expires_at": "2026-12-10T06:46:10+05:30"
+    },
+    {
+      "symbol": "ATHERENERG.NS",
+      "severity": "LOW",
+      "action_type": "BLOCKED_BY_RISK",
+      "reason": "Gap +5.0% vs previous close.",
+      "trigger_ids": [
+        "trg_94358b45f5f2"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "ATHERENERG.NS",
+        "score": 76.1,
+        "label": "BUY_SMALL_PAPER",
+        "previous_label": "WATCH",
+        "valid_opportunity": true,
+        "action_allowed": true,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 76.1/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80.",
+        "strengthened": true
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Qualified on score but blocked by risk/limits at execution.",
+      "escalation_id": "esc_832c2d207475",
+      "created_at": "2026-12-10T06:46:10+05:30",
+      "expires_at": "2026-12-10T06:46:10+05:30"
+    }
+  ],
+  "actions_taken": [
+    {
+      "symbol": "ASAHIINDIA.NS",
+      "action": "PAPER_BUY",
+      "qty": 1,
+      "price": 1239.7,
+      "amount": 1239.7,
+      "order_id": "ord_62729dab6039"
+    }
+  ],
+  "blocked_actions": [
+    {
+      "symbol": "ATHERENERG.NS",
+      "blocked_by": "RISK_OR_LIMITS",
+      "trigger": "BUY_CANDIDATE_RECHECK"
+    }
+  ]
 }

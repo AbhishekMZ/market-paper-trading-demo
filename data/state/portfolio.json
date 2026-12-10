@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-10T02:34:28+05:30",
+  "as_of": "2026-12-10T06:46:10+05:30",
   "starting_capital": 10000.0,
   "monthly_capital": 10000.0,
-  "cash": 1943.01,
+  "cash": 703.31,
   "holdings_value": 7039.14,
   "total_value": 8982.15,
   "realized_pnl": -1017.85,
@@ -71,6 +71,22 @@
       "opened_at": "2026-10-14T16:15:46+05:30",
       "risk_status": "OK",
       "data_status": "DATA_ANOMALY"
+    },
+    {
+      "symbol": "ASAHIINDIA.NS",
+      "exchange": "NSE",
+      "name": "ASAHIINDIA.NS",
+      "quantity": 1,
+      "avg_price": 1239.7,
+      "invested": 1239.7,
+      "last_price": 1239.7,
+      "current_value": 1239.7,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "bot_owned": true,
+      "opened_at": "2026-12-10T06:46:10+05:30",
+      "signal_id": "sig_069488b416a3",
+      "risk_status": "OK"
     }
   ],
   "closed_positions": [
