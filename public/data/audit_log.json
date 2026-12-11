@@ -1,5 +1,25 @@
 [
   {
+    "ts": "2026-12-11T09:19:11+05:30",
+    "event": "OBSERVATION_RUN",
+    "checkpoint": "open",
+    "triggers": 7,
+    "escalations": 5,
+    "actions": 0,
+    "blocked": 2
+  },
+  {
+    "ts": "2026-12-11T09:17:34+05:30",
+    "event": "EMAIL",
+    "details": {
+      "trades": {
+        "sent": false,
+        "reason": "Email disabled or credentials/recipient missing.",
+        "recipient": "sahabhi115@gmail.com"
+      }
+    }
+  },
+  {
     "ts": "2026-12-11T09:17:32+05:30",
     "event": "SIGNAL_EVALUATED",
     "symbol": "SWIGGY.NS",
@@ -14508,60 +14528,6 @@
     "broker_adapter": "paper",
     "execution_mode": "paper",
     "estimated_costs": 31.63,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-11T09:17:32+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "ACUTAAS.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 79.5,
-    "strategy_contributions": {
-      "trend_following": 90.4,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 93.9,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "BUY_SMALL_PAPER",
-    "reason": "Final 79.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=94, trend_following=90.",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 30.13,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-11T09:17:32+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "ABDL.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 81.3,
-    "strategy_contributions": {
-      "trend_following": 100.0,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 94.5,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "PAPER_BUY",
-    "reason": "Final 81.3/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, volatility_risk=94.",
-    "paper_order_created": true,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 32.57,
     "warnings": [],
     "conflicts": []
   }
