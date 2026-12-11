@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-11T04:36:16+05:30",
+  "as_of": "2026-12-11T09:17:32+05:30",
   "starting_capital": 10000.0,
   "monthly_capital": 10000.0,
-  "cash": 119.81,
-  "holdings_value": 8843.84,
-  "total_value": 8963.65,
-  "realized_pnl": -1036.35,
+  "cash": 49.42,
+  "holdings_value": 8954.33,
+  "total_value": 9003.75,
+  "realized_pnl": -996.25,
   "unrealized_pnl": 0.0,
   "positions": [
     {
@@ -73,36 +73,36 @@
       "data_status": "DATA_ANOMALY"
     },
     {
-      "symbol": "THELEELA.NS",
+      "symbol": "ABDL.NS",
       "exchange": "NSE",
-      "name": "THELEELA.NS",
+      "name": "ABDL.NS",
       "quantity": 2,
-      "avg_price": 707.85,
-      "invested": 1415.7,
-      "last_price": 707.85,
-      "current_value": 1415.7,
+      "avg_price": 840.55,
+      "invested": 1681.1,
+      "last_price": 840.55,
+      "current_value": 1681.1,
       "unrealized_pnl": 0.0,
       "unrealized_pnl_pct": -0.0,
       "bot_owned": true,
-      "opened_at": "2026-12-11T04:36:16+05:30",
-      "signal_id": "sig_a010af89e75b",
+      "opened_at": "2026-12-11T09:17:32+05:30",
+      "signal_id": "sig_d5898f13c574",
       "risk_status": "OK",
       "data_status": "OK"
     },
     {
-      "symbol": "ANGELONE.NS",
+      "symbol": "GROWW.NS",
       "exchange": "NSE",
-      "name": "ANGELONE.NS",
+      "name": "GROWW.NS",
       "quantity": 1,
-      "avg_price": 389.0,
-      "invested": 389.0,
-      "last_price": 389.0,
-      "current_value": 389.0,
+      "avg_price": 234.09,
+      "invested": 234.09,
+      "last_price": 234.09,
+      "current_value": 234.09,
       "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
+      "unrealized_pnl_pct": -0.0,
       "bot_owned": true,
-      "opened_at": "2026-12-11T04:36:16+05:30",
-      "signal_id": "sig_6e92b599e276",
+      "opened_at": "2026-12-11T09:17:32+05:30",
+      "signal_id": "sig_da9f345b3689",
       "risk_status": "OK",
       "data_status": "OK"
     }
@@ -185,8 +185,34 @@
       "closed_at": "2026-12-11T04:36:16+05:30",
       "bot_owned": true,
       "reason": "Paper cash buffer: free ₹106 (20% of book)."
+    },
+    {
+      "symbol": "THELEELA.NS",
+      "exchange": "NSE",
+      "quantity": 2,
+      "avg_price": 707.85,
+      "exit_price": 729.15,
+      "realized_pnl": 42.6,
+      "realized_pnl_pct": 3.01,
+      "opened_at": "2026-12-11T04:36:16+05:30",
+      "closed_at": "2026-12-11T09:17:32+05:30",
+      "bot_owned": true,
+      "reason": "Paper cash buffer: free ₹1681 (20% of book)."
+    },
+    {
+      "symbol": "ANGELONE.NS",
+      "exchange": "NSE",
+      "quantity": 1,
+      "avg_price": 389.0,
+      "exit_price": 386.5,
+      "realized_pnl": -2.5,
+      "realized_pnl_pct": -0.64,
+      "opened_at": "2026-12-11T04:36:16+05:30",
+      "closed_at": "2026-12-11T09:17:32+05:30",
+      "bot_owned": true,
+      "reason": "Paper cash buffer: free ₹223 (20% of book)."
     }
   ],
   "peak_total_value": 10382.7,
-  "max_drawdown_pct": -13.67
+  "max_drawdown_pct": -13.28
 }

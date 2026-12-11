@@ -1,11 +1,11 @@
 {
   "symbols": {
     "ITC.NS": {
-      "last_price": 300.5,
-      "change_pct": -0.4307,
+      "last_price": 300.70001220703125,
+      "change_pct": -0.1328,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-11T06:01:21+05:30"
+      "updated_at": "2026-12-11T09:17:43+05:30"
     },
     "RELIANCE.NS": {
       "last_price": 1324.199951171875,
@@ -22,11 +22,11 @@
       "updated_at": "2026-08-13T17:03:26+05:30"
     },
     "ICICIBANK.NS": {
-      "last_price": 1665.300048828125,
-      "change_pct": -0.072,
+      "last_price": 1653.4000244140625,
+      "change_pct": -0.3976,
       "news_risk_level": "HIGH",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-11T06:03:10+05:30"
+      "updated_at": "2026-12-11T09:18:43+05:30"
     },
     "LT.NS": {
       "last_price": 4057.0,
@@ -50,11 +50,11 @@
       "updated_at": "2026-07-10T17:39:30+05:30"
     },
     "HDFCBANK.NS": {
-      "last_price": 704.7999877929688,
-      "change_pct": -2.274,
-      "news_risk_level": "NONE",
+      "last_price": 854.5,
+      "change_pct": 0.0585,
+      "news_risk_level": "HIGH",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-10-05T17:37:58+05:30"
+      "updated_at": "2026-12-11T09:19:02+05:30"
     },
     "INFY.NS": {
       "last_price": 1153.4000244140625,
@@ -64,11 +64,11 @@
       "updated_at": "2026-07-30T14:59:03+05:30"
     },
     "TCS.NS": {
-      "last_price": 2693.0,
-      "change_pct": 0.9711,
+      "last_price": 2653.60009765625,
+      "change_pct": -0.618,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-11T06:03:18+05:30"
+      "updated_at": "2026-12-11T09:18:44+05:30"
     },
     "SUNPHARMA.NS": {
       "last_price": 2045.5,
@@ -141,11 +141,11 @@
       "updated_at": "2026-08-14T13:58:40+05:30"
     },
     "HCLTECH.NS": {
-      "last_price": 1415.699951171875,
-      "change_pct": -1.2486,
+      "last_price": 1549.5999755859375,
+      "change_pct": -0.4433,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-02T10:23:07+05:30"
+      "updated_at": "2026-12-11T09:18:54+05:30"
     },
     "JSWCEMENT.NS": {
       "last_price": 139.4499969482422,
@@ -435,11 +435,11 @@
       "updated_at": "2026-09-25T21:18:30+05:30"
     },
     "LAURUSLABS.NS": {
-      "last_price": 2715.5,
-      "change_pct": -1.2545,
+      "last_price": 2735.199951171875,
+      "change_pct": -0.1752,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-11T06:02:12+05:30"
+      "updated_at": "2026-12-11T09:18:19+05:30"
     },
     "LENSKART.NS": {
       "last_price": 684.8499755859375,
@@ -1086,11 +1086,11 @@
       "updated_at": "2026-08-26T16:51:24+05:30"
     },
     "UNIONBANK.NS": {
-      "last_price": 211.0,
-      "change_pct": -0.5655,
+      "last_price": 212.13999938964844,
+      "change_pct": -0.8321,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-11T06:03:02+05:30"
+      "updated_at": "2026-12-11T09:18:29+05:30"
     },
     "ETERNAL.NS": {
       "last_price": 379.3999938964844,
@@ -1191,11 +1191,11 @@
       "updated_at": "2026-08-31T17:42:29+05:30"
     },
     "AUROPHARMA.NS": {
-      "last_price": 1601.0999755859375,
-      "change_pct": 1.4125,
+      "last_price": 1878.0,
+      "change_pct": -1.1579,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-10-22T15:25:51+05:30"
+      "updated_at": "2026-12-11T09:19:11+05:30"
     },
     "ZFCVINDIA.NS": {
       "last_price": 2572.199951171875,
@@ -1429,11 +1429,11 @@
       "updated_at": "2026-10-22T15:25:34+05:30"
     },
     "REDINGTON.NS": {
-      "last_price": 324.0,
-      "change_pct": 2.9225,
+      "last_price": 309.5,
+      "change_pct": -2.4582,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-11T06:01:38+05:30"
+      "updated_at": "2026-12-11T09:17:43+05:30"
     },
     "SAPPHIRE.NS": {
       "last_price": 242.33999633789062,
@@ -1674,11 +1674,11 @@
       "updated_at": "2026-09-04T15:31:53+05:30"
     },
     "WELSPUNLIV.NS": {
-      "last_price": 291.8999938964844,
-      "change_pct": 1.5834,
+      "last_price": 286.5,
+      "change_pct": -1.5295,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-11T06:01:30+05:30"
+      "updated_at": "2026-12-11T09:17:43+05:30"
     },
     "BEML.NS": {
       "last_price": 2013.300048828125,
@@ -1849,11 +1849,11 @@
       "updated_at": "2026-09-25T21:17:48+05:30"
     },
     "FINCABLES.NS": {
-      "last_price": 1198.4000244140625,
-      "change_pct": 1.611,
+      "last_price": 1195.0999755859375,
+      "change_pct": -0.4664,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-11T06:01:46+05:30"
+      "updated_at": "2026-12-11T09:17:54+05:30"
     },
     "EMMVEE.NS": {
       "last_price": 339.75,
@@ -1919,11 +1919,11 @@
       "updated_at": "2026-12-11T06:02:03+05:30"
     },
     "GROWW.NS": {
-      "last_price": 237.47000122070312,
-      "change_pct": 0.3295,
+      "last_price": 234.1300048828125,
+      "change_pct": 0.0171,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-11T02:18:28+05:30"
+      "updated_at": "2026-12-11T09:18:10+05:30"
     },
     "MAXHEALTH.NS": {
       "last_price": 1068.0,
@@ -1933,11 +1933,11 @@
       "updated_at": "2026-09-21T16:36:37+05:30"
     },
     "ABDL.NS": {
-      "last_price": 840.5499877929688,
-      "change_pct": -2.528,
+      "last_price": 833.9500122070312,
+      "change_pct": -0.7852,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-11T02:18:19+05:30"
+      "updated_at": "2026-12-11T09:18:02+05:30"
     },
     "HDBFS.NS": {
       "last_price": 678.0,
@@ -2164,11 +2164,11 @@
       "updated_at": "2026-10-05T17:36:43+05:30"
     },
     "LEMONTREE.NS": {
-      "last_price": 123.16999816894531,
-      "change_pct": -0.2106,
+      "last_price": 124.48999786376953,
+      "change_pct": 1.0717,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-11T06:02:45+05:30"
+      "updated_at": "2026-12-11T09:18:19+05:30"
     },
     "APARINDS.NS": {
       "last_price": 18016.0,
@@ -2269,13 +2269,13 @@
       "updated_at": "2026-12-11T06:02:37+05:30"
     },
     "EIHOTEL.NS": {
-      "last_price": 349.45001220703125,
-      "change_pct": 0.648,
+      "last_price": 358.29998779296875,
+      "change_pct": 2.5326,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-11T06:02:53+05:30"
+      "updated_at": "2026-12-11T09:18:27+05:30"
     }
   },
-  "last_observation_at": "2026-12-11T06:03:18+05:30",
+  "last_observation_at": "2026-12-11T09:19:11+05:30",
   "last_regime": "NEUTRAL"
 }
