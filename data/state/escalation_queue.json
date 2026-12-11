@@ -1,74 +1,5 @@
 [
   {
-    "symbol": "HCLTECH.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +6.4% vs previous close.",
-    "trigger_ids": [
-      "trg_723a286209b0"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "HCLTECH.NS",
-      "score": 50.6,
-      "label": "NO_ACTION",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 50.6/100 -> NO_ACTION [regime NEUTRAL]. Top: relative_strength=100, trend_following=87, portfolio_fit=80. Penalties: extreme_daily_move. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: NO_ACTION — not a buy.",
-    "escalation_id": "esc_318df730995c",
-    "created_at": "2026-11-26T23:23:18+05:30",
-    "expires_at": "2026-11-26T23:23:18+05:30"
-  },
-  {
-    "symbol": "KOTAKBANK.NS",
-    "severity": "HIGH",
-    "action_type": "BLOCKED_BY_NEWS",
-    "reason": "High-risk adverse news.",
-    "trigger_ids": [
-      "trg_f07a364ea133"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Adverse news — buy blocked.",
-    "escalation_id": "esc_2487d309081c",
-    "created_at": "2026-11-27T20:34:51+05:30",
-    "expires_at": "2026-11-27T20:34:51+05:30"
-  },
-  {
-    "symbol": "HCLTECH.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -3.0% since last observation.",
-    "trigger_ids": [
-      "trg_f3c21966f51c",
-      "trg_745306f63df5"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_7356ca18264d",
-    "created_at": "2026-11-27T20:34:51+05:30",
-    "expires_at": "2026-11-27T20:34:51+05:30"
-  },
-  {
     "symbol": "FINCABLES.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2578,5 +2509,59 @@
     "escalation_id": "esc_a35bc02bd3aa",
     "created_at": "2026-12-11T09:19:11+05:30",
     "expires_at": "2026-12-11T09:19:11+05:30"
+  },
+  {
+    "symbol": "ICICIBANK.NS",
+    "severity": "HIGH",
+    "action_type": "BLOCKED_BY_NEWS",
+    "reason": "High-risk adverse news.",
+    "trigger_ids": [
+      "trg_2082e448c907"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Adverse news — buy blocked.",
+    "escalation_id": "esc_82fb033ecd4e",
+    "created_at": "2026-12-12T03:17:50+05:30",
+    "expires_at": "2026-12-12T03:17:50+05:30"
+  },
+  {
+    "symbol": "HDFCBANK.NS",
+    "severity": "HIGH",
+    "action_type": "BLOCKED_BY_NEWS",
+    "reason": "High-risk adverse news.",
+    "trigger_ids": [
+      "trg_f18742d4717b"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Adverse news — buy blocked.",
+    "escalation_id": "esc_9c7d4fb4e3bb",
+    "created_at": "2026-12-12T03:17:50+05:30",
+    "expires_at": "2026-12-12T03:17:50+05:30"
+  },
+  {
+    "symbol": "HCLTECH.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.0% vs previous close.",
+    "trigger_ids": [
+      "trg_2cc894987f91"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_b47c60a28b5c",
+    "created_at": "2026-12-12T03:17:50+05:30",
+    "expires_at": "2026-12-12T03:17:50+05:30"
   }
 ]

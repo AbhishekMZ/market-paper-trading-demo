@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11T09:19:11+05:30",
+  "as_of": "2026-12-12T03:17:50+05:30",
   "checkpoint": "open",
   "open_escalations": [
     {
@@ -8,7 +8,7 @@
       "action_type": "BLOCKED_BY_NEWS",
       "reason": "High-risk adverse news.",
       "trigger_ids": [
-        "trg_c20bfab14a73"
+        "trg_2082e448c907"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -16,41 +16,9 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Adverse news — buy blocked.",
-      "escalation_id": "esc_e88137b37c04",
-      "created_at": "2026-12-11T09:19:11+05:30",
-      "expires_at": "2026-12-11T09:19:11+05:30"
-    },
-    {
-      "symbol": "HCLTECH.NS",
-      "severity": "HIGH",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +9.5% since last observation.",
-      "trigger_ids": [
-        "trg_a20d64032e4c"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "HCLTECH.NS",
-        "score": 68.2,
-        "label": "WATCH",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 68.2/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-        "strengthened": true
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_024716c62dd3",
-      "created_at": "2026-12-11T09:19:11+05:30",
-      "expires_at": "2026-12-11T09:19:11+05:30"
+      "escalation_id": "esc_82fb033ecd4e",
+      "created_at": "2026-12-12T03:17:50+05:30",
+      "expires_at": "2026-12-12T03:17:50+05:30"
     },
     {
       "symbol": "HDFCBANK.NS",
@@ -58,8 +26,7 @@
       "action_type": "BLOCKED_BY_NEWS",
       "reason": "High-risk adverse news.",
       "trigger_ids": [
-        "trg_dd7c9dca2d60",
-        "trg_e6265128b699"
+        "trg_f18742d4717b"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -67,49 +34,17 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Adverse news — buy blocked.",
-      "escalation_id": "esc_3bec7d484392",
-      "created_at": "2026-12-11T09:19:11+05:30",
-      "expires_at": "2026-12-11T09:19:11+05:30"
+      "escalation_id": "esc_9c7d4fb4e3bb",
+      "created_at": "2026-12-12T03:17:50+05:30",
+      "expires_at": "2026-12-12T03:17:50+05:30"
     },
     {
-      "symbol": "AUROPHARMA.NS",
-      "severity": "HIGH",
+      "symbol": "HCLTECH.NS",
+      "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +17.3% since last observation.",
+      "reason": "Gap -3.0% vs previous close.",
       "trigger_ids": [
-        "trg_62c0a83d65f7"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "AUROPHARMA.NS",
-        "score": 67.5,
-        "label": "WATCH",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 67.5/100 -> WATCH [regime NEUTRAL]. Top: trend_following=90, portfolio_fit=80, breakout=70.",
-        "strengthened": true
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_0bc1c5e4121a",
-      "created_at": "2026-12-11T09:19:11+05:30",
-      "expires_at": "2026-12-11T09:19:11+05:30"
-    },
-    {
-      "symbol": "REDINGTON.NS",
-      "severity": "MEDIUM",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved -4.5% since last observation.",
-      "trigger_ids": [
-        "trg_46b6ad2e7818"
+        "trg_2cc894987f91"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -117,9 +52,9 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_a35bc02bd3aa",
-      "created_at": "2026-12-11T09:19:11+05:30",
-      "expires_at": "2026-12-11T09:19:11+05:30"
+      "escalation_id": "esc_b47c60a28b5c",
+      "created_at": "2026-12-12T03:17:50+05:30",
+      "expires_at": "2026-12-12T03:17:50+05:30"
     }
   ],
   "actions_taken": [],

@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-11T09:19:11+05:30",
+  "as_of": "2026-12-12T03:17:50+05:30",
   "checkpoint": "open",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 6,
-  "triggers_this_run": 7,
-  "escalations": 5,
+  "triggers_this_run": 3,
+  "escalations": 3,
   "actions_taken": [],
   "blocked_actions": [
     {
@@ -20,16 +20,16 @@
       "trigger": "HIGH_RISK_NEWS"
     }
   ],
-  "throttled": 1,
+  "throttled": 0,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 382,
-    "triggers_detected": 1765,
-    "escalations_created": 1104,
+    "observation_runs": 383,
+    "triggers_detected": 1768,
+    "escalations_created": 1107,
     "paper_actions_from_triggers": 1,
-    "blocked_actions_from_triggers": 166,
+    "blocked_actions_from_triggers": 168,
     "emails_sent_total": 0,
-    "last_run": "2026-12-11T09:19:11+05:30",
+    "last_run": "2026-12-12T03:17:50+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -62,48 +62,6 @@
     ],
     "triggers": [
       {
-        "symbol": "REDINGTON.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved -4.5% since last observation.",
-        "company_name": "REDINGTON.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 309.5,
-        "previous_price": null,
-        "change_pct": -4.48,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": false,
-        "blocks_action": false,
-        "created_escalation_id": "esc_a35bc02bd3aa",
-        "trigger_id": "trg_46b6ad2e7818",
-        "detected_at": "2026-12-11T09:17:43+05:30"
-      },
-      {
-        "symbol": "EIHOTEL.NS",
-        "trigger_type": "GAP_MOVE",
-        "severity": "LOW",
-        "reason": "Gap +2.5% vs previous close.",
-        "company_name": "EIH Ltd.",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 358.29998779296875,
-        "previous_price": null,
-        "change_pct": 2.5326,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "Focused re-analysis on an up gap.",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_c43fa9609f94",
-        "detected_at": "2026-12-11T09:18:27+05:30"
-      },
-      {
         "symbol": "ICICIBANK.NS",
         "trigger_type": "HIGH_RISK_NEWS",
         "severity": "HIGH",
@@ -111,7 +69,7 @@
         "company_name": "ICICI Bank Ltd.",
         "status": "DETECTED",
         "source": "observation",
-        "price_at_detection": 1653.4000244140625,
+        "price_at_detection": 1660.0,
         "previous_price": null,
         "change_pct": null,
         "market_regime": "NEUTRAL",
@@ -120,30 +78,30 @@
         "recommended_next_step": "Block any buy; review if held.",
         "requires_focused_analysis": false,
         "blocks_action": true,
-        "created_escalation_id": "esc_e88137b37c04",
-        "trigger_id": "trg_c20bfab14a73",
-        "detected_at": "2026-12-11T09:18:43+05:30"
+        "created_escalation_id": "esc_82fb033ecd4e",
+        "trigger_id": "trg_2082e448c907",
+        "detected_at": "2026-12-12T03:17:16+05:30"
       },
       {
         "symbol": "HCLTECH.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "HIGH",
-        "reason": "Moved +9.5% since last observation.",
+        "trigger_type": "GAP_MOVE",
+        "severity": "LOW",
+        "reason": "Gap -3.0% vs previous close.",
         "company_name": "HCL Technologies Ltd.",
         "status": "DETECTED",
         "source": "observation",
-        "price_at_detection": 1549.5999755859375,
+        "price_at_detection": 1556.5,
         "previous_price": null,
-        "change_pct": 9.46,
+        "change_pct": -2.9976,
         "market_regime": "NEUTRAL",
         "news_event_ids": [],
         "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": true,
+        "recommended_next_step": "Watch the down gap.",
+        "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_024716c62dd3",
-        "trigger_id": "trg_a20d64032e4c",
-        "detected_at": "2026-12-11T09:18:54+05:30"
+        "created_escalation_id": "esc_b47c60a28b5c",
+        "trigger_id": "trg_2cc894987f91",
+        "detected_at": "2026-12-12T03:17:33+05:30"
       },
       {
         "symbol": "HDFCBANK.NS",
@@ -153,7 +111,7 @@
         "company_name": "HDFC Bank Ltd.",
         "status": "DETECTED",
         "source": "observation",
-        "price_at_detection": 854.5,
+        "price_at_detection": 854.0,
         "previous_price": null,
         "change_pct": null,
         "market_regime": "NEUTRAL",
@@ -162,60 +120,12 @@
         "recommended_next_step": "Block any buy; review if held.",
         "requires_focused_analysis": false,
         "blocks_action": true,
-        "created_escalation_id": "esc_3bec7d484392",
-        "trigger_id": "trg_dd7c9dca2d60",
-        "detected_at": "2026-12-11T09:19:02+05:30"
-      },
-      {
-        "symbol": "HDFCBANK.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "HIGH",
-        "reason": "Moved +21.2% since last observation.",
-        "company_name": "HDFC Bank Ltd.",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 854.5,
-        "previous_price": null,
-        "change_pct": 21.24,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": "esc_3bec7d484392",
-        "trigger_id": "trg_e6265128b699",
-        "detected_at": "2026-12-11T09:19:02+05:30"
-      },
-      {
-        "symbol": "AUROPHARMA.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "HIGH",
-        "reason": "Moved +17.3% since last observation.",
-        "company_name": "Aurobindo Pharma Ltd.",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 1878.0,
-        "previous_price": null,
-        "change_pct": 17.29,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": "esc_0bc1c5e4121a",
-        "trigger_id": "trg_62c0a83d65f7",
-        "detected_at": "2026-12-11T09:19:11+05:30"
+        "created_escalation_id": "esc_9c7d4fb4e3bb",
+        "trigger_id": "trg_f18742d4717b",
+        "detected_at": "2026-12-12T03:17:41+05:30"
       }
     ],
-    "throttled": [
-      {
-        "symbol": "EIHOTEL.NS",
-        "trigger": "GAP_MOVE",
-        "reason": "max_escalations_per_run"
-      }
-    ],
+    "throttled": [],
     "escalations": [
       {
         "symbol": "ICICIBANK.NS",
@@ -223,7 +133,7 @@
         "action_type": "BLOCKED_BY_NEWS",
         "reason": "High-risk adverse news.",
         "trigger_ids": [
-          "trg_c20bfab14a73"
+          "trg_2082e448c907"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
@@ -231,41 +141,9 @@
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Adverse news — buy blocked.",
-        "escalation_id": "esc_e88137b37c04",
-        "created_at": "2026-12-11T09:19:11+05:30",
-        "expires_at": "2026-12-11T09:19:11+05:30"
-      },
-      {
-        "symbol": "HCLTECH.NS",
-        "severity": "HIGH",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Moved +9.5% since last observation.",
-        "trigger_ids": [
-          "trg_a20d64032e4c"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "HCLTECH.NS",
-          "score": 68.2,
-          "label": "WATCH",
-          "previous_label": "WATCH",
-          "valid_opportunity": false,
-          "action_allowed": false,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 68.2/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-          "strengthened": true
-        },
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_024716c62dd3",
-        "created_at": "2026-12-11T09:19:11+05:30",
-        "expires_at": "2026-12-11T09:19:11+05:30"
+        "escalation_id": "esc_82fb033ecd4e",
+        "created_at": "2026-12-12T03:17:50+05:30",
+        "expires_at": "2026-12-12T03:17:50+05:30"
       },
       {
         "symbol": "HDFCBANK.NS",
@@ -273,8 +151,7 @@
         "action_type": "BLOCKED_BY_NEWS",
         "reason": "High-risk adverse news.",
         "trigger_ids": [
-          "trg_dd7c9dca2d60",
-          "trg_e6265128b699"
+          "trg_f18742d4717b"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
@@ -282,49 +159,17 @@
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Adverse news — buy blocked.",
-        "escalation_id": "esc_3bec7d484392",
-        "created_at": "2026-12-11T09:19:11+05:30",
-        "expires_at": "2026-12-11T09:19:11+05:30"
+        "escalation_id": "esc_9c7d4fb4e3bb",
+        "created_at": "2026-12-12T03:17:50+05:30",
+        "expires_at": "2026-12-12T03:17:50+05:30"
       },
       {
-        "symbol": "AUROPHARMA.NS",
-        "severity": "HIGH",
+        "symbol": "HCLTECH.NS",
+        "severity": "LOW",
         "action_type": "OBSERVE_ONLY",
-        "reason": "Moved +17.3% since last observation.",
+        "reason": "Gap -3.0% vs previous close.",
         "trigger_ids": [
-          "trg_62c0a83d65f7"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "AUROPHARMA.NS",
-          "score": 67.5,
-          "label": "WATCH",
-          "previous_label": "WATCH",
-          "valid_opportunity": false,
-          "action_allowed": false,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 67.5/100 -> WATCH [regime NEUTRAL]. Top: trend_following=90, portfolio_fit=80, breakout=70.",
-          "strengthened": true
-        },
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_0bc1c5e4121a",
-        "created_at": "2026-12-11T09:19:11+05:30",
-        "expires_at": "2026-12-11T09:19:11+05:30"
-      },
-      {
-        "symbol": "REDINGTON.NS",
-        "severity": "MEDIUM",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Moved -4.5% since last observation.",
-        "trigger_ids": [
-          "trg_46b6ad2e7818"
+          "trg_2cc894987f91"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
@@ -332,9 +177,9 @@
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Logged for observation.",
-        "escalation_id": "esc_a35bc02bd3aa",
-        "created_at": "2026-12-11T09:19:11+05:30",
-        "expires_at": "2026-12-11T09:19:11+05:30"
+        "escalation_id": "esc_b47c60a28b5c",
+        "created_at": "2026-12-12T03:17:50+05:30",
+        "expires_at": "2026-12-12T03:17:50+05:30"
       }
     ],
     "actions_taken": [],
@@ -351,6 +196,6 @@
       }
     ],
     "emails_sent": 0,
-    "as_of": "2026-12-11T09:17:34+05:30"
+    "as_of": "2026-12-12T03:15:44+05:30"
   }
 }
