@@ -1,5 +1,36 @@
 [
   {
+    "ts": "2026-12-11T04:37:36+05:30",
+    "event": "OBSERVATION_RUN",
+    "checkpoint": "open",
+    "triggers": 5,
+    "escalations": 4,
+    "actions": 0,
+    "blocked": 1
+  },
+  {
+    "ts": "2026-12-11T04:37:36+05:30",
+    "event": "NO_TRADE",
+    "symbol": "ANGELONE.NS",
+    "message": "Price 389.00 exceeds per-trade cap 10000; cannot buy 1 share.",
+    "mode": "paper",
+    "broker_adapter": "paper",
+    "is_paper": true,
+    "signal_id": "sig_312ae266cb79",
+    "score": 72.4
+  },
+  {
+    "ts": "2026-12-11T04:36:18+05:30",
+    "event": "EMAIL",
+    "details": {
+      "trades": {
+        "sent": false,
+        "reason": "Email disabled or credentials/recipient missing.",
+        "recipient": "sahabhi115@gmail.com"
+      }
+    }
+  },
+  {
     "ts": "2026-12-11T04:36:16+05:30",
     "event": "SIGNAL_EVALUATED",
     "symbol": "DIXON.NS",
@@ -14485,87 +14516,6 @@
     "broker_adapter": "paper",
     "execution_mode": "paper",
     "estimated_costs": 28.99,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-11T04:36:16+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "CPPLUS.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 79.0,
-    "strategy_contributions": {
-      "trend_following": 100.0,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.3,
-      "volatility_risk": 75.0,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "BUY_SMALL_PAPER",
-    "reason": "Final 79.0/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, portfolio_fit=80.",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 31.9,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-11T04:36:16+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "ACUTAAS.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 79.5,
-    "strategy_contributions": {
-      "trend_following": 90.4,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 93.9,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "BUY_SMALL_PAPER",
-    "reason": "Final 79.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=94, trend_following=90.",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 30.65,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-11T04:36:16+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "THELEELA.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 80.5,
-    "strategy_contributions": {
-      "trend_following": 100.0,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 87.4,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "PAPER_BUY",
-    "reason": "Final 80.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, volatility_risk=87.",
-    "paper_order_created": true,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 34.91,
     "warnings": [],
     "conflicts": []
   }

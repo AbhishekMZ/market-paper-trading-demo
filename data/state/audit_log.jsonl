@@ -8147,3 +8147,4 @@
 {"ts": "2026-12-11T04:36:18+05:30", "event": "EMAIL", "details": {"trades": {"sent": false, "reason": "Email disabled or credentials/recipient missing.", "recipient": "sahabhi115@gmail.com"}}}
 {"ts": "2026-12-11T04:37:36+05:30", "event": "NO_TRADE", "symbol": "ANGELONE.NS", "message": "Price 389.00 exceeds per-trade cap 10000; cannot buy 1 share.", "mode": "paper", "broker_adapter": "paper", "is_paper": true, "signal_id": "sig_312ae266cb79", "score": 72.4}
 {"ts": "2026-12-11T04:37:36+05:30", "event": "OBSERVATION_RUN", "checkpoint": "open", "triggers": 5, "escalations": 4, "actions": 0, "blocked": 1}
+{"ts": "2026-12-11T06:03:19+05:30", "event": "OBSERVE_ONLY_RUN", "focused_symbol": null, "triggers": 4, "escalations": 1, "actions": 0}

@@ -1,142 +1,32 @@
 {
-  "as_of": "2026-12-11T04:37:36+05:30",
+  "as_of": "2026-12-11T06:03:18+05:30",
   "checkpoint": "open",
   "open_escalations": [
     {
-      "symbol": "ANGELONE.NS",
+      "symbol": "ICICIBANK.NS",
       "severity": "HIGH",
-      "action_type": "BLOCKED_BY_RISK",
-      "reason": "Moved +27.5% since last observation.",
+      "action_type": "BLOCKED_BY_NEWS",
+      "reason": "High-risk adverse news.",
       "trigger_ids": [
-        "trg_377e75ebe2cd"
+        "trg_e3817c0a6309"
       ],
       "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "ANGELONE.NS",
-        "score": 72.4,
-        "label": "BUY_SMALL_PAPER",
-        "previous_label": null,
-        "valid_opportunity": true,
-        "action_allowed": true,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 72.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=91, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
-        "strengthened": false
-      },
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
       "manual_review_required": false,
       "email_sent": false,
-      "final_decision": "Qualified on score but blocked by risk/limits at execution.",
-      "escalation_id": "esc_64491bca9ef0",
-      "created_at": "2026-12-11T04:37:36+05:30",
-      "expires_at": "2026-12-11T04:37:36+05:30"
-    },
-    {
-      "symbol": "REDINGTON.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap +2.9% vs previous close.",
-      "trigger_ids": [
-        "trg_63ba984390c6"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "REDINGTON.NS",
-        "score": 37.9,
-        "label": "DO_NOT_BUY",
-        "previous_label": null,
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 37.9/100 -> DO_NOT_BUY [regime NEUTRAL]. Top: news_event_risk=65, volatility_risk=54, mean_reversion=52. Disagreement: ['news_event_risk'] positive vs ['trend_following', 'relative_strength', 'portfolio_fit'] negative.",
-        "strengthened": false
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: DO_NOT_BUY — not a buy.",
-      "escalation_id": "esc_e7ab2ddad7fd",
-      "created_at": "2026-12-11T04:37:36+05:30",
-      "expires_at": "2026-12-11T04:37:36+05:30"
-    },
-    {
-      "symbol": "ZENSARTECH.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap +4.0% vs previous close.",
-      "trigger_ids": [
-        "trg_5b54cb081f43"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "ZENSARTECH.NS",
-        "score": 69.7,
-        "label": "WATCH",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 69.7/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-        "strengthened": true
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_3020abc325ca",
-      "created_at": "2026-12-11T04:37:36+05:30",
-      "expires_at": "2026-12-11T04:37:36+05:30"
-    },
-    {
-      "symbol": "BANKINDIA.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap +3.1% vs previous close.",
-      "trigger_ids": [
-        "trg_efab4a7f11ab"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "BANKINDIA.NS",
-        "score": 69.5,
-        "label": "WATCH",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 69.5/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=84, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-        "strengthened": true
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_89e1db00b46b",
-      "created_at": "2026-12-11T04:37:36+05:30",
-      "expires_at": "2026-12-11T04:37:36+05:30"
+      "final_decision": "Adverse news — buy blocked.",
+      "escalation_id": "esc_473448a3791a",
+      "created_at": "2026-12-11T06:03:18+05:30",
+      "expires_at": "2026-12-11T06:03:18+05:30"
     }
   ],
   "actions_taken": [],
   "blocked_actions": [
     {
-      "symbol": "ANGELONE.NS",
-      "blocked_by": "RISK_OR_LIMITS",
-      "trigger": "BUY_CANDIDATE_RECHECK"
+      "symbol": "ICICIBANK.NS",
+      "blocked_by": "NEWS",
+      "trigger": "HIGH_RISK_NEWS"
     }
   ]
 }
