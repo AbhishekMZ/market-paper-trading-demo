@@ -8705,3 +8705,4 @@
 {"ts": "2026-12-11T09:17:34+05:30", "event": "EMAIL", "details": {"trades": {"sent": false, "reason": "Email disabled or credentials/recipient missing.", "recipient": "sahabhi115@gmail.com"}}}
 {"ts": "2026-12-11T09:19:11+05:30", "event": "OBSERVATION_RUN", "checkpoint": "open", "triggers": 7, "escalations": 5, "actions": 0, "blocked": 2}
 {"ts": "2026-12-12T03:17:50+05:30", "event": "OBSERVE_ONLY_RUN", "focused_symbol": null, "triggers": 3, "escalations": 3, "actions": 0}
+{"ts": "2026-12-12T06:15:43+05:30", "event": "OBSERVE_ONLY_RUN", "focused_symbol": null, "triggers": 3, "escalations": 0, "actions": 0}

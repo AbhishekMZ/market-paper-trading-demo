@@ -5,7 +5,7 @@
       "change_pct": 0.1997,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:15:53+05:30"
+      "updated_at": "2026-12-12T06:13:38+05:30"
     },
     "RELIANCE.NS": {
       "last_price": 1324.199951171875,
@@ -26,7 +26,7 @@
       "change_pct": -0.3183,
       "news_risk_level": "HIGH",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:17:16+05:30"
+      "updated_at": "2026-12-12T06:15:08+05:30"
     },
     "LT.NS": {
       "last_price": 4057.0,
@@ -54,7 +54,7 @@
       "change_pct": -1.4426,
       "news_risk_level": "HIGH",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:17:41+05:30"
+      "updated_at": "2026-12-12T06:15:34+05:30"
     },
     "INFY.NS": {
       "last_price": 1153.4000244140625,
@@ -68,7 +68,7 @@
       "change_pct": -0.8503,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:17:24+05:30"
+      "updated_at": "2026-12-12T06:15:17+05:30"
     },
     "SUNPHARMA.NS": {
       "last_price": 2045.5,
@@ -145,7 +145,7 @@
       "change_pct": -2.9976,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:17:33+05:30"
+      "updated_at": "2026-12-12T06:15:25+05:30"
     },
     "JSWCEMENT.NS": {
       "last_price": 139.4499969482422,
@@ -439,7 +439,7 @@
       "change_pct": 0.9022,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:16:43+05:30"
+      "updated_at": "2026-12-12T06:14:32+05:30"
     },
     "LENSKART.NS": {
       "last_price": 684.8499755859375,
@@ -1090,7 +1090,7 @@
       "change_pct": 1.3839,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:17:08+05:30"
+      "updated_at": "2026-12-12T06:15:00+05:30"
     },
     "ETERNAL.NS": {
       "last_price": 379.3999938964844,
@@ -1195,7 +1195,7 @@
       "change_pct": -1.8263,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:17:50+05:30"
+      "updated_at": "2026-12-12T06:15:42+05:30"
     },
     "ZFCVINDIA.NS": {
       "last_price": 2572.199951171875,
@@ -1433,7 +1433,7 @@
       "change_pct": -2.0679,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:16:09+05:30"
+      "updated_at": "2026-12-12T06:13:58+05:30"
     },
     "SAPPHIRE.NS": {
       "last_price": 242.33999633789062,
@@ -1678,7 +1678,7 @@
       "change_pct": -0.3255,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:16:01+05:30"
+      "updated_at": "2026-12-12T06:13:50+05:30"
     },
     "BEML.NS": {
       "last_price": 2013.300048828125,
@@ -1853,7 +1853,7 @@
       "change_pct": 0.1919,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:16:18+05:30"
+      "updated_at": "2026-12-12T06:14:07+05:30"
     },
     "EMMVEE.NS": {
       "last_price": 339.75,
@@ -1923,7 +1923,7 @@
       "change_pct": -1.4233,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:16:34+05:30"
+      "updated_at": "2026-12-12T06:14:23+05:30"
     },
     "MAXHEALTH.NS": {
       "last_price": 1068.0,
@@ -1937,7 +1937,7 @@
       "change_pct": -1.3087,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:16:26+05:30"
+      "updated_at": "2026-12-12T06:14:15+05:30"
     },
     "HDBFS.NS": {
       "last_price": 678.0,
@@ -2168,7 +2168,7 @@
       "change_pct": 0.3329,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:16:51+05:30"
+      "updated_at": "2026-12-12T06:14:40+05:30"
     },
     "APARINDS.NS": {
       "last_price": 18016.0,
@@ -2273,9 +2273,9 @@
       "change_pct": 1.9745,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-12T03:16:59+05:30"
+      "updated_at": "2026-12-12T06:14:51+05:30"
     }
   },
-  "last_observation_at": "2026-12-12T03:17:50+05:30",
+  "last_observation_at": "2026-12-12T06:15:42+05:30",
   "last_regime": "NEUTRAL"
 }
