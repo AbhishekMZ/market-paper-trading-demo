@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:16:12+05:30",
+  "generated_at": "2026-12-12T07:55:15+05:30",
   "date": "2026-12-12",
   "checkpoint": "open",
   "mode_banner": "PAPER TRADING ONLY — fake money. Live trading is DISABLED.",
@@ -189259,7 +189259,7 @@
   ],
   "api_usage": {
     "month": "2026-12",
-    "calls_total": 12566,
+    "calls_total": 12568,
     "daily": {
       "2026-12-01": 2,
       "2026-12-02": 1007,
@@ -189270,14 +189270,14 @@
       "2026-12-09": 1507,
       "2026-12-10": 1006,
       "2026-12-11": 2009,
-      "2026-12-12": 2
+      "2026-12-12": 4
     },
     "warnings": [],
     "provider": "yfinance",
     "budget_enabled": false,
     "note": "yfinance has no API key/quota; polite limits applied.",
-    "calls_today": 2,
-    "last_updated": "2026-12-12T04:16:12+05:30"
+    "calls_today": 4,
+    "last_updated": "2026-12-12T07:55:15+05:30"
   },
   "data_quality_warnings": [
     "Already held — adding would require averaging (blocked) and reduces diversification.",

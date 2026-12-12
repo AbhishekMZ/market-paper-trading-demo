@@ -1,5 +1,13 @@
 [
   {
+    "ts": "2026-12-12T06:15:43+05:30",
+    "event": "OBSERVE_ONLY_RUN",
+    "focused_symbol": null,
+    "triggers": 3,
+    "escalations": 0,
+    "actions": 0
+  },
+  {
     "ts": "2026-12-12T03:17:50+05:30",
     "event": "OBSERVE_ONLY_RUN",
     "focused_symbol": null,
@@ -14482,33 +14490,6 @@
     "broker_adapter": "paper",
     "execution_mode": "paper",
     "estimated_costs": 31.13,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-11T09:17:32+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "GROWW.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 79.3,
-    "strategy_contributions": {
-      "trend_following": 90.4,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 91.9,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "PAPER_BUY",
-    "reason": "Final 79.3/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=92, trend_following=90.",
-    "paper_order_created": true,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 34.63,
     "warnings": [],
     "conflicts": []
   }
