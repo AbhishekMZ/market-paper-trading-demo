@@ -1,9 +1,9 @@
 {
   "month": "2026-12",
   "monthly_capital": 100000.0,
-  "capital_deployed": 8705.26,
-  "capital_remaining": 91294.74,
-  "buys_this_month": 9,
+  "capital_deployed": 10565.99,
+  "capital_remaining": 89434.01,
+  "buys_this_month": 12,
   "max_buys_per_month": 250,
-  "realized_pnl_month": 79.66
+  "realized_pnl_month": 56.06
 }
