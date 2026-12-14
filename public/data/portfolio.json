@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-11T09:17:32+05:30",
+  "as_of": "2026-12-14T20:10:56+05:30",
   "starting_capital": 10000.0,
   "monthly_capital": 10000.0,
-  "cash": 49.42,
-  "holdings_value": 8954.33,
-  "total_value": 9003.75,
-  "realized_pnl": -996.25,
+  "cash": 88.62,
+  "holdings_value": 8866.24,
+  "total_value": 8954.86,
+  "realized_pnl": -1045.14,
   "unrealized_pnl": 0.0,
   "positions": [
     {
@@ -73,36 +73,36 @@
       "data_status": "DATA_ANOMALY"
     },
     {
-      "symbol": "ABDL.NS",
+      "symbol": "MOTILALOFS.NS",
       "exchange": "NSE",
-      "name": "ABDL.NS",
-      "quantity": 2,
-      "avg_price": 840.55,
-      "invested": 1681.1,
-      "last_price": 840.55,
-      "current_value": 1681.1,
+      "name": "MOTILALOFS.NS",
+      "quantity": 1,
+      "avg_price": 1309.5,
+      "invested": 1309.5,
+      "last_price": 1309.5,
+      "current_value": 1309.5,
       "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": -0.0,
+      "unrealized_pnl_pct": 0.0,
       "bot_owned": true,
-      "opened_at": "2026-12-11T09:17:32+05:30",
-      "signal_id": "sig_d5898f13c574",
+      "opened_at": "2026-12-14T20:10:56+05:30",
+      "signal_id": "sig_a01d0bf4f98a",
       "risk_status": "OK",
       "data_status": "OK"
     },
     {
-      "symbol": "GROWW.NS",
+      "symbol": "POONAWALLA.NS",
       "exchange": "NSE",
-      "name": "GROWW.NS",
+      "name": "POONAWALLA.NS",
       "quantity": 1,
-      "avg_price": 234.09,
-      "invested": 234.09,
-      "last_price": 234.09,
-      "current_value": 234.09,
+      "avg_price": 517.6,
+      "invested": 517.6,
+      "last_price": 517.6,
+      "current_value": 517.6,
       "unrealized_pnl": 0.0,
       "unrealized_pnl_pct": -0.0,
       "bot_owned": true,
-      "opened_at": "2026-12-11T09:17:32+05:30",
-      "signal_id": "sig_da9f345b3689",
+      "opened_at": "2026-12-14T20:10:56+05:30",
+      "signal_id": "sig_d2ba0afa8eef",
       "risk_status": "OK",
       "data_status": "OK"
     }
@@ -211,8 +211,34 @@
       "closed_at": "2026-12-11T09:17:32+05:30",
       "bot_owned": true,
       "reason": "Paper cash buffer: free ₹223 (20% of book)."
+    },
+    {
+      "symbol": "ABDL.NS",
+      "exchange": "NSE",
+      "quantity": 2,
+      "avg_price": 840.55,
+      "exit_price": 816.2,
+      "realized_pnl": -48.7,
+      "realized_pnl_pct": -2.9,
+      "opened_at": "2026-12-11T09:17:32+05:30",
+      "closed_at": "2026-12-14T20:10:56+05:30",
+      "bot_owned": true,
+      "reason": "Paper cash buffer: free ₹1742 (20% of book)."
+    },
+    {
+      "symbol": "GROWW.NS",
+      "exchange": "NSE",
+      "quantity": 1,
+      "avg_price": 234.09,
+      "exit_price": 233.9,
+      "realized_pnl": -0.19,
+      "realized_pnl_pct": -0.08,
+      "opened_at": "2026-12-11T09:17:32+05:30",
+      "closed_at": "2026-12-14T20:10:56+05:30",
+      "bot_owned": true,
+      "reason": "Paper cash buffer: free ₹109 (20% of book)."
     }
   ],
   "peak_total_value": 10382.7,
-  "max_drawdown_pct": -13.28
+  "max_drawdown_pct": -13.75
 }
