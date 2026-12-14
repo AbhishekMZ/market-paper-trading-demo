@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-15T03:27:30+05:30",
+  "as_of": "2026-12-15T03:33:58+05:30",
   "checkpoint": "open",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 7,
-  "triggers_this_run": 6,
-  "escalations": 4,
+  "triggers_this_run": 4,
+  "escalations": 2,
   "actions_taken": [],
   "blocked_actions": [
     {
@@ -15,16 +15,16 @@
       "trigger": "BUY_CANDIDATE_RECHECK"
     }
   ],
-  "throttled": 0,
+  "throttled": 2,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 386,
-    "triggers_detected": 1789,
-    "escalations_created": 1116,
+    "observation_runs": 387,
+    "triggers_detected": 1793,
+    "escalations_created": 1118,
     "paper_actions_from_triggers": 1,
-    "blocked_actions_from_triggers": 171,
+    "blocked_actions_from_triggers": 172,
     "emails_sent_total": 0,
-    "last_run": "2026-12-15T03:27:30+05:30",
+    "last_run": "2026-12-15T03:33:58+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -74,30 +74,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_c9b92ac1c1b9",
-        "trigger_id": "trg_6bdd6c4bc838",
-        "detected_at": "2026-12-15T03:26:09+05:30"
-      },
-      {
-        "symbol": "THELEELA.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved +6.0% since last observation.",
-        "company_name": "THELEELA.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 750.25,
-        "previous_price": null,
-        "change_pct": 5.99,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": "esc_97856fb02218",
-        "trigger_id": "trg_4f2e592eeed6",
-        "detected_at": "2026-12-15T03:26:26+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_79966a0a4f2d",
+        "detected_at": "2026-12-15T03:32:09+05:30"
       },
       {
         "symbol": "THELEELA.NS",
@@ -116,9 +95,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_97856fb02218",
-        "trigger_id": "trg_c66bca409e50",
-        "detected_at": "2026-12-15T03:26:26+05:30"
+        "created_escalation_id": "esc_f23c68d03c34",
+        "trigger_id": "trg_a0d588a85315",
+        "detected_at": "2026-12-15T03:32:34+05:30"
       },
       {
         "symbol": "DRREDDY.NS",
@@ -137,30 +116,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_2bc0facc8f1c",
-        "trigger_id": "trg_065a94406253",
-        "detected_at": "2026-12-15T03:26:46+05:30"
-      },
-      {
-        "symbol": "GESHIP.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved -3.5% since last observation.",
-        "company_name": "Great Eastern Shipping Co. Ltd.",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 1582.9000244140625,
-        "previous_price": null,
-        "change_pct": -3.48,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": false,
-        "blocks_action": false,
-        "created_escalation_id": "esc_264cac3b3fac",
-        "trigger_id": "trg_5e9ec6339242",
-        "detected_at": "2026-12-15T03:27:01+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_5a689c28b328",
+        "detected_at": "2026-12-15T03:32:59+05:30"
       },
       {
         "symbol": "GESHIP.NS",
@@ -179,21 +137,31 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_264cac3b3fac",
-        "trigger_id": "trg_ee7cc724002e",
-        "detected_at": "2026-12-15T03:27:01+05:30"
+        "created_escalation_id": "esc_b0b41066a8dc",
+        "trigger_id": "trg_8fa4135eac0d",
+        "detected_at": "2026-12-15T03:33:16+05:30"
       }
     ],
-    "throttled": [],
+    "throttled": [
+      {
+        "symbol": "WELSPUNLIV.NS",
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
+      },
+      {
+        "symbol": "DRREDDY.NS",
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
+      }
+    ],
     "escalations": [
       {
         "symbol": "THELEELA.NS",
-        "severity": "MEDIUM",
+        "severity": "LOW",
         "action_type": "BLOCKED_BY_RISK",
-        "reason": "Moved +6.0% since last observation.",
+        "reason": "Gap +2.9% vs previous close.",
         "trigger_ids": [
-          "trg_4f2e592eeed6",
-          "trg_c66bca409e50"
+          "trg_a0d588a85315"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": true,
@@ -215,36 +183,17 @@
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Qualified on score but blocked by risk/limits at execution.",
-        "escalation_id": "esc_97856fb02218",
-        "created_at": "2026-12-15T03:27:30+05:30",
-        "expires_at": "2026-12-15T03:27:30+05:30"
+        "escalation_id": "esc_f23c68d03c34",
+        "created_at": "2026-12-15T03:33:58+05:30",
+        "expires_at": "2026-12-15T03:33:58+05:30"
       },
       {
         "symbol": "GESHIP.NS",
-        "severity": "MEDIUM",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Moved -3.5% since last observation.",
-        "trigger_ids": [
-          "trg_5e9ec6339242",
-          "trg_ee7cc724002e"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_264cac3b3fac",
-        "created_at": "2026-12-15T03:27:30+05:30",
-        "expires_at": "2026-12-15T03:27:30+05:30"
-      },
-      {
-        "symbol": "WELSPUNLIV.NS",
         "severity": "LOW",
         "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -2.6% vs previous close.",
+        "reason": "Gap -2.5% vs previous close.",
         "trigger_ids": [
-          "trg_6bdd6c4bc838"
+          "trg_8fa4135eac0d"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
@@ -252,27 +201,9 @@
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Logged for observation.",
-        "escalation_id": "esc_c9b92ac1c1b9",
-        "created_at": "2026-12-15T03:27:30+05:30",
-        "expires_at": "2026-12-15T03:27:30+05:30"
-      },
-      {
-        "symbol": "DRREDDY.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -3.5% vs previous close.",
-        "trigger_ids": [
-          "trg_065a94406253"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_2bc0facc8f1c",
-        "created_at": "2026-12-15T03:27:30+05:30",
-        "expires_at": "2026-12-15T03:27:30+05:30"
+        "escalation_id": "esc_b0b41066a8dc",
+        "created_at": "2026-12-15T03:33:58+05:30",
+        "expires_at": "2026-12-15T03:33:58+05:30"
       }
     ],
     "actions_taken": [],
@@ -284,6 +215,6 @@
       }
     ],
     "emails_sent": 0,
-    "as_of": "2026-12-15T03:26:00+05:30"
+    "as_of": "2026-12-15T03:31:52+05:30"
   }
 }

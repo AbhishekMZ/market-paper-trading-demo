@@ -5,7 +5,7 @@
       "change_pct": 1.4613,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:26:09+05:30"
+      "updated_at": "2026-12-15T03:32:00+05:30"
     },
     "RELIANCE.NS": {
       "last_price": 1324.199951171875,
@@ -208,7 +208,7 @@
       "change_pct": -1.1448,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:27:19+05:30"
+      "updated_at": "2026-12-15T03:33:49+05:30"
     },
     "IPCALAB.NS": {
       "last_price": 1814.5,
@@ -439,7 +439,7 @@
       "change_pct": -0.5839,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:27:30+05:30"
+      "updated_at": "2026-12-15T03:33:58+05:30"
     },
     "LENSKART.NS": {
       "last_price": 684.8499755859375,
@@ -684,7 +684,7 @@
       "change_pct": 1.0886,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:26:46+05:30"
+      "updated_at": "2026-12-15T03:33:07+05:30"
     },
     "HEXT.NS": {
       "last_price": 572.25,
@@ -1272,7 +1272,7 @@
       "change_pct": -1.422,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:27:10+05:30"
+      "updated_at": "2026-12-15T03:33:24+05:30"
     },
     "JUBLFOOD.NS": {
       "last_price": 511.5,
@@ -1356,14 +1356,14 @@
       "change_pct": 2.8938,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:26:26+05:30"
+      "updated_at": "2026-12-15T03:32:34+05:30"
     },
     "CYIENT.NS": {
       "last_price": 1438.4000244140625,
       "change_pct": 2.0359,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:27:18+05:30"
+      "updated_at": "2026-12-15T03:33:41+05:30"
     },
     "DCMSHRIRAM.NS": {
       "last_price": 1083.5999755859375,
@@ -1433,7 +1433,7 @@
       "change_pct": -2.0485,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:26:09+05:30"
+      "updated_at": "2026-12-15T03:32:17+05:30"
     },
     "SAPPHIRE.NS": {
       "last_price": 242.33999633789062,
@@ -1678,7 +1678,7 @@
       "change_pct": -2.5606,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:26:09+05:30"
+      "updated_at": "2026-12-15T03:32:09+05:30"
     },
     "BEML.NS": {
       "last_price": 2013.300048828125,
@@ -1818,7 +1818,7 @@
       "change_pct": -2.5308,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:27:01+05:30"
+      "updated_at": "2026-12-15T03:33:16+05:30"
     },
     "TATACOMM.NS": {
       "last_price": 1799.300048828125,
@@ -1853,7 +1853,7 @@
       "change_pct": -0.533,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:26:18+05:30"
+      "updated_at": "2026-12-15T03:32:26+05:30"
     },
     "EMMVEE.NS": {
       "last_price": 339.75,
@@ -1923,7 +1923,7 @@
       "change_pct": 0.8629,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:26:36+05:30"
+      "updated_at": "2026-12-15T03:32:42+05:30"
     },
     "MAXHEALTH.NS": {
       "last_price": 1068.0,
@@ -2000,7 +2000,7 @@
       "change_pct": -3.4721,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:26:46+05:30"
+      "updated_at": "2026-12-15T03:32:59+05:30"
     },
     "PHOENIXLTD.NS": {
       "last_price": 1993.199951171875,
@@ -2168,7 +2168,7 @@
       "change_pct": 0.437,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:26:36+05:30"
+      "updated_at": "2026-12-15T03:32:51+05:30"
     },
     "APARINDS.NS": {
       "last_price": 18016.0,
@@ -2252,7 +2252,7 @@
       "change_pct": -0.6378,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-15T03:27:10+05:30"
+      "updated_at": "2026-12-15T03:33:32+05:30"
     },
     "BSE.NS": {
       "last_price": 4048.0,
@@ -2276,6 +2276,6 @@
       "updated_at": "2026-12-12T06:14:51+05:30"
     }
   },
-  "last_observation_at": "2026-12-15T03:27:30+05:30",
+  "last_observation_at": "2026-12-15T03:33:58+05:30",
   "last_regime": "NEUTRAL"
 }

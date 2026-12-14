@@ -1,5 +1,55 @@
 [
   {
+    "symbol": "GESHIP.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -2.5% vs previous close.",
+    "trigger_ids": [
+      "trg_8fa4135eac0d"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_b0b41066a8dc",
+    "created_at": "2026-12-15T03:33:58+05:30",
+    "expires_at": "2026-12-15T03:33:58+05:30"
+  },
+  {
+    "symbol": "THELEELA.NS",
+    "severity": "LOW",
+    "action_type": "BLOCKED_BY_RISK",
+    "reason": "Gap +2.9% vs previous close.",
+    "trigger_ids": [
+      "trg_a0d588a85315"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "THELEELA.NS",
+      "score": 75.9,
+      "label": "BUY_SMALL_PAPER",
+      "previous_label": null,
+      "valid_opportunity": true,
+      "action_allowed": true,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 75.9/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, volatility_risk=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
+      "strengthened": false
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Qualified on score but blocked by risk/limits at execution.",
+    "escalation_id": "esc_f23c68d03c34",
+    "created_at": "2026-12-15T03:33:58+05:30",
+    "expires_at": "2026-12-15T03:33:58+05:30"
+  },
+  {
     "symbol": "DRREDDY.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2540,42 +2590,6 @@
     "email_sent": false,
     "final_decision": "Focused re-analysis: HOLD — not a buy.",
     "escalation_id": "esc_af509243c7f6",
-    "created_at": "2026-12-01T02:00:31+05:30",
-    "expires_at": "2026-12-01T02:00:31+05:30"
-  },
-  {
-    "symbol": "GLAND.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -3.1% since last observation.",
-    "trigger_ids": [
-      "trg_e1faf51cb20e"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_d4ecc8448449",
-    "created_at": "2026-12-01T02:00:31+05:30",
-    "expires_at": "2026-12-01T02:00:31+05:30"
-  },
-  {
-    "symbol": "DIVISLAB.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -4.9% since last observation.",
-    "trigger_ids": [
-      "trg_0f10d617d521"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_b61f6b0ef7a7",
     "created_at": "2026-12-01T02:00:31+05:30",
     "expires_at": "2026-12-01T02:00:31+05:30"
   }
