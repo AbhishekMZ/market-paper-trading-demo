@@ -1,5 +1,23 @@
 [
   {
+    "symbol": "CYIENT.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.2% vs previous close.",
+    "trigger_ids": [
+      "trg_04f52c2764aa"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_bd5beaf1e745",
+    "created_at": "2026-12-15T09:29:57+05:30",
+    "expires_at": "2026-12-15T09:29:57+05:30"
+  },
+  {
     "symbol": "DRREDDY.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2527,39 +2545,6 @@
     "email_sent": false,
     "final_decision": "Logged for observation.",
     "escalation_id": "esc_c4c30632cec7",
-    "created_at": "2026-12-02T05:21:37+05:30",
-    "expires_at": "2026-12-02T05:21:37+05:30"
-  },
-  {
-    "symbol": "GLAND.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +3.2% since last observation.",
-    "trigger_ids": [
-      "trg_9dadbef08b68",
-      "trg_18777bb8d6d4"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "GLAND.NS",
-      "score": 65.8,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 65.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_b45913556246",
     "created_at": "2026-12-02T05:21:37+05:30",
     "expires_at": "2026-12-02T05:21:37+05:30"
   }

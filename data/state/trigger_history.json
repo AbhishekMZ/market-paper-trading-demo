@@ -1,26 +1,5 @@
 [
   {
-    "symbol": "ETERNAL.NS",
-    "trigger_type": "LARGE_MOVE",
-    "severity": "MEDIUM",
-    "reason": "Moved -3.3% since last observation.",
-    "company_name": "Eternal Ltd.",
-    "status": "DETECTED",
-    "source": "observation",
-    "price_at_detection": 312.3500061035156,
-    "previous_price": null,
-    "change_pct": -3.3,
-    "market_regime": "NEUTRAL",
-    "news_event_ids": [],
-    "data_quality_flags": [],
-    "recommended_next_step": "",
-    "requires_focused_analysis": false,
-    "blocks_action": false,
-    "created_escalation_id": "esc_40c0efefcd15",
-    "trigger_id": "trg_65941c4f256c",
-    "detected_at": "2026-10-21T16:07:27+05:30"
-  },
-  {
     "symbol": "SHYAMMETL.NS",
     "trigger_type": "GAP_MOVE",
     "severity": "LOW",
@@ -10498,5 +10477,26 @@
     "created_escalation_id": "esc_86295db6b988",
     "trigger_id": "trg_4e703ef1b508",
     "detected_at": "2026-12-15T06:57:41+05:30"
+  },
+  {
+    "symbol": "CYIENT.NS",
+    "trigger_type": "GAP_MOVE",
+    "severity": "LOW",
+    "reason": "Gap -3.2% vs previous close.",
+    "company_name": "Cyient Ltd.",
+    "status": "DETECTED",
+    "source": "observation",
+    "price_at_detection": 1429.9000244140625,
+    "previous_price": null,
+    "change_pct": -3.2282,
+    "market_regime": "NEUTRAL",
+    "news_event_ids": [],
+    "data_quality_flags": [],
+    "recommended_next_step": "Watch the down gap.",
+    "requires_focused_analysis": false,
+    "blocks_action": false,
+    "created_escalation_id": "esc_bd5beaf1e745",
+    "trigger_id": "trg_04f52c2764aa",
+    "detected_at": "2026-12-15T09:29:39+05:30"
   }
 ]
