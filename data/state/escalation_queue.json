@@ -1,110 +1,5 @@
 [
   {
-    "symbol": "DLF.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +17.3% since last observation.",
-    "trigger_ids": [
-      "trg_3a4b75fa5535"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "DLF.NS",
-      "score": 81.9,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 81.9/100 -> WATCH [regime RISK_ON]. Top: relative_strength=100, trend_following=93, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_9f45d6b8c0c1",
-    "created_at": "2026-12-03T18:10:11+05:30",
-    "expires_at": "2026-12-03T18:10:11+05:30"
-  },
-  {
-    "symbol": "TRENT.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -3.1% since last observation.",
-    "trigger_ids": [
-      "trg_ee44cbc40542",
-      "trg_835d6c0eb2a3"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_02684e8b229e",
-    "created_at": "2026-12-04T11:52:09+05:30",
-    "expires_at": "2026-12-04T11:52:09+05:30"
-  },
-  {
-    "symbol": "REDINGTON.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -2.6% vs previous close.",
-    "trigger_ids": [
-      "trg_6c81d09d6364"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_605f784a9d4d",
-    "created_at": "2026-12-04T11:52:09+05:30",
-    "expires_at": "2026-12-04T11:52:09+05:30"
-  },
-  {
-    "symbol": "FINCABLES.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.7% vs previous close.",
-    "trigger_ids": [
-      "trg_917ec434918c"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_8f3351c4b13f",
-    "created_at": "2026-12-04T11:52:09+05:30",
-    "expires_at": "2026-12-04T11:52:09+05:30"
-  },
-  {
-    "symbol": "ABDL.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -2.8% vs previous close.",
-    "trigger_ids": [
-      "trg_568b34c9de13"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_b76fb692892f",
-    "created_at": "2026-12-04T11:52:09+05:30",
-    "expires_at": "2026-12-04T11:52:09+05:30"
-  },
-  {
     "symbol": "PTCIL.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2492,5 +2387,110 @@
     "escalation_id": "esc_82a113e80fb9",
     "created_at": "2026-12-16T11:00:09+05:30",
     "expires_at": "2026-12-16T11:00:09+05:30"
+  },
+  {
+    "symbol": "KOTAKBANK.NS",
+    "severity": "HIGH",
+    "action_type": "BLOCKED_BY_NEWS",
+    "reason": "High-risk adverse news.",
+    "trigger_ids": [
+      "trg_6eb32c0f198e"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Adverse news — buy blocked.",
+    "escalation_id": "esc_1a0b421f166e",
+    "created_at": "2026-12-16T22:01:01+05:30",
+    "expires_at": "2026-12-16T22:01:01+05:30"
+  },
+  {
+    "symbol": "TECHM.NS",
+    "severity": "HIGH",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved -41.8% since last observation.",
+    "trigger_ids": [
+      "trg_e9bd9e6c9e8f"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_02df1dd8c439",
+    "created_at": "2026-12-16T22:01:01+05:30",
+    "expires_at": "2026-12-16T22:01:01+05:30"
+  },
+  {
+    "symbol": "CYIENT.NS",
+    "severity": "MEDIUM",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +3.0% since last observation.",
+    "trigger_ids": [
+      "trg_ea26853f37be",
+      "trg_4f836c8f5e6a"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "CYIENT.NS",
+      "score": 68.6,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 68.6/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_58df3c23bb63",
+    "created_at": "2026-12-16T22:01:01+05:30",
+    "expires_at": "2026-12-16T22:01:01+05:30"
+  },
+  {
+    "symbol": "FINCABLES.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -2.6% vs previous close.",
+    "trigger_ids": [
+      "trg_a07581c12b04"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_304644120a33",
+    "created_at": "2026-12-16T22:01:01+05:30",
+    "expires_at": "2026-12-16T22:01:01+05:30"
+  },
+  {
+    "symbol": "BANKBARODA.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.1% vs previous close.",
+    "trigger_ids": [
+      "trg_807d18cf1678"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_3b6ebd8f2b62",
+    "created_at": "2026-12-16T22:01:01+05:30",
+    "expires_at": "2026-12-16T22:01:01+05:30"
   }
 ]
