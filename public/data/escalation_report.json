@@ -1,14 +1,33 @@
 {
-  "as_of": "2026-12-16T08:34:27+05:30",
+  "as_of": "2026-12-16T11:00:09+05:30",
   "checkpoint": "open",
   "open_escalations": [
     {
-      "symbol": "BANKINDIA.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -3.3% vs previous close.",
+      "symbol": "KOTAKBANK.NS",
+      "severity": "HIGH",
+      "action_type": "BLOCKED_BY_NEWS",
+      "reason": "High-risk adverse news.",
       "trigger_ids": [
-        "trg_fee530ec53cb"
+        "trg_af07aceaa4c5"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Adverse news — buy blocked.",
+      "escalation_id": "esc_c892df400663",
+      "created_at": "2026-12-16T11:00:09+05:30",
+      "expires_at": "2026-12-16T11:00:09+05:30"
+    },
+    {
+      "symbol": "FINCABLES.NS",
+      "severity": "MEDIUM",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved -5.6% since last observation.",
+      "trigger_ids": [
+        "trg_79e41ba0f679",
+        "trg_5b8d6edfec25"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -16,43 +35,72 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_fa4762b019f9",
-      "created_at": "2026-12-16T08:34:27+05:30",
-      "expires_at": "2026-12-16T08:34:27+05:30"
+      "escalation_id": "esc_6cba74cca336",
+      "created_at": "2026-12-16T11:00:09+05:30",
+      "expires_at": "2026-12-16T11:00:09+05:30"
     },
     {
-      "symbol": "NAVINFLUOR.NS",
-      "severity": "LOW",
+      "symbol": "BANKINDIA.NS",
+      "severity": "MEDIUM",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Gap +2.8% vs previous close.",
+      "reason": "Moved -3.9% since last observation.",
       "trigger_ids": [
-        "trg_b27fe7032cf9"
+        "trg_ef758eb73b15",
+        "trg_300dbd6b3a84"
       ],
       "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "NAVINFLUOR.NS",
-        "score": 69.1,
-        "label": "WATCH",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 69.1/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative.",
-        "strengthened": true
-      },
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
       "manual_review_required": false,
       "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_7cb53e483c68",
-      "created_at": "2026-12-16T08:34:27+05:30",
-      "expires_at": "2026-12-16T08:34:27+05:30"
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_9a6a0e0401eb",
+      "created_at": "2026-12-16T11:00:09+05:30",
+      "expires_at": "2026-12-16T11:00:09+05:30"
+    },
+    {
+      "symbol": "SYNGENE.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -5.5% vs previous close.",
+      "trigger_ids": [
+        "trg_8ac7f23815c7"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_b01fcc5f4a88",
+      "created_at": "2026-12-16T11:00:09+05:30",
+      "expires_at": "2026-12-16T11:00:09+05:30"
+    },
+    {
+      "symbol": "BANKBARODA.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -2.7% vs previous close.",
+      "trigger_ids": [
+        "trg_cd34fd0b0807"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_82a113e80fb9",
+      "created_at": "2026-12-16T11:00:09+05:30",
+      "expires_at": "2026-12-16T11:00:09+05:30"
     }
   ],
   "actions_taken": [],
-  "blocked_actions": []
+  "blocked_actions": [
+    {
+      "symbol": "KOTAKBANK.NS",
+      "blocked_by": "NEWS",
+      "trigger": "HIGH_RISK_NEWS"
+    }
+  ]
 }
