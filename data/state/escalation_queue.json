@@ -1,41 +1,5 @@
 [
   {
-    "symbol": "UNIONBANK.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.0% vs previous close.",
-    "trigger_ids": [
-      "trg_e20d67499b3a"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_5f0208e9b83e",
-    "created_at": "2026-12-03T10:24:34+05:30",
-    "expires_at": "2026-12-03T10:24:34+05:30"
-  },
-  {
-    "symbol": "THELEELA.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -5.7% since last observation.",
-    "trigger_ids": [
-      "trg_4486a241a710"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_5ae98c0df025",
-    "created_at": "2026-12-03T12:45:22+05:30",
-    "expires_at": "2026-12-03T12:45:22+05:30"
-  },
-  {
     "symbol": "THELEELA.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2533,5 +2497,55 @@
     "escalation_id": "esc_2590bbbfd1d6",
     "created_at": "2026-12-16T06:59:08+05:30",
     "expires_at": "2026-12-16T06:59:08+05:30"
+  },
+  {
+    "symbol": "BANKINDIA.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.3% vs previous close.",
+    "trigger_ids": [
+      "trg_fee530ec53cb"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_fa4762b019f9",
+    "created_at": "2026-12-16T08:34:27+05:30",
+    "expires_at": "2026-12-16T08:34:27+05:30"
+  },
+  {
+    "symbol": "NAVINFLUOR.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +2.8% vs previous close.",
+    "trigger_ids": [
+      "trg_b27fe7032cf9"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "NAVINFLUOR.NS",
+      "score": 69.1,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 69.1/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_7cb53e483c68",
+    "created_at": "2026-12-16T08:34:27+05:30",
+    "expires_at": "2026-12-16T08:34:27+05:30"
   }
 ]

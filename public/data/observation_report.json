@@ -1,35 +1,24 @@
 {
-  "as_of": "2026-12-16T06:59:08+05:30",
+  "as_of": "2026-12-16T08:34:27+05:30",
   "checkpoint": "open",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
-  "open_positions_observed": 8,
-  "triggers_this_run": 8,
-  "escalations": 5,
+  "open_positions_observed": 7,
+  "triggers_this_run": 5,
+  "escalations": 2,
   "actions_taken": [],
-  "blocked_actions": [
-    {
-      "symbol": "PPLPHARMA.NS",
-      "blocked_by": "RISK_OR_LIMITS",
-      "trigger": "BUY_CANDIDATE_RECHECK"
-    },
-    {
-      "symbol": "KOTAKBANK.NS",
-      "blocked_by": "NEWS",
-      "trigger": "HIGH_RISK_NEWS"
-    }
-  ],
-  "throttled": 1,
+  "blocked_actions": [],
+  "throttled": 2,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 391,
-    "triggers_detected": 1811,
-    "escalations_created": 1132,
+    "observation_runs": 392,
+    "triggers_detected": 1816,
+    "escalations_created": 1134,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 174,
     "emails_sent_total": 0,
-    "last_run": "2026-12-16T06:59:08+05:30",
+    "last_run": "2026-12-16T08:34:27+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -41,16 +30,16 @@
       "REDINGTON.NS",
       "FINCABLES.NS",
       "MSUMI.NS",
-      "MOTILALOFS.NS",
-      "PPLPHARMA.NS",
-      "LEMONTREE.NS",
+      "THELEELA.NS",
+      "GROWW.NS",
       "KOTAKBANK.NS",
       "LAURUSLABS.NS",
       "LODHA.NS",
       "BANKINDIA.NS",
       "CYIENT.NS",
       "ICICIBANK.NS",
-      "BANKBARODA.NS"
+      "BANKBARODA.NS",
+      "NAVINFLUOR.NS"
     ],
     "open_positions_observed": [
       "ITC.NS",
@@ -58,53 +47,10 @@
       "REDINGTON.NS",
       "FINCABLES.NS",
       "MSUMI.NS",
-      "MOTILALOFS.NS",
-      "PPLPHARMA.NS",
-      "LEMONTREE.NS"
+      "THELEELA.NS",
+      "GROWW.NS"
     ],
     "triggers": [
-      {
-        "symbol": "MSUMI.NS",
-        "trigger_type": "GAP_MOVE",
-        "severity": "LOW",
-        "reason": "Gap +3.5% vs previous close.",
-        "company_name": "MSUMI.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 42.560001373291016,
-        "previous_price": null,
-        "change_pct": 3.5019,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "Focused re-analysis on an up gap.",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": "esc_2590bbbfd1d6",
-        "trigger_id": "trg_3750b972787b",
-        "detected_at": "2026-12-16T06:58:04+05:30"
-      },
-      {
-        "symbol": "PPLPHARMA.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "HIGH",
-        "reason": "Moved +23.8% since last observation.",
-        "company_name": "PPLPHARMA.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 265.5,
-        "previous_price": null,
-        "change_pct": 23.78,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": "esc_37c2271aeb48",
-        "trigger_id": "trg_946955f5e509",
-        "detected_at": "2026-12-16T06:58:04+05:30"
-      },
       {
         "symbol": "KOTAKBANK.NS",
         "trigger_type": "HIGH_RISK_NEWS",
@@ -113,7 +59,7 @@
         "company_name": "Kotak Mahindra Bank Ltd.",
         "status": "DETECTED",
         "source": "observation",
-        "price_at_detection": 522.4000244140625,
+        "price_at_detection": 516.2000122070312,
         "previous_price": null,
         "change_pct": null,
         "market_regime": "NEUTRAL",
@@ -122,51 +68,9 @@
         "recommended_next_step": "Block any buy; review if held.",
         "requires_focused_analysis": false,
         "blocks_action": true,
-        "created_escalation_id": "esc_1a8e51933ad6",
-        "trigger_id": "trg_073bf3ad958d",
-        "detected_at": "2026-12-16T06:58:13+05:30"
-      },
-      {
-        "symbol": "LODHA.NS",
-        "trigger_type": "GAP_MOVE",
-        "severity": "LOW",
-        "reason": "Gap +4.4% vs previous close.",
-        "company_name": "Lodha Developers Ltd.",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 1259.199951171875,
-        "previous_price": null,
-        "change_pct": 4.4373,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "Focused re-analysis on an up gap.",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
         "created_escalation_id": null,
-        "trigger_id": "trg_11c3cf2666f1",
-        "detected_at": "2026-12-16T06:58:22+05:30"
-      },
-      {
-        "symbol": "BANKINDIA.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved -4.7% since last observation.",
-        "company_name": "Bank of India",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 173.11000061035156,
-        "previous_price": null,
-        "change_pct": -4.66,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": false,
-        "blocks_action": false,
-        "created_escalation_id": "esc_2df6cd556e85",
-        "trigger_id": "trg_18bb5ad9cc25",
-        "detected_at": "2026-12-16T06:58:30+05:30"
+        "trigger_id": "trg_8adbc5771919",
+        "detected_at": "2026-12-16T08:33:45+05:30"
       },
       {
         "symbol": "BANKINDIA.NS",
@@ -185,119 +89,94 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_2df6cd556e85",
-        "trigger_id": "trg_35e5bd134112",
-        "detected_at": "2026-12-16T06:58:30+05:30"
+        "created_escalation_id": "esc_fa4762b019f9",
+        "trigger_id": "trg_fee530ec53cb",
+        "detected_at": "2026-12-16T08:34:02+05:30"
       },
       {
         "symbol": "CYIENT.NS",
         "trigger_type": "LARGE_MOVE",
         "severity": "MEDIUM",
-        "reason": "Moved +3.7% since last observation.",
+        "reason": "Moved -4.5% since last observation.",
         "company_name": "Cyient Ltd.",
         "status": "DETECTED",
         "source": "observation",
-        "price_at_detection": 1477.5999755859375,
+        "price_at_detection": 1410.4000244140625,
         "previous_price": null,
-        "change_pct": 3.71,
+        "change_pct": -4.55,
         "market_regime": "NEUTRAL",
         "news_event_ids": [],
         "data_quality_flags": [],
         "recommended_next_step": "",
-        "requires_focused_analysis": true,
+        "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_4263ab410a10",
-        "trigger_id": "trg_0ba92aab2238",
-        "detected_at": "2026-12-16T06:58:43+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_f183224c4639",
+        "detected_at": "2026-12-16T08:34:10+05:30"
       },
       {
         "symbol": "CYIENT.NS",
         "trigger_type": "GAP_MOVE",
         "severity": "LOW",
-        "reason": "Gap +2.7% vs previous close.",
+        "reason": "Gap -4.5% vs previous close.",
         "company_name": "Cyient Ltd.",
         "status": "DETECTED",
         "source": "observation",
-        "price_at_detection": 1477.5999755859375,
+        "price_at_detection": 1410.4000244140625,
         "previous_price": null,
-        "change_pct": 2.7253,
+        "change_pct": -4.5479,
+        "market_regime": "NEUTRAL",
+        "news_event_ids": [],
+        "data_quality_flags": [],
+        "recommended_next_step": "Watch the down gap.",
+        "requires_focused_analysis": false,
+        "blocks_action": false,
+        "created_escalation_id": null,
+        "trigger_id": "trg_e5a59ec96c2e",
+        "detected_at": "2026-12-16T08:34:10+05:30"
+      },
+      {
+        "symbol": "NAVINFLUOR.NS",
+        "trigger_type": "GAP_MOVE",
+        "severity": "LOW",
+        "reason": "Gap +2.8% vs previous close.",
+        "company_name": "Navin Fluorine International Ltd.",
+        "status": "DETECTED",
+        "source": "observation",
+        "price_at_detection": 11726.0,
+        "previous_price": null,
+        "change_pct": 2.8055,
         "market_regime": "NEUTRAL",
         "news_event_ids": [],
         "data_quality_flags": [],
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_4263ab410a10",
-        "trigger_id": "trg_efe92f9acd2a",
-        "detected_at": "2026-12-16T06:58:43+05:30"
+        "created_escalation_id": "esc_7cb53e483c68",
+        "trigger_id": "trg_b27fe7032cf9",
+        "detected_at": "2026-12-16T08:34:27+05:30"
       }
     ],
     "throttled": [
       {
-        "symbol": "LODHA.NS",
-        "trigger": "GAP_MOVE",
-        "reason": "max_escalations_per_run"
+        "symbol": "KOTAKBANK.NS",
+        "trigger": "HIGH_RISK_NEWS",
+        "reason": "cooldown"
+      },
+      {
+        "symbol": "CYIENT.NS",
+        "trigger": "LARGE_MOVE",
+        "reason": "cooldown"
       }
     ],
     "escalations": [
       {
-        "symbol": "PPLPHARMA.NS",
-        "severity": "HIGH",
-        "action_type": "BLOCKED_BY_RISK",
-        "reason": "Moved +23.8% since last observation.",
-        "trigger_ids": [
-          "trg_946955f5e509"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "PPLPHARMA.NS",
-          "score": 72.4,
-          "label": "BUY_SMALL_PAPER",
-          "previous_label": null,
-          "valid_opportunity": true,
-          "action_allowed": true,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 72.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=89, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
-          "strengthened": false
-        },
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Qualified on score but blocked by risk/limits at execution.",
-        "escalation_id": "esc_37c2271aeb48",
-        "created_at": "2026-12-16T06:59:08+05:30",
-        "expires_at": "2026-12-16T06:59:08+05:30"
-      },
-      {
-        "symbol": "KOTAKBANK.NS",
-        "severity": "HIGH",
-        "action_type": "BLOCKED_BY_NEWS",
-        "reason": "High-risk adverse news.",
-        "trigger_ids": [
-          "trg_073bf3ad958d"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Adverse news — buy blocked.",
-        "escalation_id": "esc_1a8e51933ad6",
-        "created_at": "2026-12-16T06:59:08+05:30",
-        "expires_at": "2026-12-16T06:59:08+05:30"
-      },
-      {
         "symbol": "BANKINDIA.NS",
-        "severity": "MEDIUM",
+        "severity": "LOW",
         "action_type": "OBSERVE_ONLY",
-        "reason": "Moved -4.7% since last observation.",
+        "reason": "Gap -3.3% vs previous close.",
         "trigger_ids": [
-          "trg_18bb5ad9cc25",
-          "trg_35e5bd134112"
+          "trg_fee530ec53cb"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
@@ -305,24 +184,23 @@
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Logged for observation.",
-        "escalation_id": "esc_2df6cd556e85",
-        "created_at": "2026-12-16T06:59:08+05:30",
-        "expires_at": "2026-12-16T06:59:08+05:30"
+        "escalation_id": "esc_fa4762b019f9",
+        "created_at": "2026-12-16T08:34:27+05:30",
+        "expires_at": "2026-12-16T08:34:27+05:30"
       },
       {
-        "symbol": "CYIENT.NS",
-        "severity": "MEDIUM",
+        "symbol": "NAVINFLUOR.NS",
+        "severity": "LOW",
         "action_type": "OBSERVE_ONLY",
-        "reason": "Moved +3.7% since last observation.",
+        "reason": "Gap +2.8% vs previous close.",
         "trigger_ids": [
-          "trg_0ba92aab2238",
-          "trg_efe92f9acd2a"
+          "trg_b27fe7032cf9"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": true,
         "focused_analysis_result": {
-          "symbol": "CYIENT.NS",
-          "score": 69.8,
+          "symbol": "NAVINFLUOR.NS",
+          "score": 69.1,
           "label": "WATCH",
           "previous_label": "WATCH",
           "valid_opportunity": false,
@@ -332,63 +210,20 @@
           "news_risk_level": "NONE",
           "data_quality_verdict": "OK",
           "market_regime": "NEUTRAL",
-          "reason": "Final 69.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+          "reason": "Final 69.1/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative.",
           "strengthened": true
         },
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_4263ab410a10",
-        "created_at": "2026-12-16T06:59:08+05:30",
-        "expires_at": "2026-12-16T06:59:08+05:30"
-      },
-      {
-        "symbol": "MSUMI.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap +3.5% vs previous close.",
-        "trigger_ids": [
-          "trg_3750b972787b"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "MSUMI.NS",
-          "score": 65.8,
-          "label": "WATCH",
-          "previous_label": null,
-          "valid_opportunity": false,
-          "action_allowed": false,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 65.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=88, news_event_risk=65. Disagreement: ['trend_following', 'relative_strength', 'news_event_risk'] positive vs ['volatility_risk', 'portfolio_fit'] negative.",
-          "strengthened": false
-        },
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_2590bbbfd1d6",
-        "created_at": "2026-12-16T06:59:08+05:30",
-        "expires_at": "2026-12-16T06:59:08+05:30"
+        "escalation_id": "esc_7cb53e483c68",
+        "created_at": "2026-12-16T08:34:27+05:30",
+        "expires_at": "2026-12-16T08:34:27+05:30"
       }
     ],
     "actions_taken": [],
-    "blocked_actions": [
-      {
-        "symbol": "PPLPHARMA.NS",
-        "blocked_by": "RISK_OR_LIMITS",
-        "trigger": "BUY_CANDIDATE_RECHECK"
-      },
-      {
-        "symbol": "KOTAKBANK.NS",
-        "blocked_by": "NEWS",
-        "trigger": "HIGH_RISK_NEWS"
-      }
-    ],
+    "blocked_actions": [],
     "emails_sent": 0,
-    "as_of": "2026-12-16T06:57:39+05:30"
+    "as_of": "2026-12-16T08:32:59+05:30"
   }
 }
