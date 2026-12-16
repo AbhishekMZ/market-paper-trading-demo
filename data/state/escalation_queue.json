@@ -1,165 +1,5 @@
 [
   {
-    "symbol": "LAURUSLABS.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +9.5% since last observation.",
-    "trigger_ids": [
-      "trg_f0b0f535af57"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "LAURUSLABS.NS",
-      "score": 77.8,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 77.8/100 -> WATCH [regime RISK_ON]. Top: trend_following=100, relative_strength=100, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative. Strategy conflict kept as BUY: trend and relative strength both agree. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_cd6564c05c7a",
-    "created_at": "2026-12-02T23:35:17+05:30",
-    "expires_at": "2026-12-02T23:35:17+05:30"
-  },
-  {
-    "symbol": "SHYAMMETL.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +10.5% since last observation.",
-    "trigger_ids": [
-      "trg_89367593a3db"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "SHYAMMETL.NS",
-      "score": 80.9,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 80.9/100 -> WATCH [regime RISK_ON]. Top: relative_strength=100, trend_following=99, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_630821b36a3a",
-    "created_at": "2026-12-02T23:35:17+05:30",
-    "expires_at": "2026-12-02T23:35:17+05:30"
-  },
-  {
-    "symbol": "ETERNAL.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +19.6% since last observation.",
-    "trigger_ids": [
-      "trg_b2c6314e4501"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "ETERNAL.NS",
-      "score": 80.3,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 80.3/100 -> WATCH [regime RISK_ON]. Top: relative_strength=92, trend_following=91, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_69b2f7100afc",
-    "created_at": "2026-12-02T23:35:17+05:30",
-    "expires_at": "2026-12-02T23:35:17+05:30"
-  },
-  {
-    "symbol": "ANANDRATHI.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +7.1% since last observation.",
-    "trigger_ids": [
-      "trg_e8543a53802d"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "ANANDRATHI.NS",
-      "score": 76.6,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 76.6/100 -> WATCH [regime RISK_ON]. Top: volatility_risk=89, portfolio_fit=80, trend_following=78. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_7abf3c011871",
-    "created_at": "2026-12-02T23:35:17+05:30",
-    "expires_at": "2026-12-02T23:35:17+05:30"
-  },
-  {
-    "symbol": "ABDL.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +24.4% since last observation.",
-    "trigger_ids": [
-      "trg_18ef4c22097c"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "ABDL.NS",
-      "score": 88.4,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 88.4/100 -> WATCH [regime RISK_ON]. Top: trend_following=100, relative_strength=100, volatility_risk=100. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_38856e8f5c3f",
-    "created_at": "2026-12-02T23:35:17+05:30",
-    "expires_at": "2026-12-02T23:35:17+05:30"
-  },
-  {
     "symbol": "UNIONBANK.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2559,5 +2399,139 @@
     "escalation_id": "esc_30c3a160780d",
     "created_at": "2026-12-15T13:15:54+05:30",
     "expires_at": "2026-12-15T13:15:54+05:30"
+  },
+  {
+    "symbol": "PPLPHARMA.NS",
+    "severity": "HIGH",
+    "action_type": "BLOCKED_BY_RISK",
+    "reason": "Moved +23.8% since last observation.",
+    "trigger_ids": [
+      "trg_946955f5e509"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "PPLPHARMA.NS",
+      "score": 72.4,
+      "label": "BUY_SMALL_PAPER",
+      "previous_label": null,
+      "valid_opportunity": true,
+      "action_allowed": true,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 72.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=89, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
+      "strengthened": false
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Qualified on score but blocked by risk/limits at execution.",
+    "escalation_id": "esc_37c2271aeb48",
+    "created_at": "2026-12-16T06:59:08+05:30",
+    "expires_at": "2026-12-16T06:59:08+05:30"
+  },
+  {
+    "symbol": "KOTAKBANK.NS",
+    "severity": "HIGH",
+    "action_type": "BLOCKED_BY_NEWS",
+    "reason": "High-risk adverse news.",
+    "trigger_ids": [
+      "trg_073bf3ad958d"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Adverse news — buy blocked.",
+    "escalation_id": "esc_1a8e51933ad6",
+    "created_at": "2026-12-16T06:59:08+05:30",
+    "expires_at": "2026-12-16T06:59:08+05:30"
+  },
+  {
+    "symbol": "BANKINDIA.NS",
+    "severity": "MEDIUM",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved -4.7% since last observation.",
+    "trigger_ids": [
+      "trg_18bb5ad9cc25",
+      "trg_35e5bd134112"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_2df6cd556e85",
+    "created_at": "2026-12-16T06:59:08+05:30",
+    "expires_at": "2026-12-16T06:59:08+05:30"
+  },
+  {
+    "symbol": "CYIENT.NS",
+    "severity": "MEDIUM",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +3.7% since last observation.",
+    "trigger_ids": [
+      "trg_0ba92aab2238",
+      "trg_efe92f9acd2a"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "CYIENT.NS",
+      "score": 69.8,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 69.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_4263ab410a10",
+    "created_at": "2026-12-16T06:59:08+05:30",
+    "expires_at": "2026-12-16T06:59:08+05:30"
+  },
+  {
+    "symbol": "MSUMI.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +3.5% vs previous close.",
+    "trigger_ids": [
+      "trg_3750b972787b"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "MSUMI.NS",
+      "score": 65.8,
+      "label": "WATCH",
+      "previous_label": null,
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 65.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=88, news_event_risk=65. Disagreement: ['trend_following', 'relative_strength', 'news_event_risk'] positive vs ['volatility_risk', 'portfolio_fit'] negative.",
+      "strengthened": false
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_2590bbbfd1d6",
+    "created_at": "2026-12-16T06:59:08+05:30",
+    "expires_at": "2026-12-16T06:59:08+05:30"
   }
 ]
