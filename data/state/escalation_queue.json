@@ -1,55 +1,5 @@
 [
   {
-    "symbol": "PTCIL.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +3.5% vs previous close.",
-    "trigger_ids": [
-      "trg_3fc545ff5eab"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "PTCIL.NS",
-      "score": 78.8,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 78.8/100 -> WATCH [regime RISK_ON]. Top: trend_following=100, relative_strength=99, volatility_risk=72. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_d08dd4590148",
-    "created_at": "2026-12-04T11:52:09+05:30",
-    "expires_at": "2026-12-04T11:52:09+05:30"
-  },
-  {
-    "symbol": "REDINGTON.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -2.5% vs previous close.",
-    "trigger_ids": [
-      "trg_bc4b3fb417d9"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_43c6e0e6c69e",
-    "created_at": "2026-12-04T20:56:29+05:30",
-    "expires_at": "2026-12-04T20:56:29+05:30"
-  },
-  {
     "symbol": "FINCABLES.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2492,5 +2442,55 @@
     "escalation_id": "esc_3b6ebd8f2b62",
     "created_at": "2026-12-16T22:01:01+05:30",
     "expires_at": "2026-12-16T22:01:01+05:30"
+  },
+  {
+    "symbol": "MOTILALOFS.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.7% vs previous close.",
+    "trigger_ids": [
+      "trg_2abe3d6289c7"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_afcbf38300c7",
+    "created_at": "2026-12-16T23:20:48+05:30",
+    "expires_at": "2026-12-16T23:20:48+05:30"
+  },
+  {
+    "symbol": "CYIENT.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +3.0% vs previous close.",
+    "trigger_ids": [
+      "trg_5735cb9424ad"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "CYIENT.NS",
+      "score": 68.6,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 68.6/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_2fb283feaa86",
+    "created_at": "2026-12-16T23:20:48+05:30",
+    "expires_at": "2026-12-16T23:20:48+05:30"
   }
 ]
