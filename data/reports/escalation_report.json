@@ -1,47 +1,78 @@
 {
-  "as_of": "2026-12-17T17:40:20+05:30",
+  "as_of": "2026-12-17T19:00:00+05:30",
   "checkpoint": "close",
   "open_escalations": [
     {
-      "symbol": "MEESHO.NS",
+      "symbol": "HAL.NS",
       "severity": "HIGH",
-      "action_type": "BLOCKED_BY_RISK",
-      "reason": "Moved +15.8% since last observation.",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved +6.3% since last observation.",
       "trigger_ids": [
-        "trg_179af1c09507"
+        "trg_1a71eaeafac9"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": true,
       "focused_analysis_result": {
-        "symbol": "MEESHO.NS",
-        "score": 75.7,
-        "label": "BUY_SMALL_PAPER",
-        "previous_label": null,
-        "valid_opportunity": true,
-        "action_allowed": true,
+        "symbol": "HAL.NS",
+        "score": 68.2,
+        "label": "WATCH",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
         "manual_review": false,
         "blocked_by": null,
         "news_risk_level": "NONE",
         "data_quality_verdict": "OK",
         "market_regime": "NEUTRAL",
-        "reason": "Final 75.7/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=95, trend_following=88. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
-        "strengthened": false
+        "reason": "Final 68.2/100 -> WATCH [regime NEUTRAL]. Top: trend_following=82, portfolio_fit=80, breakout=70.",
+        "strengthened": true
       },
       "manual_review_required": false,
       "email_sent": false,
-      "final_decision": "Qualified on score but blocked by risk/limits at execution.",
-      "escalation_id": "esc_400b2e902259",
-      "created_at": "2026-12-17T17:40:20+05:30",
-      "expires_at": "2026-12-17T17:40:20+05:30"
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_21d947a5bf5d",
+      "created_at": "2026-12-17T19:00:00+05:30",
+      "expires_at": "2026-12-17T19:00:00+05:30"
+    },
+    {
+      "symbol": "POONAWALLA.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap +3.0% vs previous close.",
+      "trigger_ids": [
+        "trg_0ffcc8b52332"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "POONAWALLA.NS",
+        "score": 69.5,
+        "label": "WATCH",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 69.5/100 -> WATCH [regime NEUTRAL]. Top: trend_following=90, portfolio_fit=80, volatility_risk=75.",
+        "strengthened": true
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_4567e4c20b24",
+      "created_at": "2026-12-17T19:00:00+05:30",
+      "expires_at": "2026-12-17T19:00:00+05:30"
     },
     {
       "symbol": "PETRONET.NS",
-      "severity": "HIGH",
+      "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +17.8% since last observation.",
+      "reason": "Gap +2.8% vs previous close.",
       "trigger_ids": [
-        "trg_1bf3f8714972",
-        "trg_013179d8f74b"
+        "trg_dbe1117bf50e"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": true,
@@ -63,23 +94,23 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_4ef67a52f5a6",
-      "created_at": "2026-12-17T17:40:20+05:30",
-      "expires_at": "2026-12-17T17:40:20+05:30"
+      "escalation_id": "esc_d042dcbf7cbc",
+      "created_at": "2026-12-17T19:00:00+05:30",
+      "expires_at": "2026-12-17T19:00:00+05:30"
     },
     {
-      "symbol": "UNOMINDA.NS",
-      "severity": "HIGH",
+      "symbol": "JYOTICNC.NS",
+      "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +13.2% since last observation.",
+      "reason": "Gap +2.8% vs previous close.",
       "trigger_ids": [
-        "trg_2225bb2220c4"
+        "trg_b7628b593a82"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": true,
       "focused_analysis_result": {
-        "symbol": "UNOMINDA.NS",
-        "score": 66.6,
+        "symbol": "JYOTICNC.NS",
+        "score": 66.0,
         "label": "WATCH",
         "previous_label": "WATCH",
         "valid_opportunity": false,
@@ -89,64 +120,17 @@
         "news_risk_level": "NONE",
         "data_quality_verdict": "OK",
         "market_regime": "NEUTRAL",
-        "reason": "Final 66.6/100 -> WATCH [regime NEUTRAL]. Top: trend_following=88, portfolio_fit=80, volatility_risk=71.",
+        "reason": "Final 66.0/100 -> WATCH [regime NEUTRAL]. Top: trend_following=93, portfolio_fit=80, volatility_risk=65.",
         "strengthened": true
       },
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_78bb1273eb12",
-      "created_at": "2026-12-17T17:40:20+05:30",
-      "expires_at": "2026-12-17T17:40:20+05:30"
-    },
-    {
-      "symbol": "KOTAKBANK.NS",
-      "severity": "HIGH",
-      "action_type": "BLOCKED_BY_NEWS",
-      "reason": "High-risk adverse news.",
-      "trigger_ids": [
-        "trg_5f71a0b1e2d7"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Adverse news — buy blocked.",
-      "escalation_id": "esc_c351ef44c5ed",
-      "created_at": "2026-12-17T17:40:20+05:30",
-      "expires_at": "2026-12-17T17:40:20+05:30"
-    },
-    {
-      "symbol": "ZENSARTECH.NS",
-      "severity": "HIGH",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved -7.7% since last observation.",
-      "trigger_ids": [
-        "trg_ef1824c3be3d"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_7ea2cd671a62",
-      "created_at": "2026-12-17T17:40:20+05:30",
-      "expires_at": "2026-12-17T17:40:20+05:30"
+      "escalation_id": "esc_22344b771999",
+      "created_at": "2026-12-17T19:00:00+05:30",
+      "expires_at": "2026-12-17T19:00:00+05:30"
     }
   ],
   "actions_taken": [],
-  "blocked_actions": [
-    {
-      "symbol": "MEESHO.NS",
-      "blocked_by": "RISK_OR_LIMITS",
-      "trigger": "BUY_CANDIDATE_RECHECK"
-    },
-    {
-      "symbol": "KOTAKBANK.NS",
-      "blocked_by": "NEWS",
-      "trigger": "HIGH_RISK_NEWS"
-    }
-  ]
+  "blocked_actions": []
 }

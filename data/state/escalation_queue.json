@@ -1,106 +1,5 @@
 [
   {
-    "symbol": "MOTILALOFS.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +24.2% since last observation.",
-    "trigger_ids": [
-      "trg_3ab0d604ff53"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "MOTILALOFS.NS",
-      "score": 80.3,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 80.3/100 -> WATCH [regime RISK_ON]. Top: trend_following=94, relative_strength=94, volatility_risk=92. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_bff6465bd777",
-    "created_at": "2026-12-07T21:50:32+05:30",
-    "expires_at": "2026-12-07T21:50:32+05:30"
-  },
-  {
-    "symbol": "ABDL.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -4.3% since last observation.",
-    "trigger_ids": [
-      "trg_b3c65e65733c"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_709405f2e36b",
-    "created_at": "2026-12-07T21:50:32+05:30",
-    "expires_at": "2026-12-07T21:50:32+05:30"
-  },
-  {
-    "symbol": "ACUTAAS.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +3.5% since last observation.",
-    "trigger_ids": [
-      "trg_7e2973aca2fc",
-      "trg_3a09984a723f"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "ACUTAAS.NS",
-      "score": 79.7,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 79.7/100 -> WATCH [regime RISK_ON]. Top: relative_strength=100, trend_following=89, volatility_risk=84. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_4352aa62f94d",
-    "created_at": "2026-12-07T21:50:32+05:30",
-    "expires_at": "2026-12-07T21:50:32+05:30"
-  },
-  {
-    "symbol": "TRENT.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -3.6% since last observation.",
-    "trigger_ids": [
-      "trg_7f1755e2e251"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_231f326b22b2",
-    "created_at": "2026-12-07T21:50:32+05:30",
-    "expires_at": "2026-12-07T21:50:32+05:30"
-  },
-  {
     "symbol": "REDINGTON.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2492,5 +2391,133 @@
     "escalation_id": "esc_7ea2cd671a62",
     "created_at": "2026-12-17T17:40:20+05:30",
     "expires_at": "2026-12-17T17:40:20+05:30"
+  },
+  {
+    "symbol": "HAL.NS",
+    "severity": "HIGH",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +6.3% since last observation.",
+    "trigger_ids": [
+      "trg_1a71eaeafac9"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "HAL.NS",
+      "score": 68.2,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 68.2/100 -> WATCH [regime NEUTRAL]. Top: trend_following=82, portfolio_fit=80, breakout=70.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_21d947a5bf5d",
+    "created_at": "2026-12-17T19:00:00+05:30",
+    "expires_at": "2026-12-17T19:00:00+05:30"
+  },
+  {
+    "symbol": "POONAWALLA.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +3.0% vs previous close.",
+    "trigger_ids": [
+      "trg_0ffcc8b52332"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "POONAWALLA.NS",
+      "score": 69.5,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 69.5/100 -> WATCH [regime NEUTRAL]. Top: trend_following=90, portfolio_fit=80, volatility_risk=75.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_4567e4c20b24",
+    "created_at": "2026-12-17T19:00:00+05:30",
+    "expires_at": "2026-12-17T19:00:00+05:30"
+  },
+  {
+    "symbol": "PETRONET.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +2.8% vs previous close.",
+    "trigger_ids": [
+      "trg_dbe1117bf50e"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "PETRONET.NS",
+      "score": 62.8,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 62.8/100 -> WATCH [regime NEUTRAL]. Top: portfolio_fit=80, relative_strength=80, trend_following=79. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_d042dcbf7cbc",
+    "created_at": "2026-12-17T19:00:00+05:30",
+    "expires_at": "2026-12-17T19:00:00+05:30"
+  },
+  {
+    "symbol": "JYOTICNC.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +2.8% vs previous close.",
+    "trigger_ids": [
+      "trg_b7628b593a82"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "JYOTICNC.NS",
+      "score": 66.0,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 66.0/100 -> WATCH [regime NEUTRAL]. Top: trend_following=93, portfolio_fit=80, volatility_risk=65.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_22344b771999",
+    "created_at": "2026-12-17T19:00:00+05:30",
+    "expires_at": "2026-12-17T19:00:00+05:30"
   }
 ]

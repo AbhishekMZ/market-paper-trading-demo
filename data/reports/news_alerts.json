@@ -190,5 +190,13 @@
     "symbol": "KOTAKBANK.NS",
     "level": "HIGH",
     "ts": "2026-12-17T17:39:43+05:30"
+  },
+  {
+    "key": "KOTAKBANK.NS:HIGH",
+    "subject": "[Paper News] HIGH news: KOTAKBANK.NS",
+    "body": "Symbol: KOTAKBANK.NS (Kotak Mahindra Bank Ltd.)\nNews risk: HIGH   Sentiment: NEUTRAL\nEvents: REGULATORY\nHeld position: no   Blocked a would-be buy: yes\nTop headline: Kotak Mahindra Bank restores digital services after cloud security alert\n\nWhy: 10 relevant item(s); worst risk HIGH, sentiment NEUTRAL.; [HIGH] Kotak Mahindra Bank restores digital services after cloud security alert; [HIGH] CORPWATCH: India clears SBI Mutual Fund for near-10% South Indian Bank stake; [HIGH] Is Deutsche Bank (XTRA:DBK) Reasonable Or Stretched After A 239% Run?; HIGH/CRITICAL adverse news -> new paper buy blocked.\n\nReminder: PAPER TRADING ONLY. No real order was placed. News never triggers a buy — it can only block one.",
+    "symbol": "KOTAKBANK.NS",
+    "level": "HIGH",
+    "ts": "2026-12-17T18:59:06+05:30"
   }
 ]
