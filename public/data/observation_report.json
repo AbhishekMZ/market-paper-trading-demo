@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-17T19:00:00+05:30",
+  "as_of": "2026-12-17T20:04:40+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 7,
-  "triggers_this_run": 5,
-  "escalations": 4,
+  "triggers_this_run": 4,
+  "escalations": 0,
   "actions_taken": [],
   "blocked_actions": [],
-  "throttled": 1,
+  "throttled": 4,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 399,
-    "triggers_detected": 1857,
+    "observation_runs": 400,
+    "triggers_detected": 1861,
     "escalations_created": 1158,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 179,
     "emails_sent_total": 0,
-    "last_run": "2026-12-17T19:00:00+05:30",
+    "last_run": "2026-12-17T20:04:40+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -68,9 +68,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_4567e4c20b24",
-        "trigger_id": "trg_0ffcc8b52332",
-        "detected_at": "2026-12-17T18:59:33+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_0ad6bd9487ce",
+        "detected_at": "2026-12-17T20:03:41+05:30"
       },
       {
         "symbol": "PETRONET.NS",
@@ -89,9 +89,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_d042dcbf7cbc",
-        "trigger_id": "trg_dbe1117bf50e",
-        "detected_at": "2026-12-17T18:59:33+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_cbb9d9598916",
+        "detected_at": "2026-12-17T20:03:50+05:30"
       },
       {
         "symbol": "JYOTICNC.NS",
@@ -110,9 +110,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_22344b771999",
-        "trigger_id": "trg_b7628b593a82",
-        "detected_at": "2026-12-17T18:59:42+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_e908b6b80ec2",
+        "detected_at": "2026-12-17T20:03:58+05:30"
       },
       {
         "symbol": "KOTAKBANK.NS",
@@ -132,29 +132,8 @@
         "requires_focused_analysis": false,
         "blocks_action": true,
         "created_escalation_id": null,
-        "trigger_id": "trg_6465acb04916",
-        "detected_at": "2026-12-17T18:59:51+05:30"
-      },
-      {
-        "symbol": "HAL.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "HIGH",
-        "reason": "Moved +6.3% since last observation.",
-        "company_name": "Hindustan Aeronautics Ltd.",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 5426.0,
-        "previous_price": null,
-        "change_pct": 6.31,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": "esc_21d947a5bf5d",
-        "trigger_id": "trg_1a71eaeafac9",
-        "detected_at": "2026-12-17T19:00:00+05:30"
+        "trigger_id": "trg_754665c9f590",
+        "detected_at": "2026-12-17T20:04:15+05:30"
       }
     ],
     "throttled": [
@@ -162,141 +141,27 @@
         "symbol": "KOTAKBANK.NS",
         "trigger": "HIGH_RISK_NEWS",
         "reason": "cooldown"
-      }
-    ],
-    "escalations": [
-      {
-        "symbol": "HAL.NS",
-        "severity": "HIGH",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Moved +6.3% since last observation.",
-        "trigger_ids": [
-          "trg_1a71eaeafac9"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "HAL.NS",
-          "score": 68.2,
-          "label": "WATCH",
-          "previous_label": "WATCH",
-          "valid_opportunity": false,
-          "action_allowed": false,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 68.2/100 -> WATCH [regime NEUTRAL]. Top: trend_following=82, portfolio_fit=80, breakout=70.",
-          "strengthened": true
-        },
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_21d947a5bf5d",
-        "created_at": "2026-12-17T19:00:00+05:30",
-        "expires_at": "2026-12-17T19:00:00+05:30"
       },
       {
         "symbol": "POONAWALLA.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap +3.0% vs previous close.",
-        "trigger_ids": [
-          "trg_0ffcc8b52332"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "POONAWALLA.NS",
-          "score": 69.5,
-          "label": "WATCH",
-          "previous_label": "WATCH",
-          "valid_opportunity": false,
-          "action_allowed": false,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 69.5/100 -> WATCH [regime NEUTRAL]. Top: trend_following=90, portfolio_fit=80, volatility_risk=75.",
-          "strengthened": true
-        },
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_4567e4c20b24",
-        "created_at": "2026-12-17T19:00:00+05:30",
-        "expires_at": "2026-12-17T19:00:00+05:30"
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
       },
       {
         "symbol": "PETRONET.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap +2.8% vs previous close.",
-        "trigger_ids": [
-          "trg_dbe1117bf50e"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "PETRONET.NS",
-          "score": 62.8,
-          "label": "WATCH",
-          "previous_label": "WATCH",
-          "valid_opportunity": false,
-          "action_allowed": false,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 62.8/100 -> WATCH [regime NEUTRAL]. Top: portfolio_fit=80, relative_strength=80, trend_following=79. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-          "strengthened": true
-        },
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_d042dcbf7cbc",
-        "created_at": "2026-12-17T19:00:00+05:30",
-        "expires_at": "2026-12-17T19:00:00+05:30"
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
       },
       {
         "symbol": "JYOTICNC.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap +2.8% vs previous close.",
-        "trigger_ids": [
-          "trg_b7628b593a82"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "JYOTICNC.NS",
-          "score": 66.0,
-          "label": "WATCH",
-          "previous_label": "WATCH",
-          "valid_opportunity": false,
-          "action_allowed": false,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 66.0/100 -> WATCH [regime NEUTRAL]. Top: trend_following=93, portfolio_fit=80, volatility_risk=65.",
-          "strengthened": true
-        },
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_22344b771999",
-        "created_at": "2026-12-17T19:00:00+05:30",
-        "expires_at": "2026-12-17T19:00:00+05:30"
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
       }
     ],
+    "escalations": [],
     "actions_taken": [],
     "blocked_actions": [],
     "emails_sent": 0,
-    "as_of": "2026-12-17T18:59:06+05:30"
+    "as_of": "2026-12-17T20:02:33+05:30"
   }
 }

@@ -1,10 +1,10 @@
 {
-  "observation_runs": 399,
-  "triggers_detected": 1857,
+  "observation_runs": 400,
+  "triggers_detected": 1861,
   "escalations_created": 1158,
   "paper_actions_from_triggers": 1,
   "blocked_actions_from_triggers": 179,
   "emails_sent_total": 0,
-  "last_run": "2026-12-17T19:00:00+05:30",
+  "last_run": "2026-12-17T20:04:40+05:30",
   "last_watchlist_size": 15
 }

@@ -1,5 +1,41 @@
 [
   {
+    "ts": "2026-12-17T19:00:00+05:30",
+    "event": "OBSERVATION_RUN",
+    "checkpoint": "close",
+    "triggers": 5,
+    "escalations": 4,
+    "actions": 0,
+    "blocked": 0
+  },
+  {
+    "ts": "2026-12-17T18:59:06+05:30",
+    "event": "EMAIL",
+    "details": {
+      "daily": {
+        "sent": false,
+        "reason": "Email disabled or credentials/recipient missing.",
+        "recipient": "sahabhi115@gmail.com"
+      },
+      "trades": {
+        "sent": false,
+        "reason": "Email disabled or credentials/recipient missing.",
+        "recipient": "sahabhi115@gmail.com"
+      },
+      "news": [
+        {
+          "symbol": "KOTAKBANK.NS",
+          "level": "HIGH",
+          "result": {
+            "sent": false,
+            "reason": "Email disabled or credentials/recipient missing.",
+            "recipient": "sahabhi115@gmail.com"
+          }
+        }
+      ]
+    }
+  },
+  {
     "ts": "2026-12-17T18:59:05+05:30",
     "event": "SIGNAL_EVALUATED",
     "symbol": "PATANJALI.NS",
@@ -14500,60 +14536,6 @@
     "broker_adapter": "paper",
     "execution_mode": "paper",
     "estimated_costs": 33.09,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-17T18:59:05+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "ACUTAAS.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 79.9,
-    "strategy_contributions": {
-      "trend_following": 92.8,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 93.1,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "BUY_SMALL_PAPER",
-    "reason": "Final 79.9/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=93, trend_following=93.",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 29.64,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-17T18:59:05+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "GROWW.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 80.0,
-    "strategy_contributions": {
-      "trend_following": 94.0,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 92.5,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "PAPER_BUY",
-    "reason": "Final 80.0/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, volatility_risk=92.",
-    "paper_order_created": true,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 34.92,
     "warnings": [],
     "conflicts": []
   }
