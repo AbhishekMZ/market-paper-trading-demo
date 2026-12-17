@@ -1,24 +1,30 @@
 {
-  "as_of": "2026-12-17T20:04:40+05:30",
+  "as_of": "2026-12-17T22:29:49+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
-  "open_positions_observed": 7,
-  "triggers_this_run": 4,
-  "escalations": 0,
+  "open_positions_observed": 8,
+  "triggers_this_run": 5,
+  "escalations": 5,
   "actions_taken": [],
-  "blocked_actions": [],
-  "throttled": 4,
+  "blocked_actions": [
+    {
+      "symbol": "KOTAKBANK.NS",
+      "blocked_by": "NEWS",
+      "trigger": "HIGH_RISK_NEWS"
+    }
+  ],
+  "throttled": 0,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 400,
-    "triggers_detected": 1861,
-    "escalations_created": 1158,
+    "observation_runs": 401,
+    "triggers_detected": 1866,
+    "escalations_created": 1163,
     "paper_actions_from_triggers": 1,
-    "blocked_actions_from_triggers": 179,
+    "blocked_actions_from_triggers": 180,
     "emails_sent_total": 0,
-    "last_run": "2026-12-17T20:04:40+05:30",
+    "last_run": "2026-12-17T22:29:49+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -31,15 +37,15 @@
       "FINCABLES.NS",
       "MSUMI.NS",
       "LEMONTREE.NS",
-      "GROWW.NS",
-      "POONAWALLA.NS",
-      "PETRONET.NS",
+      "MOTILALOFS.NS",
+      "MEESHO.NS",
       "JYOTICNC.NS",
       "UNOMINDA.NS",
       "KOTAKBANK.NS",
+      "PETRONET.NS",
+      "POONAWALLA.NS",
       "SHYAMMETL.NS",
-      "ZENSARTECH.NS",
-      "HAL.NS"
+      "SYNGENE.NS"
     ],
     "open_positions_observed": [
       "ITC.NS",
@@ -48,51 +54,10 @@
       "FINCABLES.NS",
       "MSUMI.NS",
       "LEMONTREE.NS",
-      "GROWW.NS"
+      "MOTILALOFS.NS",
+      "MEESHO.NS"
     ],
     "triggers": [
-      {
-        "symbol": "POONAWALLA.NS",
-        "trigger_type": "GAP_MOVE",
-        "severity": "LOW",
-        "reason": "Gap +3.0% vs previous close.",
-        "company_name": "Poonawalla Fincorp Ltd.",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 536.1500244140625,
-        "previous_price": null,
-        "change_pct": 2.977,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "Focused re-analysis on an up gap.",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_0ad6bd9487ce",
-        "detected_at": "2026-12-17T20:03:41+05:30"
-      },
-      {
-        "symbol": "PETRONET.NS",
-        "trigger_type": "GAP_MOVE",
-        "severity": "LOW",
-        "reason": "Gap +2.8% vs previous close.",
-        "company_name": "Petronet LNG Ltd.",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 335.5,
-        "previous_price": null,
-        "change_pct": 2.8195,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "Focused re-analysis on an up gap.",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_cbb9d9598916",
-        "detected_at": "2026-12-17T20:03:50+05:30"
-      },
       {
         "symbol": "JYOTICNC.NS",
         "trigger_type": "GAP_MOVE",
@@ -110,9 +75,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_e908b6b80ec2",
-        "detected_at": "2026-12-17T20:03:58+05:30"
+        "created_escalation_id": "esc_67fb77ad8d2f",
+        "trigger_id": "trg_2f354166c16b",
+        "detected_at": "2026-12-17T22:29:39+05:30"
       },
       {
         "symbol": "KOTAKBANK.NS",
@@ -131,37 +96,232 @@
         "recommended_next_step": "Block any buy; review if held.",
         "requires_focused_analysis": false,
         "blocks_action": true,
-        "created_escalation_id": null,
-        "trigger_id": "trg_754665c9f590",
-        "detected_at": "2026-12-17T20:04:15+05:30"
-      }
-    ],
-    "throttled": [
-      {
-        "symbol": "KOTAKBANK.NS",
-        "trigger": "HIGH_RISK_NEWS",
-        "reason": "cooldown"
-      },
-      {
-        "symbol": "POONAWALLA.NS",
-        "trigger": "GAP_MOVE",
-        "reason": "cooldown"
+        "created_escalation_id": "esc_7f81eb28a99c",
+        "trigger_id": "trg_9607c56fa075",
+        "detected_at": "2026-12-17T22:29:48+05:30"
       },
       {
         "symbol": "PETRONET.NS",
-        "trigger": "GAP_MOVE",
-        "reason": "cooldown"
+        "trigger_type": "GAP_MOVE",
+        "severity": "LOW",
+        "reason": "Gap +2.8% vs previous close.",
+        "company_name": "Petronet LNG Ltd.",
+        "status": "DETECTED",
+        "source": "observation",
+        "price_at_detection": 335.5,
+        "previous_price": null,
+        "change_pct": 2.8195,
+        "market_regime": "NEUTRAL",
+        "news_event_ids": [],
+        "data_quality_flags": [],
+        "recommended_next_step": "Focused re-analysis on an up gap.",
+        "requires_focused_analysis": true,
+        "blocks_action": false,
+        "created_escalation_id": "esc_962276ebd629",
+        "trigger_id": "trg_3a6f34e26c09",
+        "detected_at": "2026-12-17T22:29:48+05:30"
+      },
+      {
+        "symbol": "POONAWALLA.NS",
+        "trigger_type": "GAP_MOVE",
+        "severity": "LOW",
+        "reason": "Gap +3.0% vs previous close.",
+        "company_name": "Poonawalla Fincorp Ltd.",
+        "status": "DETECTED",
+        "source": "observation",
+        "price_at_detection": 536.1500244140625,
+        "previous_price": null,
+        "change_pct": 2.977,
+        "market_regime": "NEUTRAL",
+        "news_event_ids": [],
+        "data_quality_flags": [],
+        "recommended_next_step": "Focused re-analysis on an up gap.",
+        "requires_focused_analysis": true,
+        "blocks_action": false,
+        "created_escalation_id": "esc_fdcbeced00e8",
+        "trigger_id": "trg_362ef10431a4",
+        "detected_at": "2026-12-17T22:29:48+05:30"
+      },
+      {
+        "symbol": "SYNGENE.NS",
+        "trigger_type": "GAP_MOVE",
+        "severity": "LOW",
+        "reason": "Gap +4.8% vs previous close.",
+        "company_name": "Syngene International Ltd.",
+        "status": "DETECTED",
+        "source": "observation",
+        "price_at_detection": 437.1000061035156,
+        "previous_price": null,
+        "change_pct": 4.8453,
+        "market_regime": "NEUTRAL",
+        "news_event_ids": [],
+        "data_quality_flags": [],
+        "recommended_next_step": "Focused re-analysis on an up gap.",
+        "requires_focused_analysis": true,
+        "blocks_action": false,
+        "created_escalation_id": "esc_c921045a4f2f",
+        "trigger_id": "trg_ca44c29ec1ad",
+        "detected_at": "2026-12-17T22:29:49+05:30"
+      }
+    ],
+    "throttled": [],
+    "escalations": [
+      {
+        "symbol": "KOTAKBANK.NS",
+        "severity": "HIGH",
+        "action_type": "BLOCKED_BY_NEWS",
+        "reason": "High-risk adverse news.",
+        "trigger_ids": [
+          "trg_9607c56fa075"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": false,
+        "focused_analysis_result": null,
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Adverse news — buy blocked.",
+        "escalation_id": "esc_7f81eb28a99c",
+        "created_at": "2026-12-17T22:29:49+05:30",
+        "expires_at": "2026-12-17T22:29:49+05:30"
       },
       {
         "symbol": "JYOTICNC.NS",
-        "trigger": "GAP_MOVE",
-        "reason": "cooldown"
+        "severity": "LOW",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Gap +2.8% vs previous close.",
+        "trigger_ids": [
+          "trg_2f354166c16b"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": true,
+        "focused_analysis_result": {
+          "symbol": "JYOTICNC.NS",
+          "score": 66.0,
+          "label": "WATCH",
+          "previous_label": "WATCH",
+          "valid_opportunity": false,
+          "action_allowed": false,
+          "manual_review": false,
+          "blocked_by": null,
+          "news_risk_level": "NONE",
+          "data_quality_verdict": "OK",
+          "market_regime": "NEUTRAL",
+          "reason": "Final 66.0/100 -> WATCH [regime NEUTRAL]. Top: trend_following=93, portfolio_fit=80, volatility_risk=65.",
+          "strengthened": true
+        },
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Focused re-analysis: WATCH — not a buy.",
+        "escalation_id": "esc_67fb77ad8d2f",
+        "created_at": "2026-12-17T22:29:49+05:30",
+        "expires_at": "2026-12-17T22:29:49+05:30"
+      },
+      {
+        "symbol": "PETRONET.NS",
+        "severity": "LOW",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Gap +2.8% vs previous close.",
+        "trigger_ids": [
+          "trg_3a6f34e26c09"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": true,
+        "focused_analysis_result": {
+          "symbol": "PETRONET.NS",
+          "score": 62.8,
+          "label": "WATCH",
+          "previous_label": "WATCH",
+          "valid_opportunity": false,
+          "action_allowed": false,
+          "manual_review": false,
+          "blocked_by": null,
+          "news_risk_level": "NONE",
+          "data_quality_verdict": "OK",
+          "market_regime": "NEUTRAL",
+          "reason": "Final 62.8/100 -> WATCH [regime NEUTRAL]. Top: portfolio_fit=80, relative_strength=80, trend_following=79. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+          "strengthened": true
+        },
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Focused re-analysis: WATCH — not a buy.",
+        "escalation_id": "esc_962276ebd629",
+        "created_at": "2026-12-17T22:29:49+05:30",
+        "expires_at": "2026-12-17T22:29:49+05:30"
+      },
+      {
+        "symbol": "POONAWALLA.NS",
+        "severity": "LOW",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Gap +3.0% vs previous close.",
+        "trigger_ids": [
+          "trg_362ef10431a4"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": true,
+        "focused_analysis_result": {
+          "symbol": "POONAWALLA.NS",
+          "score": 69.5,
+          "label": "WATCH",
+          "previous_label": "WATCH",
+          "valid_opportunity": false,
+          "action_allowed": false,
+          "manual_review": false,
+          "blocked_by": null,
+          "news_risk_level": "NONE",
+          "data_quality_verdict": "OK",
+          "market_regime": "NEUTRAL",
+          "reason": "Final 69.5/100 -> WATCH [regime NEUTRAL]. Top: trend_following=90, portfolio_fit=80, volatility_risk=75.",
+          "strengthened": true
+        },
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Focused re-analysis: WATCH — not a buy.",
+        "escalation_id": "esc_fdcbeced00e8",
+        "created_at": "2026-12-17T22:29:49+05:30",
+        "expires_at": "2026-12-17T22:29:49+05:30"
+      },
+      {
+        "symbol": "SYNGENE.NS",
+        "severity": "LOW",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Gap +4.8% vs previous close.",
+        "trigger_ids": [
+          "trg_ca44c29ec1ad"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": true,
+        "focused_analysis_result": {
+          "symbol": "SYNGENE.NS",
+          "score": 62.6,
+          "label": "WATCH",
+          "previous_label": "WATCH",
+          "valid_opportunity": false,
+          "action_allowed": false,
+          "manual_review": false,
+          "blocked_by": null,
+          "news_risk_level": "NONE",
+          "data_quality_verdict": "OK",
+          "market_regime": "NEUTRAL",
+          "reason": "Final 62.6/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, trend_following=67. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+          "strengthened": true
+        },
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Focused re-analysis: WATCH — not a buy.",
+        "escalation_id": "esc_c921045a4f2f",
+        "created_at": "2026-12-17T22:29:49+05:30",
+        "expires_at": "2026-12-17T22:29:49+05:30"
       }
     ],
-    "escalations": [],
     "actions_taken": [],
-    "blocked_actions": [],
+    "blocked_actions": [
+      {
+        "symbol": "KOTAKBANK.NS",
+        "blocked_by": "NEWS",
+        "trigger": "HIGH_RISK_NEWS"
+      }
+    ],
     "emails_sent": 0,
-    "as_of": "2026-12-17T20:02:33+05:30"
+    "as_of": "2026-12-17T22:29:11+05:30"
   }
 }

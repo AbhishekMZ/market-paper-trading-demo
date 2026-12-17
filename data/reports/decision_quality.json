@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-17T18:59:05+05:30",
+  "as_of": "2026-12-17T22:29:11+05:30",
   "checkpoint": "close",
   "enabled": true,
   "metrics": {
-    "total_tracked_episodes": 5467,
+    "total_tracked_episodes": 5500,
     "matured_episodes": 5000,
-    "paper_trades": 75,
+    "paper_trades": 78,
     "distinct_days": 109,
     "action_rate_pct": 0.1,
     "avg_forward_return_acted_pct": 0.53,
@@ -24,13 +24,13 @@
     "maturity_checks": [
       {
         "label": "Paper trades",
-        "current": 75,
+        "current": 78,
         "required": 10,
         "done": true
       },
       {
         "label": "Tracked episodes",
-        "current": 5467,
+        "current": 5500,
         "required": 20,
         "done": true
       },
@@ -47,7 +47,7 @@
       "Benchmark verdict is BEHIND.",
       "Paper portfolio outperformance is -9.28% vs NIFTY 50.",
       "Blocks were protective on average (-0.54% forward return avoided).",
-      "Observer has run 398 time(s) with noise score 0.84."
+      "Observer has run 400 time(s) with noise score 0.84."
     ],
     "watch_items": [
       "Benchmark outperformance -9.28% (target 0.0%); buy-grade avg fwd return 0.41%.",
@@ -59,10 +59,10 @@
     "auto_tuning": "DISABLED"
   },
   "forward_returns": {
-    "as_of": "2026-12-17T18:59:05+05:30",
-    "open_episodes": 467,
+    "as_of": "2026-12-17T22:29:11+05:30",
+    "open_episodes": 500,
     "matured_episodes": 5000,
-    "total_episodes": 5467,
+    "total_episodes": 5500,
     "by_score_band": {
       "buy_grade": {
         "count": 10,
@@ -71,13 +71,13 @@
         "hit_rate_pct": 50.0
       },
       "watch_grade": {
-        "count": 682,
+        "count": 687,
         "rated": 682,
         "avg_return_pct": -0.13,
         "hit_rate_pct": 37.0
       },
       "low_grade": {
-        "count": 4775,
+        "count": 4803,
         "rated": 4774,
         "avg_return_pct": 0.12,
         "hit_rate_pct": 37.7
@@ -90,7 +90,7 @@
       "hit_rate_pct": 57.1
     },
     "not_acted": {
-      "count": 5460,
+      "count": 5493,
       "rated": 5459,
       "avg_return_pct": 0.09,
       "hit_rate_pct": 37.6
@@ -104,13 +104,13 @@
       "hit_rate_pct": 57.1
     },
     "shadow_candidates": {
-      "count": 697,
+      "count": 703,
       "rated": 697,
       "avg_return_pct": -0.15,
       "hit_rate_pct": 36.7
     },
     "blocked": {
-      "count": 20,
+      "count": 22,
       "rated": 20,
       "avg_return_pct": -0.54,
       "hit_rate_pct": 25.0
@@ -354,9 +354,9 @@
     ]
   },
   "benchmark": {
-    "as_of": "2026-12-17T18:59:05+05:30",
+    "as_of": "2026-12-17T22:29:11+05:30",
     "ready": true,
-    "points": 318,
+    "points": 319,
     "from_date": "2026-06-23",
     "to_date": "2026-12-17",
     "benchmark_name": "NIFTY 50",
@@ -365,14 +365,6 @@
     "outperformance_pct": -9.28,
     "verdict": "BEHIND",
     "history": [
-      {
-        "date": "2026-10-16",
-        "ts": "2026-10-16T20:39:25+05:30",
-        "checkpoint": "close",
-        "nifty_close": 23146.150390625,
-        "portfolio_total": 1625.17,
-        "starting_capital": 10000.0
-      },
       {
         "date": "2026-10-19",
         "ts": "2026-10-19T16:35:41+05:30",
@@ -844,6 +836,14 @@
         "nifty_close": 25660.25,
         "portfolio_total": 9067.39,
         "starting_capital": 10000.0
+      },
+      {
+        "date": "2026-12-17",
+        "ts": "2026-12-17T22:29:11+05:30",
+        "checkpoint": "close",
+        "nifty_close": 25660.25,
+        "portfolio_total": 9067.39,
+        "starting_capital": 10000.0
       }
     ]
   },
@@ -948,16 +948,16 @@
     "note": "Descriptive only. The live buy threshold is fixed in config/scoring.yml and is NEVER changed automatically in v1."
   },
   "observation": {
-    "observation_runs": 398,
-    "triggers_detected": 1852,
-    "escalations_created": 1154,
+    "observation_runs": 400,
+    "triggers_detected": 1861,
+    "escalations_created": 1158,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 179,
     "useful_triggers": 180,
     "emails_sent_total": 0,
     "alert_noise_score": 0.84,
     "avg_triggers_per_run": 4.65,
-    "last_run": "2026-12-17T17:40:20+05:30",
+    "last_run": "2026-12-17T20:04:40+05:30",
     "note": "Observation adds value when triggers lead to actions or protective blocks, not just alerts."
   },
   "readiness": {
@@ -974,8 +974,8 @@
       "target_benchmark_outperformance_pct": 0.0
     },
     "progress": {
-      "paper_trades": 75,
-      "tracked_episodes": 5467,
+      "paper_trades": 78,
+      "tracked_episodes": 5500,
       "distinct_days": 109
     },
     "reasons": [

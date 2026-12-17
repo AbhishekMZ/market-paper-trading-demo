@@ -1,138 +1,5 @@
 [
   {
-    "symbol": "REDINGTON.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +4.7% vs previous close.",
-    "trigger_ids": [
-      "trg_b279b2907f28"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "REDINGTON.NS",
-      "score": 36.5,
-      "label": "DO_NOT_BUY",
-      "previous_label": null,
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 36.5/100 -> DO_NOT_BUY [regime RISK_ON]. Top: news_event_risk=65, mean_reversion=52, breakout=48. Disagreement: ['news_event_risk'] positive vs ['trend_following', 'relative_strength', 'volatility_risk', 'portfolio_fit'] negative.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: DO_NOT_BUY — not a buy.",
-    "escalation_id": "esc_708ff1f99795",
-    "created_at": "2026-12-07T22:15:45+05:30",
-    "expires_at": "2026-12-07T22:15:45+05:30"
-  },
-  {
-    "symbol": "ACUTAAS.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +3.8% vs previous close.",
-    "trigger_ids": [
-      "trg_dd77df797b55"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "ACUTAAS.NS",
-      "score": 79.7,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 79.7/100 -> WATCH [regime RISK_ON]. Top: relative_strength=100, trend_following=89, volatility_risk=84. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_3c53dd265374",
-    "created_at": "2026-12-07T22:15:45+05:30",
-    "expires_at": "2026-12-07T22:15:45+05:30"
-  },
-  {
-    "symbol": "DRREDDY.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +3.9% vs previous close.",
-    "trigger_ids": [
-      "trg_c495664c3ada"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "DRREDDY.NS",
-      "score": 76.4,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 76.4/100 -> WATCH [regime RISK_ON]. Top: relative_strength=100, trend_following=98, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_7074886f11d4",
-    "created_at": "2026-12-07T22:15:45+05:30",
-    "expires_at": "2026-12-07T22:15:45+05:30"
-  },
-  {
-    "symbol": "PTCIL.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.7% vs previous close.",
-    "trigger_ids": [
-      "trg_e814a8a04627"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_6299bae7009c",
-    "created_at": "2026-12-07T22:15:45+05:30",
-    "expires_at": "2026-12-07T22:15:45+05:30"
-  },
-  {
-    "symbol": "REDINGTON.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -4.5% since last observation.",
-    "trigger_ids": [
-      "trg_92e730ba21de",
-      "trg_7248f3472f83"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_134e2822c321",
-    "created_at": "2026-12-08T00:55:57+05:30",
-    "expires_at": "2026-12-08T00:55:57+05:30"
-  },
-  {
     "symbol": "ACUTAAS.NS",
     "severity": "MEDIUM",
     "action_type": "OBSERVE_ONLY",
@@ -2519,5 +2386,151 @@
     "escalation_id": "esc_22344b771999",
     "created_at": "2026-12-17T19:00:00+05:30",
     "expires_at": "2026-12-17T19:00:00+05:30"
+  },
+  {
+    "symbol": "KOTAKBANK.NS",
+    "severity": "HIGH",
+    "action_type": "BLOCKED_BY_NEWS",
+    "reason": "High-risk adverse news.",
+    "trigger_ids": [
+      "trg_9607c56fa075"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Adverse news — buy blocked.",
+    "escalation_id": "esc_7f81eb28a99c",
+    "created_at": "2026-12-17T22:29:49+05:30",
+    "expires_at": "2026-12-17T22:29:49+05:30"
+  },
+  {
+    "symbol": "JYOTICNC.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +2.8% vs previous close.",
+    "trigger_ids": [
+      "trg_2f354166c16b"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "JYOTICNC.NS",
+      "score": 66.0,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 66.0/100 -> WATCH [regime NEUTRAL]. Top: trend_following=93, portfolio_fit=80, volatility_risk=65.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_67fb77ad8d2f",
+    "created_at": "2026-12-17T22:29:49+05:30",
+    "expires_at": "2026-12-17T22:29:49+05:30"
+  },
+  {
+    "symbol": "PETRONET.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +2.8% vs previous close.",
+    "trigger_ids": [
+      "trg_3a6f34e26c09"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "PETRONET.NS",
+      "score": 62.8,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 62.8/100 -> WATCH [regime NEUTRAL]. Top: portfolio_fit=80, relative_strength=80, trend_following=79. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_962276ebd629",
+    "created_at": "2026-12-17T22:29:49+05:30",
+    "expires_at": "2026-12-17T22:29:49+05:30"
+  },
+  {
+    "symbol": "POONAWALLA.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +3.0% vs previous close.",
+    "trigger_ids": [
+      "trg_362ef10431a4"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "POONAWALLA.NS",
+      "score": 69.5,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 69.5/100 -> WATCH [regime NEUTRAL]. Top: trend_following=90, portfolio_fit=80, volatility_risk=75.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_fdcbeced00e8",
+    "created_at": "2026-12-17T22:29:49+05:30",
+    "expires_at": "2026-12-17T22:29:49+05:30"
+  },
+  {
+    "symbol": "SYNGENE.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +4.8% vs previous close.",
+    "trigger_ids": [
+      "trg_ca44c29ec1ad"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "SYNGENE.NS",
+      "score": 62.6,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 62.6/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, trend_following=67. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_c921045a4f2f",
+    "created_at": "2026-12-17T22:29:49+05:30",
+    "expires_at": "2026-12-17T22:29:49+05:30"
   }
 ]

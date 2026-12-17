@@ -7,27 +7,27 @@
 
 ## 💰 Portfolio (fake money)
 - Total value: **INR9,067.39** (started INR10,000.00)
-- Cash: INR167.97 · Holdings: INR8,899.42
+- Cash: INR5.91 · Holdings: INR9,061.48
 - Realized P&L: INR-935.22 · Unrealized: INR2.61
 - Total return: -9.33% · Max drawdown: -12.67%
-- Monthly budget: deployed INR28,447.80 / INR100,000.00 · buys 34/250
-- **Cost-adjusted** net realized: INR-1,064.83 (est. costs INR129.61)
+- Monthly budget: deployed INR30,262.00 / INR100,000.00 · buys 36/250
+- **Cost-adjusted** net realized: INR-1,070.65 (est. costs INR135.43)
 
 ## ✅ Top paper-buy candidates
-- **GROWW.NS** score 80.0 (LOW risk) — Final 80.0/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, volatility_risk=92.
+- **MOTILALOFS.NS** score 80.0 (LOW risk) — Final 80.0/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, volatility_risk=93.
 - **ACUTAAS.NS** score 79.9 (LOW risk) — Final 79.9/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=93, trend_following=93.
 - **THELEELA.NS** score 79.4 (LOW risk) — Final 79.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, portfolio_fit=80.
+- **MEESHO.NS** score 79.3 (LOW risk) — Final 79.3/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=95, trend_following=88.
 - **DLF.NS** score 77.3 (LOW risk) — Final 77.3/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, volatility_risk=86.
 - **MANKIND.NS** score 77.3 (LOW risk) — Final 77.3/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=91, trend_following=90.
 - **SAILIFE.NS** score 77.0 (MEDIUM risk) — Final 77.0/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=92, portfolio_fit=80.
 - **ANURAS.NS** score 76.9 (LOW risk) — Final 76.9/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=91, trend_following=86.
 - **SONACOMS.NS** score 76.8 (LOW risk) — Final 76.8/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, portfolio_fit=80.
 - **WELSPUNLIV.NS** score 76.6 (LOW risk) — Final 76.6/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, volatility_risk=85. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
-- **MOTILALOFS.NS** score 76.4 (LOW risk) — Final 76.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, volatility_risk=93. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
+- **GROWW.NS** score 76.4 (LOW risk) — Final 76.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, volatility_risk=92. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
 - **CPPLUS.NS** score 76.3 (LOW risk) — Final 76.3/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=83, portfolio_fit=80.
 - **PPLPHARMA.NS** score 75.8 (LOW risk) — Final 75.8/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=91, portfolio_fit=80.
 - **ANGELONE.NS** score 75.7 (LOW risk) — Final 75.7/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, portfolio_fit=80.
-- **MEESHO.NS** score 75.7 (LOW risk) — Final 75.7/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=95, trend_following=88. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
 - **INDGN.NS** score 75.5 (MEDIUM risk) — Final 75.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=98, portfolio_fit=80.
 - **COFORGE.NS** score 75.4 (LOW risk) — Final 75.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=99, portfolio_fit=80.
 - **ETERNAL.NS** score 75.3 (LOW risk) — Final 75.3/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, portfolio_fit=80.
@@ -52,9 +52,9 @@
 - **KPRMILL.NS** score 70.1 (LOW risk) — Final 70.1/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: volatility_risk=96, trend_following=86, portfolio_fit=80.
 
 ## 🧾 Paper trades executed this run
-- SELL MOTILALOFS.NS x1 @ INR1,286.70 → FILLED (Paper EXIT filled.)
-- SELL MEESHO.NS x2 @ INR263.75 → FILLED (Paper EXIT filled.)
-- BUY GROWW.NS x7 @ INR236.02 → FILLED (Paper BUY filled at limit price.)
+- SELL GROWW.NS x7 @ INR236.02 → FILLED (Paper EXIT filled.)
+- BUY MOTILALOFS.NS x1 @ INR1,286.70 → FILLED (Paper BUY filled at limit price.)
+- BUY MEESHO.NS x2 @ INR263.75 → FILLED (Paper BUY filled at limit price.)
 
 ## 👀 Watchlist
 KOTAKBANK.NS(71.7), POONAWALLA.NS(69.5), DELHIVERY.NS(69.4), CYIENT.NS(69.0), BANKBARODA.NS(68.9), COHANCE.NS(68.7), HDFCBANK.NS(68.5), ICICIBANK.NS(68.5), URBANCO.NS(68.5), DIVISLAB.NS(68.4), CRAFTSMAN.NS(68.2), HAL.NS(68.2), M&M.NS(68.1), PNB.NS(67.9), ZENSARTECH.NS(67.9), ANANDRATHI.NS(67.8), MINDACORP.NS(67.7), LEMONTREE.NS(67.5), SHYAMMETL.NS(67.5), SIGNATURE.NS(67.5), BANKINDIA.NS(67.3), IGIL.NS(67.3), MSUMI.NS(67.3), NYKAA.NS(67.2), GLAND.NS(66.6), UNOMINDA.NS(66.6), GABRIEL.NS(66.5), TECHM.NS(66.3), JYOTICNC.NS(66.0), BOSCHLTD.NS(65.6), DRREDDY.NS(65.2), EIHOTEL.NS(65.1), TRENT.NS(65.1), AUROPHARMA.NS(64.9), BIOCON.NS(64.9), HDFCAMC.NS(64.5), EICHERMOT.NS(64.4), PERSISTENT.NS(64.2), PRESTIGE.NS(64.0), HEG.NS(63.9), ICICIAMC.NS(63.9), ICICIPRULI.NS(63.9), BLUESTARCO.NS(63.8), STARHEALTH.NS(63.8), TATACONSUM.NS(63.8), LT.NS(63.5), AXISBANK.NS(63.2), NH.NS(63.2), ITC.NS(62.9), PETRONET.NS(62.8), SYNGENE.NS(62.6), SUNPHARMA.NS(62.5), DOMS.NS(62.4), EMCURE.NS(62.4), DATAPATTNS.NS(62.3), ASTERDM.NS(62.2), TRIDENT.NS(61.9), CIPLA.NS(61.7), HINDPETRO.NS(61.7), ACE.NS(61.6), WHIRLPOOL.NS(61.4), ENGINERSIN.NS(61.1), TCS.NS(60.6)
@@ -73,8 +73,7 @@ AEGISLOG.NS(49.9), DEEPAKNTR.NS(49.9), NATCOPHARM.NS(49.9), BLS.NS(49.8), KPIL.N
 
 ## ❗ Strategy conflicts
 - WELSPUNLIV.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
-- MOTILALOFS.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
-- MEESHO.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
+- GROWW.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
 - FORCEMOT.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
 - MARICO.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - MCX.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
@@ -507,7 +506,7 @@ AEGISLOG.NS(49.9), DEEPAKNTR.NS(49.9), NATCOPHARM.NS(49.9), BLS.NS(49.8), KPIL.N
 - ICICIBANK.NS (WATCH, 68.5): Final 68.5/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 
 ## 📊 Market-data usage
-- Provider: `yfinance` · calls today: 2007 · total this month: 20101 (no API-key quota)
+- Provider: `yfinance` · calls today: 2511 · total this month: 20605 (no API-key quota)
 
 ## 🧪 Data-quality warnings
 - Already held — adding would require averaging (blocked) and reduces diversification.

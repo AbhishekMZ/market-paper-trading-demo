@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "calls_total": 20103,
+  "calls_total": 20605,
   "daily": {
     "2026-12-01": 2,
     "2026-12-02": 1007,
@@ -15,12 +15,12 @@
     "2026-12-14": 1003,
     "2026-12-15": 1510,
     "2026-12-16": 3013,
-    "2026-12-17": 2009
+    "2026-12-17": 2511
   },
   "warnings": [],
   "provider": "yfinance",
   "budget_enabled": false,
   "note": "yfinance has no API key/quota; polite limits applied.",
-  "calls_today": 2009,
-  "last_updated": "2026-12-17T20:04:40+05:30"
+  "calls_today": 2511,
+  "last_updated": "2026-12-17T22:29:11+05:30"
 }
