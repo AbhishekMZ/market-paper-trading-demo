@@ -1,5 +1,138 @@
 [
   {
+    "symbol": "ZENSARTECH.NS",
+    "severity": "HIGH",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved -7.7% since last observation.",
+    "trigger_ids": [
+      "trg_ef1824c3be3d"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_7ea2cd671a62",
+    "created_at": "2026-12-17T17:40:20+05:30",
+    "expires_at": "2026-12-17T17:40:20+05:30"
+  },
+  {
+    "symbol": "KOTAKBANK.NS",
+    "severity": "HIGH",
+    "action_type": "BLOCKED_BY_NEWS",
+    "reason": "High-risk adverse news.",
+    "trigger_ids": [
+      "trg_5f71a0b1e2d7"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Adverse news — buy blocked.",
+    "escalation_id": "esc_c351ef44c5ed",
+    "created_at": "2026-12-17T17:40:20+05:30",
+    "expires_at": "2026-12-17T17:40:20+05:30"
+  },
+  {
+    "symbol": "UNOMINDA.NS",
+    "severity": "HIGH",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +13.2% since last observation.",
+    "trigger_ids": [
+      "trg_2225bb2220c4"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "UNOMINDA.NS",
+      "score": 66.6,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 66.6/100 -> WATCH [regime NEUTRAL]. Top: trend_following=88, portfolio_fit=80, volatility_risk=71.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_78bb1273eb12",
+    "created_at": "2026-12-17T17:40:20+05:30",
+    "expires_at": "2026-12-17T17:40:20+05:30"
+  },
+  {
+    "symbol": "PETRONET.NS",
+    "severity": "HIGH",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +17.8% since last observation.",
+    "trigger_ids": [
+      "trg_1bf3f8714972",
+      "trg_013179d8f74b"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "PETRONET.NS",
+      "score": 62.8,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 62.8/100 -> WATCH [regime NEUTRAL]. Top: portfolio_fit=80, relative_strength=80, trend_following=79. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_4ef67a52f5a6",
+    "created_at": "2026-12-17T17:40:20+05:30",
+    "expires_at": "2026-12-17T17:40:20+05:30"
+  },
+  {
+    "symbol": "MEESHO.NS",
+    "severity": "HIGH",
+    "action_type": "BLOCKED_BY_RISK",
+    "reason": "Moved +15.8% since last observation.",
+    "trigger_ids": [
+      "trg_179af1c09507"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "MEESHO.NS",
+      "score": 75.7,
+      "label": "BUY_SMALL_PAPER",
+      "previous_label": null,
+      "valid_opportunity": true,
+      "action_allowed": true,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 75.7/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=95, trend_following=88. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
+      "strengthened": false
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Qualified on score but blocked by risk/limits at execution.",
+    "escalation_id": "esc_400b2e902259",
+    "created_at": "2026-12-17T17:40:20+05:30",
+    "expires_at": "2026-12-17T17:40:20+05:30"
+  },
+  {
     "symbol": "FINCABLES.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2359,152 +2492,5 @@
     "escalation_id": "esc_bff6465bd777",
     "created_at": "2026-12-07T21:50:32+05:30",
     "expires_at": "2026-12-07T21:50:32+05:30"
-  },
-  {
-    "symbol": "DRREDDY.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +18.6% since last observation.",
-    "trigger_ids": [
-      "trg_931b4b6f2c7d",
-      "trg_fb85551baee6"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "DRREDDY.NS",
-      "score": 76.4,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 76.4/100 -> WATCH [regime RISK_ON]. Top: relative_strength=100, trend_following=98, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_b1d4be94382d",
-    "created_at": "2026-12-07T21:50:32+05:30",
-    "expires_at": "2026-12-07T21:50:32+05:30"
-  },
-  {
-    "symbol": "THELEELA.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.8% vs previous close.",
-    "trigger_ids": [
-      "trg_21ba6c1418f8"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_d7d3686d0bde",
-    "created_at": "2026-12-05T00:37:45+05:30",
-    "expires_at": "2026-12-05T00:37:45+05:30"
-  },
-  {
-    "symbol": "SONACOMS.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +3.2% vs previous close.",
-    "trigger_ids": [
-      "trg_dc86454214b9"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "SONACOMS.NS",
-      "score": 77.6,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 77.6/100 -> WATCH [regime RISK_ON]. Top: relative_strength=100, trend_following=93, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_7f0caae06e38",
-    "created_at": "2026-12-05T00:37:45+05:30",
-    "expires_at": "2026-12-05T00:37:45+05:30"
-  },
-  {
-    "symbol": "PTCIL.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +3.6% vs previous close.",
-    "trigger_ids": [
-      "trg_7ff829f6d7b7"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "PTCIL.NS",
-      "score": 78.8,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 78.8/100 -> WATCH [regime RISK_ON]. Top: trend_following=100, relative_strength=99, volatility_risk=72. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_74dcb57c426a",
-    "created_at": "2026-12-05T00:37:45+05:30",
-    "expires_at": "2026-12-05T00:37:45+05:30"
-  },
-  {
-    "symbol": "CPPLUS.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +3.2% since last observation.",
-    "trigger_ids": [
-      "trg_43caf438e593"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "CPPLUS.NS",
-      "score": 76.5,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 76.5/100 -> WATCH [regime RISK_ON]. Top: volatility_risk=88, relative_strength=84, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_e5eaf079846a",
-    "created_at": "2026-12-05T00:37:45+05:30",
-    "expires_at": "2026-12-05T00:37:45+05:30"
   }
 ]
