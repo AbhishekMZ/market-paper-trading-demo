@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T18:36:58+05:30",
+  "as_of": "2026-12-18T19:46:03+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
@@ -12,13 +12,13 @@
   "throttled": 2,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 403,
-    "triggers_detected": 1873,
+    "observation_runs": 404,
+    "triggers_detected": 1875,
     "escalations_created": 1168,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 182,
     "emails_sent_total": 0,
-    "last_run": "2026-12-18T18:36:58+05:30",
+    "last_run": "2026-12-18T19:46:03+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -70,8 +70,8 @@
         "requires_focused_analysis": false,
         "blocks_action": true,
         "created_escalation_id": null,
-        "trigger_id": "trg_cfc7a3bb8101",
-        "detected_at": "2026-12-18T18:36:07+05:30"
+        "trigger_id": "trg_e006ed362ef1",
+        "detected_at": "2026-12-18T19:45:12+05:30"
       },
       {
         "symbol": "BANKBARODA.NS",
@@ -91,8 +91,8 @@
         "requires_focused_analysis": true,
         "blocks_action": false,
         "created_escalation_id": null,
-        "trigger_id": "trg_00dab8753e4a",
-        "detected_at": "2026-12-18T18:36:41+05:30"
+        "trigger_id": "trg_7c31d573b71e",
+        "detected_at": "2026-12-18T19:45:46+05:30"
       }
     ],
     "throttled": [
@@ -111,6 +111,6 @@
     "actions_taken": [],
     "blocked_actions": [],
     "emails_sent": 0,
-    "as_of": "2026-12-18T18:35:40+05:30"
+    "as_of": "2026-12-18T19:43:56+05:30"
   }
 }
