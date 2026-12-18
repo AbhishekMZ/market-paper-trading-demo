@@ -10,7 +10,7 @@
     "last_signal_label": null,
     "last_price": 508.42,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": true,
     "is_bot_owned": true
@@ -26,7 +26,7 @@
     "last_signal_label": null,
     "last_price": 229.37,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": true,
     "is_bot_owned": true
@@ -42,7 +42,7 @@
     "last_signal_label": null,
     "last_price": 399.75,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": true,
     "is_bot_owned": true
@@ -58,7 +58,7 @@
     "last_signal_label": null,
     "last_price": 1450.8,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": true,
     "is_bot_owned": true
@@ -74,7 +74,7 @@
     "last_signal_label": null,
     "last_price": 42.71,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": true,
     "is_bot_owned": true
@@ -90,23 +90,23 @@
     "last_signal_label": null,
     "last_price": 122.78,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": true,
     "is_bot_owned": true
   },
   {
-    "symbol": "MOTILALOFS.NS",
-    "name": "MOTILALOFS.NS",
+    "symbol": "THELEELA.NS",
+    "name": "THELEELA.NS",
     "exchange": "NSE",
     "source": "open_position",
     "reason_added": "Open bot-owned position",
     "priority": "HIGHEST",
     "score_when_added": null,
     "last_signal_label": null,
-    "last_price": 1316.7,
+    "last_price": 793.1,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": true,
     "is_bot_owned": true
@@ -122,7 +122,7 @@
     "last_signal_label": null,
     "last_price": 269.65,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": true,
     "is_bot_owned": true
@@ -138,7 +138,7 @@
     "last_signal_label": "WATCH",
     "last_price": 520.8499755859375,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": false,
     "is_bot_owned": false
@@ -154,7 +154,7 @@
     "last_signal_label": "WATCH",
     "last_price": 5582.0,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": false,
     "is_bot_owned": false
@@ -170,7 +170,7 @@
     "last_signal_label": "WATCH",
     "last_price": 472.70001220703125,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": false,
     "is_bot_owned": false
@@ -186,7 +186,7 @@
     "last_signal_label": "WATCH",
     "last_price": 1471.300048828125,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": false,
     "is_bot_owned": false
@@ -202,7 +202,7 @@
     "last_signal_label": "WATCH",
     "last_price": 303.0,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": false,
     "is_bot_owned": false
@@ -218,7 +218,7 @@
     "last_signal_label": "WATCH",
     "last_price": 565.0499877929688,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": false,
     "is_bot_owned": false
@@ -234,7 +234,7 @@
     "last_signal_label": "WATCH",
     "last_price": 876.4500122070312,
     "trigger_levels": {},
-    "added_at": "2026-12-18T19:43:56+05:30",
+    "added_at": "2026-12-18T22:26:13+05:30",
     "expires_at": "2026-12-18",
     "is_open_position": false,
     "is_bot_owned": false

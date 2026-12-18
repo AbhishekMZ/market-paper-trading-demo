@@ -5,7 +5,7 @@
       "change_pct": 0.1971,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:44:04+05:30"
+      "updated_at": "2026-12-18T22:26:21+05:30"
     },
     "RELIANCE.NS": {
       "last_price": 1324.199951171875,
@@ -54,7 +54,7 @@
       "change_pct": -0.1197,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:46:03+05:30"
+      "updated_at": "2026-12-18T22:27:39+05:30"
     },
     "INFY.NS": {
       "last_price": 1153.4000244140625,
@@ -1356,14 +1356,14 @@
       "change_pct": 1.3223,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T17:13:20+05:30"
+      "updated_at": "2026-12-18T22:26:39+05:30"
     },
     "CYIENT.NS": {
       "last_price": 1471.300048828125,
       "change_pct": 1.806,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:45:37+05:30"
+      "updated_at": "2026-12-18T22:27:14+05:30"
     },
     "DCMSHRIRAM.NS": {
       "last_price": 1083.5999755859375,
@@ -1391,7 +1391,7 @@
       "change_pct": 0.3758,
       "news_risk_level": "HIGH",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:45:12+05:30"
+      "updated_at": "2026-12-18T22:26:48+05:30"
     },
     "PNBHOUSING.NS": {
       "last_price": 1165.4000244140625,
@@ -1433,7 +1433,7 @@
       "change_pct": -0.7687,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:44:21+05:30"
+      "updated_at": "2026-12-18T22:26:22+05:30"
     },
     "SAPPHIRE.NS": {
       "last_price": 242.33999633789062,
@@ -1678,7 +1678,7 @@
       "change_pct": -0.479,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:44:13+05:30"
+      "updated_at": "2026-12-18T22:26:22+05:30"
     },
     "BEML.NS": {
       "last_price": 2013.300048828125,
@@ -1804,7 +1804,7 @@
       "change_pct": 2.237,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:45:03+05:30"
+      "updated_at": "2026-12-18T22:26:39+05:30"
     },
     "PCBL.NS": {
       "last_price": 347.75,
@@ -1853,7 +1853,7 @@
       "change_pct": -2.1315,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:44:30+05:30"
+      "updated_at": "2026-12-18T22:26:31+05:30"
     },
     "EMMVEE.NS": {
       "last_price": 339.75,
@@ -2168,7 +2168,7 @@
       "change_pct": -0.1951,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:44:46+05:30"
+      "updated_at": "2026-12-18T22:26:31+05:30"
     },
     "APARINDS.NS": {
       "last_price": 18016.0,
@@ -2217,7 +2217,7 @@
       "change_pct": -0.0619,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:45:54+05:30"
+      "updated_at": "2026-12-18T22:27:31+05:30"
     },
     "INDHOTEL.NS": {
       "last_price": 910.3499755859375,
@@ -2280,7 +2280,7 @@
       "change_pct": 0.3524,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:44:38+05:30"
+      "updated_at": "2026-12-18T22:26:31+05:30"
     },
     "LODHA.NS": {
       "last_price": 1248.0,
@@ -2294,7 +2294,7 @@
       "change_pct": 4.0701,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:45:46+05:30"
+      "updated_at": "2026-12-18T22:27:22+05:30"
     },
     "SYNGENE.NS": {
       "last_price": 437.1000061035156,
@@ -2315,16 +2315,16 @@
       "change_pct": -2.2417,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:45:20+05:30"
+      "updated_at": "2026-12-18T22:26:56+05:30"
     },
     "DELHIVERY.NS": {
       "last_price": 472.70001220703125,
       "change_pct": -0.5679,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-18T19:45:29+05:30"
+      "updated_at": "2026-12-18T22:27:06+05:30"
     }
   },
-  "last_observation_at": "2026-12-18T19:46:03+05:30",
+  "last_observation_at": "2026-12-18T22:27:39+05:30",
   "last_regime": "NEUTRAL"
 }

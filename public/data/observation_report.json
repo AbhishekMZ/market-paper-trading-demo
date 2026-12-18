@@ -1,24 +1,30 @@
 {
-  "as_of": "2026-12-18T19:46:03+05:30",
+  "as_of": "2026-12-18T22:27:39+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 8,
   "triggers_this_run": 2,
-  "escalations": 0,
+  "escalations": 2,
   "actions_taken": [],
-  "blocked_actions": [],
-  "throttled": 2,
+  "blocked_actions": [
+    {
+      "symbol": "KOTAKBANK.NS",
+      "blocked_by": "NEWS",
+      "trigger": "HIGH_RISK_NEWS"
+    }
+  ],
+  "throttled": 0,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 404,
-    "triggers_detected": 1875,
-    "escalations_created": 1168,
+    "observation_runs": 405,
+    "triggers_detected": 1877,
+    "escalations_created": 1170,
     "paper_actions_from_triggers": 1,
-    "blocked_actions_from_triggers": 182,
+    "blocked_actions_from_triggers": 183,
     "emails_sent_total": 0,
-    "last_run": "2026-12-18T19:46:03+05:30",
+    "last_run": "2026-12-18T22:27:39+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -31,7 +37,7 @@
       "FINCABLES.NS",
       "MSUMI.NS",
       "LEMONTREE.NS",
-      "MOTILALOFS.NS",
+      "THELEELA.NS",
       "MEESHO.NS",
       "KOTAKBANK.NS",
       "INDIGO.NS",
@@ -48,7 +54,7 @@
       "FINCABLES.NS",
       "MSUMI.NS",
       "LEMONTREE.NS",
-      "MOTILALOFS.NS",
+      "THELEELA.NS",
       "MEESHO.NS"
     ],
     "triggers": [
@@ -69,9 +75,9 @@
         "recommended_next_step": "Block any buy; review if held.",
         "requires_focused_analysis": false,
         "blocks_action": true,
-        "created_escalation_id": null,
-        "trigger_id": "trg_e006ed362ef1",
-        "detected_at": "2026-12-18T19:45:12+05:30"
+        "created_escalation_id": "esc_0e9b2ec4284b",
+        "trigger_id": "trg_9aca7d22da3a",
+        "detected_at": "2026-12-18T22:26:48+05:30"
       },
       {
         "symbol": "BANKBARODA.NS",
@@ -90,27 +96,73 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_7c31d573b71e",
-        "detected_at": "2026-12-18T19:45:46+05:30"
+        "created_escalation_id": "esc_321850e7d4e6",
+        "trigger_id": "trg_84af0580c359",
+        "detected_at": "2026-12-18T22:27:22+05:30"
       }
     ],
-    "throttled": [
+    "throttled": [],
+    "escalations": [
       {
         "symbol": "KOTAKBANK.NS",
-        "trigger": "HIGH_RISK_NEWS",
-        "reason": "cooldown"
+        "severity": "HIGH",
+        "action_type": "BLOCKED_BY_NEWS",
+        "reason": "High-risk adverse news.",
+        "trigger_ids": [
+          "trg_9aca7d22da3a"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": false,
+        "focused_analysis_result": null,
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Adverse news — buy blocked.",
+        "escalation_id": "esc_0e9b2ec4284b",
+        "created_at": "2026-12-18T22:27:39+05:30",
+        "expires_at": "2026-12-18T22:27:39+05:30"
       },
       {
         "symbol": "BANKBARODA.NS",
-        "trigger": "GAP_MOVE",
-        "reason": "cooldown"
+        "severity": "LOW",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Gap +4.1% vs previous close.",
+        "trigger_ids": [
+          "trg_84af0580c359"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": true,
+        "focused_analysis_result": {
+          "symbol": "BANKBARODA.NS",
+          "score": 67.9,
+          "label": "WATCH",
+          "previous_label": "WATCH",
+          "valid_opportunity": false,
+          "action_allowed": false,
+          "manual_review": false,
+          "blocked_by": null,
+          "news_risk_level": "NONE",
+          "data_quality_verdict": "OK",
+          "market_regime": "NEUTRAL",
+          "reason": "Final 67.9/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=92, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+          "strengthened": true
+        },
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Focused re-analysis: WATCH — not a buy.",
+        "escalation_id": "esc_321850e7d4e6",
+        "created_at": "2026-12-18T22:27:39+05:30",
+        "expires_at": "2026-12-18T22:27:39+05:30"
       }
     ],
-    "escalations": [],
     "actions_taken": [],
-    "blocked_actions": [],
+    "blocked_actions": [
+      {
+        "symbol": "KOTAKBANK.NS",
+        "blocked_by": "NEWS",
+        "trigger": "HIGH_RISK_NEWS"
+      }
+    ],
     "emails_sent": 0,
-    "as_of": "2026-12-18T19:43:56+05:30"
+    "as_of": "2026-12-18T22:26:13+05:30"
   }
 }
