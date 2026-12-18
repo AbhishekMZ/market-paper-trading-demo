@@ -1,109 +1,5 @@
 [
   {
-    "symbol": "ACUTAAS.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -3.6% since last observation.",
-    "trigger_ids": [
-      "trg_4212c622ea80"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_900625622814",
-    "created_at": "2026-12-08T00:55:57+05:30",
-    "expires_at": "2026-12-08T00:55:57+05:30"
-  },
-  {
-    "symbol": "PTCIL.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +3.8% since last observation.",
-    "trigger_ids": [
-      "trg_494622a1f424"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "PTCIL.NS",
-      "score": 69.6,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "RISK_ON",
-      "reason": "Final 69.6/100 -> WATCH [regime RISK_ON]. Top: trend_following=98, volatility_risk=74, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_67d411646dad",
-    "created_at": "2026-12-08T00:55:57+05:30",
-    "expires_at": "2026-12-08T00:55:57+05:30"
-  },
-  {
-    "symbol": "DRREDDY.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -3.7% since last observation.",
-    "trigger_ids": [
-      "trg_8bab545e851c"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_fc0f4f3acc75",
-    "created_at": "2026-12-08T00:55:57+05:30",
-    "expires_at": "2026-12-08T00:55:57+05:30"
-  },
-  {
-    "symbol": "FINCABLES.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -2.8% vs previous close.",
-    "trigger_ids": [
-      "trg_d25f028ec4a5"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_cf82f33a6204",
-    "created_at": "2026-12-08T00:55:57+05:30",
-    "expires_at": "2026-12-08T00:55:57+05:30"
-  },
-  {
-    "symbol": "REDINGTON.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -2.5% vs previous close.",
-    "trigger_ids": [
-      "trg_2eb4d21208ab"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_0af561f6717e",
-    "created_at": "2026-12-08T02:29:28+05:30",
-    "expires_at": "2026-12-08T02:29:28+05:30"
-  },
-  {
     "symbol": "TRENT.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2532,5 +2428,151 @@
     "escalation_id": "esc_c921045a4f2f",
     "created_at": "2026-12-17T22:29:49+05:30",
     "expires_at": "2026-12-17T22:29:49+05:30"
+  },
+  {
+    "symbol": "KOTAKBANK.NS",
+    "severity": "HIGH",
+    "action_type": "BLOCKED_BY_NEWS",
+    "reason": "High-risk adverse news.",
+    "trigger_ids": [
+      "trg_5f0db4fdd3aa"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Adverse news — buy blocked.",
+    "escalation_id": "esc_93c5717c9f7e",
+    "created_at": "2026-12-18T17:14:18+05:30",
+    "expires_at": "2026-12-18T17:14:18+05:30"
+  },
+  {
+    "symbol": "COHANCE.NS",
+    "severity": "HIGH",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +26.4% since last observation.",
+    "trigger_ids": [
+      "trg_717b03146e0f"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "COHANCE.NS",
+      "score": 69.9,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 69.9/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=92, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_e5c5a43c90da",
+    "created_at": "2026-12-18T17:14:18+05:30",
+    "expires_at": "2026-12-18T17:14:18+05:30"
+  },
+  {
+    "symbol": "THELEELA.NS",
+    "severity": "MEDIUM",
+    "action_type": "BLOCKED_BY_RISK",
+    "reason": "Moved +4.8% since last observation.",
+    "trigger_ids": [
+      "trg_a4cc65a3e536"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "THELEELA.NS",
+      "score": 75.7,
+      "label": "BUY_SMALL_PAPER",
+      "previous_label": null,
+      "valid_opportunity": true,
+      "action_allowed": true,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 75.7/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, volatility_risk=78. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
+      "strengthened": false
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Qualified on score but blocked by risk/limits at execution.",
+    "escalation_id": "esc_c17aad0682ae",
+    "created_at": "2026-12-18T17:14:18+05:30",
+    "expires_at": "2026-12-18T17:14:18+05:30"
+  },
+  {
+    "symbol": "CYIENT.NS",
+    "severity": "MEDIUM",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +4.3% since last observation.",
+    "trigger_ids": [
+      "trg_0c6643b84dcf"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "CYIENT.NS",
+      "score": 69.1,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 69.1/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_3f9fad52d52f",
+    "created_at": "2026-12-18T17:14:18+05:30",
+    "expires_at": "2026-12-18T17:14:18+05:30"
+  },
+  {
+    "symbol": "BANKBARODA.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +4.1% vs previous close.",
+    "trigger_ids": [
+      "trg_fbef8d38c73a"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "BANKBARODA.NS",
+      "score": 67.9,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 67.9/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=92, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_02ab07d313de",
+    "created_at": "2026-12-18T17:14:18+05:30",
+    "expires_at": "2026-12-18T17:14:18+05:30"
   }
 ]

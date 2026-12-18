@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-12-17T22:29:11+05:30",
+  "as_of": "2026-12-18T17:12:53+05:30",
   "checkpoint": "close",
   "enabled": true,
   "metrics": {
     "total_tracked_episodes": 5500,
     "matured_episodes": 5000,
-    "paper_trades": 78,
-    "distinct_days": 109,
+    "paper_trades": 82,
+    "distinct_days": 110,
     "action_rate_pct": 0.1,
-    "avg_forward_return_acted_pct": 0.53,
-    "avg_forward_return_not_acted_pct": 0.09,
-    "decision_edge_pct": 0.68,
+    "avg_forward_return_acted_pct": 1.32,
+    "avg_forward_return_not_acted_pct": 0.12,
+    "decision_edge_pct": 1.4,
     "buy_grade_hit_rate_pct": 50.0,
     "buy_grade_avg_return_pct": 0.41,
-    "benchmark_outperformance_pct": -9.28,
+    "benchmark_outperformance_pct": -9.13,
     "benchmark_verdict": "BEHIND"
   },
   "evidence_summary": {
@@ -24,7 +24,7 @@
     "maturity_checks": [
       {
         "label": "Paper trades",
-        "current": 78,
+        "current": 82,
         "required": 10,
         "done": true
       },
@@ -36,22 +36,22 @@
       },
       {
         "label": "Distinct days",
-        "current": 109,
+        "current": 110,
         "required": 20,
         "done": true
       }
     ],
     "takeaways": [
       "Evidence maturity is 100.0% of the configured minimum sample.",
-      "Decision edge is 0.68% acted vs declined candidates.",
+      "Decision edge is 1.4% acted vs declined candidates.",
       "Benchmark verdict is BEHIND.",
-      "Paper portfolio outperformance is -9.28% vs NIFTY 50.",
-      "Blocks were protective on average (-0.54% forward return avoided).",
-      "Observer has run 400 time(s) with noise score 0.84."
+      "Paper portfolio outperformance is -9.13% vs NIFTY 50.",
+      "Blocks were protective on average (-0.32% forward return avoided).",
+      "Observer has run 401 time(s) with noise score 0.84."
     ],
     "watch_items": [
-      "Benchmark outperformance -9.28% (target 0.0%); buy-grade avg fwd return 0.41%.",
-      "Top observed strategy so far: portfolio_fit (0.09% avg forward return).",
+      "Benchmark outperformance -9.13% (target 0.0%); buy-grade avg fwd return 0.41%.",
+      "Top observed strategy so far: portfolio_fit (0.12% avg forward return).",
       "Best observed score threshold so far: 80 (descriptive only; no auto-tuning).",
       "Live trading remains DISABLED regardless of evidence summary."
     ],
@@ -59,7 +59,7 @@
     "auto_tuning": "DISABLED"
   },
   "forward_returns": {
-    "as_of": "2026-12-17T22:29:11+05:30",
+    "as_of": "2026-12-18T17:12:53+05:30",
     "open_episodes": 500,
     "matured_episodes": 5000,
     "total_episodes": 5500,
@@ -72,52 +72,52 @@
       },
       "watch_grade": {
         "count": 687,
-        "rated": 682,
-        "avg_return_pct": -0.13,
-        "hit_rate_pct": 37.0
+        "rated": 687,
+        "avg_return_pct": -0.06,
+        "hit_rate_pct": 38.7
       },
       "low_grade": {
         "count": 4803,
-        "rated": 4774,
-        "avg_return_pct": 0.12,
-        "hit_rate_pct": 37.7
+        "rated": 4802,
+        "avg_return_pct": 0.15,
+        "hit_rate_pct": 38.5
       }
     },
     "acted": {
       "count": 7,
       "rated": 7,
-      "avg_return_pct": 0.53,
+      "avg_return_pct": 1.32,
       "hit_rate_pct": 57.1
     },
     "not_acted": {
       "count": 5493,
-      "rated": 5459,
-      "avg_return_pct": 0.09,
-      "hit_rate_pct": 37.6
+      "rated": 5492,
+      "avg_return_pct": 0.12,
+      "hit_rate_pct": 38.5
     }
   },
   "shadow": {
     "acted": {
       "count": 7,
       "rated": 7,
-      "avg_return_pct": 0.53,
+      "avg_return_pct": 1.32,
       "hit_rate_pct": 57.1
     },
     "shadow_candidates": {
       "count": 703,
-      "rated": 697,
-      "avg_return_pct": -0.15,
-      "hit_rate_pct": 36.7
+      "rated": 703,
+      "avg_return_pct": -0.08,
+      "hit_rate_pct": 38.5
     },
     "blocked": {
       "count": 22,
-      "rated": 20,
-      "avg_return_pct": -0.54,
-      "hit_rate_pct": 25.0
+      "rated": 22,
+      "avg_return_pct": -0.32,
+      "hit_rate_pct": 31.8
     },
-    "acted_vs_shadow_edge_pct": 0.68,
-    "decision_note": "Acted picks outperformed declined candidates by 0.68% avg forward return.",
-    "block_note": "Blocks were protective on average (-0.54% forward return avoided).",
+    "acted_vs_shadow_edge_pct": 1.4,
+    "decision_note": "Acted picks outperformed declined candidates by 1.4% avg forward return.",
+    "block_note": "Blocks were protective on average (-0.32% forward return avoided).",
     "shadow_examples": [
       {
         "symbol": "DIVISLAB.NS",
@@ -354,25 +354,17 @@
     ]
   },
   "benchmark": {
-    "as_of": "2026-12-17T22:29:11+05:30",
+    "as_of": "2026-12-18T17:12:53+05:30",
     "ready": true,
-    "points": 319,
+    "points": 320,
     "from_date": "2026-06-23",
-    "to_date": "2026-12-17",
+    "to_date": "2026-12-18",
     "benchmark_name": "NIFTY 50",
-    "benchmark_return_pct": -0.05,
-    "portfolio_return_pct": -9.33,
-    "outperformance_pct": -9.28,
+    "benchmark_return_pct": 0.22,
+    "portfolio_return_pct": -8.91,
+    "outperformance_pct": -9.13,
     "verdict": "BEHIND",
     "history": [
-      {
-        "date": "2026-10-19",
-        "ts": "2026-10-19T16:35:41+05:30",
-        "checkpoint": "close",
-        "nifty_close": 22873.55078125,
-        "portfolio_total": 1625.17,
-        "starting_capital": 10000.0
-      },
       {
         "date": "2026-10-19",
         "ts": "2026-10-19T18:37:14+05:30",
@@ -844,6 +836,14 @@
         "nifty_close": 25660.25,
         "portfolio_total": 9067.39,
         "starting_capital": 10000.0
+      },
+      {
+        "date": "2026-12-18",
+        "ts": "2026-12-18T17:12:53+05:30",
+        "checkpoint": "close",
+        "nifty_close": 25728.55078125,
+        "portfolio_total": 9109.25,
+        "starting_capital": 10000.0
       }
     ]
   },
@@ -851,77 +851,77 @@
     "leaderboard": [
       {
         "strategy": "portfolio_fit",
-        "episodes": 5466,
-        "wins": 2059,
-        "avg_forward_return_pct": 0.09,
-        "hit_rate_pct": 37.7,
+        "episodes": 5499,
+        "wins": 2120,
+        "avg_forward_return_pct": 0.12,
+        "hit_rate_pct": 38.6,
         "rank": 1
       },
       {
         "strategy": "trend_following",
-        "episodes": 5376,
-        "wins": 2019,
-        "avg_forward_return_pct": 0.07,
-        "hit_rate_pct": 37.6,
+        "episodes": 5409,
+        "wins": 2079,
+        "avg_forward_return_pct": 0.1,
+        "hit_rate_pct": 38.4,
         "rank": 2
       },
       {
         "strategy": "relative_strength",
-        "episodes": 5376,
-        "wins": 2019,
-        "avg_forward_return_pct": 0.07,
-        "hit_rate_pct": 37.6,
+        "episodes": 5409,
+        "wins": 2079,
+        "avg_forward_return_pct": 0.1,
+        "hit_rate_pct": 38.4,
         "rank": 3
       },
       {
         "strategy": "mean_reversion",
-        "episodes": 5376,
-        "wins": 2019,
-        "avg_forward_return_pct": 0.07,
-        "hit_rate_pct": 37.6,
+        "episodes": 5409,
+        "wins": 2079,
+        "avg_forward_return_pct": 0.1,
+        "hit_rate_pct": 38.4,
         "rank": 4
       },
       {
         "strategy": "breakout",
-        "episodes": 5376,
-        "wins": 2019,
-        "avg_forward_return_pct": 0.07,
-        "hit_rate_pct": 37.6,
+        "episodes": 5409,
+        "wins": 2079,
+        "avg_forward_return_pct": 0.1,
+        "hit_rate_pct": 38.4,
         "rank": 5
       },
       {
         "strategy": "volatility_risk",
-        "episodes": 5376,
-        "wins": 2019,
-        "avg_forward_return_pct": 0.07,
-        "hit_rate_pct": 37.6,
+        "episodes": 5409,
+        "wins": 2079,
+        "avg_forward_return_pct": 0.1,
+        "hit_rate_pct": 38.4,
         "rank": 6
       },
       {
         "strategy": "news_event_risk",
-        "episodes": 2170,
-        "wins": 624,
-        "avg_forward_return_pct": -0.33,
-        "hit_rate_pct": 28.8,
+        "episodes": 2202,
+        "wins": 677,
+        "avg_forward_return_pct": -0.26,
+        "hit_rate_pct": 30.7,
         "rank": 7
       }
     ],
-    "rated_episodes": 5466,
+    "rated_episodes": 5499,
     "note": "Ranked by average forward return of contributing signals. Indicative only; small sample."
   },
   "threshold_analysis": {
     "table": [
       {
         "threshold": 70,
-        "would_buy_count": 330,
-        "avg_forward_return_pct": 0.03,
-        "hit_rate_pct": 35.8
+        "would_buy_count": 331,
+        "avg_forward_return_pct": 0.11,
+        "hit_rate_pct": 37.5
       },
       {
         "threshold": 75,
         "would_buy_count": 116,
-        "avg_forward_return_pct": -0.0,
-        "hit_rate_pct": 34.5
+        "avg_forward_return_pct": 0.18,
+        "hit_rate_pct": 38.8
       },
       {
         "threshold": 80,
@@ -943,21 +943,21 @@
       }
     ],
     "best_threshold_observed": 80,
-    "rated_episodes": 5466,
+    "rated_episodes": 5499,
     "auto_tuning": "DISABLED",
     "note": "Descriptive only. The live buy threshold is fixed in config/scoring.yml and is NEVER changed automatically in v1."
   },
   "observation": {
-    "observation_runs": 400,
-    "triggers_detected": 1861,
-    "escalations_created": 1158,
+    "observation_runs": 401,
+    "triggers_detected": 1866,
+    "escalations_created": 1163,
     "paper_actions_from_triggers": 1,
-    "blocked_actions_from_triggers": 179,
-    "useful_triggers": 180,
+    "blocked_actions_from_triggers": 180,
+    "useful_triggers": 181,
     "emails_sent_total": 0,
     "alert_noise_score": 0.84,
     "avg_triggers_per_run": 4.65,
-    "last_run": "2026-12-17T20:04:40+05:30",
+    "last_run": "2026-12-17T22:29:49+05:30",
     "note": "Observation adds value when triggers lead to actions or protective blocks, not just alerts."
   },
   "readiness": {
@@ -974,12 +974,12 @@
       "target_benchmark_outperformance_pct": 0.0
     },
     "progress": {
-      "paper_trades": 78,
+      "paper_trades": 82,
       "tracked_episodes": 5500,
-      "distinct_days": 109
+      "distinct_days": 110
     },
     "reasons": [
-      "Benchmark outperformance -9.28% (target 0.0%); buy-grade avg fwd return 0.41%."
+      "Benchmark outperformance -9.13% (target 0.0%); buy-grade avg fwd return 0.41%."
     ],
     "live_trading": "DISABLED",
     "note": "Readiness describes evidence maturity only. v1 stays paper-trading regardless of this verdict."
