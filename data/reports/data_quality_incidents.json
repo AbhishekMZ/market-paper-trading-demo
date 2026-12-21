@@ -1,69 +1,5 @@
 [
   {
-    "ts": "2026-09-10T19:07:14+05:30",
-    "symbol": "ITC.NS",
-    "issue": "mtm_price_rejected",
-    "prev_price": 538.92,
-    "rejected_price": 259.29998779296875,
-    "jump_pct": 51.89,
-    "action": "kept_last_known_good_price; flagged DATA_ANOMALY; not traded"
-  },
-  {
-    "ts": "2026-09-11T14:23:45+05:30",
-    "symbol": "HEG.NS",
-    "issue": "data_anomaly",
-    "price_source": "history.close",
-    "entry_price": 237.1999969482422,
-    "mtm_price": 237.1999969482422,
-    "price_consistency_check": "PASSED",
-    "anomaly_flags": [
-      "split_or_ca_discontinuity"
-    ],
-    "reasons": [
-      "consecutive close gap 62.6% >= 25% (suspected split/corporate action)."
-    ],
-    "action": "blocked_buy_and_excluded_from_marking"
-  },
-  {
-    "ts": "2026-09-11T14:24:05+05:30",
-    "symbol": "JBCHEPHARM.NS",
-    "issue": "data_insufficient",
-    "price_source": "fallback",
-    "entry_price": null,
-    "mtm_price": null,
-    "price_consistency_check": "FAILED",
-    "anomaly_flags": [],
-    "reasons": [
-      "no current price."
-    ],
-    "action": "shown_not_traded"
-  },
-  {
-    "ts": "2026-09-11T14:25:24+05:30",
-    "symbol": "ITC.NS",
-    "issue": "mtm_price_rejected",
-    "prev_price": 538.92,
-    "rejected_price": 261.3500061035156,
-    "jump_pct": 51.5,
-    "action": "kept_last_known_good_price; flagged DATA_ANOMALY; not traded"
-  },
-  {
-    "ts": "2026-09-11T15:58:39+05:30",
-    "symbol": "HEG.NS",
-    "issue": "data_anomaly",
-    "price_source": "history.close",
-    "entry_price": 237.1999969482422,
-    "mtm_price": 237.1999969482422,
-    "price_consistency_check": "PASSED",
-    "anomaly_flags": [
-      "split_or_ca_discontinuity"
-    ],
-    "reasons": [
-      "consecutive close gap 62.6% >= 25% (suspected split/corporate action)."
-    ],
-    "action": "blocked_buy_and_excluded_from_marking"
-  },
-  {
     "ts": "2026-09-11T15:59:02+05:30",
     "symbol": "JBCHEPHARM.NS",
     "issue": "data_insufficient",
@@ -5969,6 +5905,56 @@
   },
   {
     "ts": "2026-12-21T17:15:31+05:30",
+    "symbol": "FINCABLES.NS",
+    "issue": "mtm_price_rejected",
+    "prev_price": 1450.8,
+    "rejected_price": 1049.9000244140625,
+    "jump_pct": 27.63,
+    "action": "kept_last_known_good_price; flagged DATA_ANOMALY; not traded"
+  },
+  {
+    "ts": "2026-12-21T19:32:58+05:30",
+    "symbol": "JBCHEPHARM.NS",
+    "issue": "data_insufficient",
+    "price_source": "fallback",
+    "entry_price": null,
+    "mtm_price": null,
+    "price_consistency_check": "FAILED",
+    "anomaly_flags": [],
+    "reasons": [
+      "no current price."
+    ],
+    "action": "shown_not_traded"
+  },
+  {
+    "ts": "2026-12-21T19:34:06+05:30",
+    "symbol": "ITC.NS",
+    "issue": "mtm_price_rejected",
+    "prev_price": 508.42,
+    "rejected_price": 301.0,
+    "jump_pct": 40.8,
+    "action": "kept_last_known_good_price; flagged DATA_ANOMALY; not traded"
+  },
+  {
+    "ts": "2026-12-21T19:34:06+05:30",
+    "symbol": "WELSPUNLIV.NS",
+    "issue": "mtm_price_rejected",
+    "prev_price": 229.37,
+    "rejected_price": 275.3500061035156,
+    "jump_pct": 20.05,
+    "action": "kept_last_known_good_price; flagged DATA_ANOMALY; not traded"
+  },
+  {
+    "ts": "2026-12-21T19:34:06+05:30",
+    "symbol": "REDINGTON.NS",
+    "issue": "mtm_price_rejected",
+    "prev_price": 399.75,
+    "rejected_price": 306.6499938964844,
+    "jump_pct": 23.29,
+    "action": "kept_last_known_good_price; flagged DATA_ANOMALY; not traded"
+  },
+  {
+    "ts": "2026-12-21T19:34:06+05:30",
     "symbol": "FINCABLES.NS",
     "issue": "mtm_price_rejected",
     "prev_price": 1450.8,

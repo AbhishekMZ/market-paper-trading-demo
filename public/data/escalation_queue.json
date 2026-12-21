@@ -1,5 +1,59 @@
 [
   {
+    "symbol": "LEMONTREE.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -5.2% vs previous close.",
+    "trigger_ids": [
+      "trg_03e8b8691d5a"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_856d0dedb5e2",
+    "created_at": "2026-12-21T20:44:18+05:30",
+    "expires_at": "2026-12-21T20:44:18+05:30"
+  },
+  {
+    "symbol": "FINCABLES.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -2.7% vs previous close.",
+    "trigger_ids": [
+      "trg_80ca23ae4a2e"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_4f7bad9402c1",
+    "created_at": "2026-12-21T20:44:18+05:30",
+    "expires_at": "2026-12-21T20:44:18+05:30"
+  },
+  {
+    "symbol": "WELSPUNLIV.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -5.3% vs previous close.",
+    "trigger_ids": [
+      "trg_3ad5cb0db179"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_c4b89be4b7bc",
+    "created_at": "2026-12-21T20:44:18+05:30",
+    "expires_at": "2026-12-21T20:44:18+05:30"
+  },
+  {
     "symbol": "KPRMILL.NS",
     "severity": "MEDIUM",
     "action_type": "OBSERVE_ONLY",
@@ -2519,74 +2573,5 @@
     "escalation_id": "esc_6131d1b4a3f0",
     "created_at": "2026-12-09T00:17:10+05:30",
     "expires_at": "2026-12-09T00:17:10+05:30"
-  },
-  {
-    "symbol": "REDINGTON.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +3.2% since last observation.",
-    "trigger_ids": [
-      "trg_fc3def53bf0d",
-      "trg_17d240c49ce7"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "REDINGTON.NS",
-      "score": 36.7,
-      "label": "DO_NOT_BUY",
-      "previous_label": null,
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 36.7/100 -> DO_NOT_BUY [regime NEUTRAL]. Top: news_event_risk=65, mean_reversion=52, breakout=48. Disagreement: ['news_event_risk'] positive vs ['trend_following', 'relative_strength', 'portfolio_fit'] negative.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: DO_NOT_BUY — not a buy.",
-    "escalation_id": "esc_2afc76610cff",
-    "created_at": "2026-12-09T00:17:10+05:30",
-    "expires_at": "2026-12-09T00:17:10+05:30"
-  },
-  {
-    "symbol": "GESHIP.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.9% vs previous close.",
-    "trigger_ids": [
-      "trg_354918ca6119"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_423d3c97300a",
-    "created_at": "2026-12-08T22:10:25+05:30",
-    "expires_at": "2026-12-08T22:10:25+05:30"
-  },
-  {
-    "symbol": "REDINGTON.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.1% vs previous close.",
-    "trigger_ids": [
-      "trg_f4217ed9346c"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_a0f125101a53",
-    "created_at": "2026-12-08T22:10:25+05:30",
-    "expires_at": "2026-12-08T22:10:25+05:30"
   }
 ]
