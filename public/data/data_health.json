@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-18T22:26:12+05:30",
+  "as_of": "2026-12-21T18:26:29+05:30",
   "provider": "yfinance",
-  "last_successful_run": "2026-12-18T22:26:12+05:30",
+  "last_successful_run": "2026-12-21T18:26:29+05:30",
   "symbols_assessed": 500,
   "usable_symbols": 499,
   "rejected_symbols": 1,
   "price_anomalies": 0,
   "stale_quotes": 0,
-  "missing_news": 67,
+  "missing_news": 66,
   "anomaly_symbols": [],
   "rejected_symbol_list": [
     "JBCHEPHARM.NS"

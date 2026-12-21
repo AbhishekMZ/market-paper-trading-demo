@@ -1,38 +1,20 @@
 {
-  "as_of": "2026-12-18T22:27:39+05:30",
+  "as_of": "2026-12-21T18:27:38+05:30",
   "checkpoint": "close",
   "open_escalations": [
     {
-      "symbol": "KOTAKBANK.NS",
+      "symbol": "MARICO.NS",
       "severity": "HIGH",
-      "action_type": "BLOCKED_BY_NEWS",
-      "reason": "High-risk adverse news.",
-      "trigger_ids": [
-        "trg_9aca7d22da3a"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Adverse news — buy blocked.",
-      "escalation_id": "esc_0e9b2ec4284b",
-      "created_at": "2026-12-18T22:27:39+05:30",
-      "expires_at": "2026-12-18T22:27:39+05:30"
-    },
-    {
-      "symbol": "BANKBARODA.NS",
-      "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Gap +4.1% vs previous close.",
+      "reason": "Moved +11.3% since last observation.",
       "trigger_ids": [
-        "trg_84af0580c359"
+        "trg_951d59a54a38"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": true,
       "focused_analysis_result": {
-        "symbol": "BANKBARODA.NS",
-        "score": 67.9,
+        "symbol": "MARICO.NS",
+        "score": 64.7,
         "label": "WATCH",
         "previous_label": "WATCH",
         "valid_opportunity": false,
@@ -42,23 +24,119 @@
         "news_risk_level": "NONE",
         "data_quality_verdict": "OK",
         "market_regime": "NEUTRAL",
-        "reason": "Final 67.9/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=92, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+        "reason": "Final 64.7/100 -> WATCH [regime NEUTRAL]. Top: trend_following=82, relative_strength=80, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
         "strengthened": true
       },
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_321850e7d4e6",
-      "created_at": "2026-12-18T22:27:39+05:30",
-      "expires_at": "2026-12-18T22:27:39+05:30"
+      "escalation_id": "esc_22df6670e49a",
+      "created_at": "2026-12-21T18:27:38+05:30",
+      "expires_at": "2026-12-21T18:27:38+05:30"
+    },
+    {
+      "symbol": "NYKAA.NS",
+      "severity": "HIGH",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved +11.4% since last observation.",
+      "trigger_ids": [
+        "trg_b7e8cb2b9ec5"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "NYKAA.NS",
+        "score": 69.6,
+        "label": "WATCH",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 69.6/100 -> WATCH [regime NEUTRAL]. Top: trend_following=88, relative_strength=84, portfolio_fit=80.",
+        "strengthened": true
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_753b999b4737",
+      "created_at": "2026-12-21T18:27:38+05:30",
+      "expires_at": "2026-12-21T18:27:38+05:30"
+    },
+    {
+      "symbol": "WELSPUNLIV.NS",
+      "severity": "MEDIUM",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved -5.3% since last observation.",
+      "trigger_ids": [
+        "trg_2e0d672bdf11",
+        "trg_2e6772ab6ac6"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_31145bcbc00a",
+      "created_at": "2026-12-21T18:27:38+05:30",
+      "expires_at": "2026-12-21T18:27:38+05:30"
+    },
+    {
+      "symbol": "LEMONTREE.NS",
+      "severity": "MEDIUM",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved -5.2% since last observation.",
+      "trigger_ids": [
+        "trg_11ba4734c198",
+        "trg_771c81e5ec4d"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_05e560fb8c69",
+      "created_at": "2026-12-21T18:27:38+05:30",
+      "expires_at": "2026-12-21T18:27:38+05:30"
+    },
+    {
+      "symbol": "KPRMILL.NS",
+      "severity": "MEDIUM",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved +4.4% since last observation.",
+      "trigger_ids": [
+        "trg_2dea6d0d9fc0"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "KPRMILL.NS",
+        "score": 66.9,
+        "label": "WATCH",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 66.9/100 -> WATCH [regime NEUTRAL]. Top: volatility_risk=96, portfolio_fit=80, trend_following=77.",
+        "strengthened": true
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_a632c46dc19f",
+      "created_at": "2026-12-21T18:27:38+05:30",
+      "expires_at": "2026-12-21T18:27:38+05:30"
     }
   ],
   "actions_taken": [],
-  "blocked_actions": [
-    {
-      "symbol": "KOTAKBANK.NS",
-      "blocked_by": "NEWS",
-      "trigger": "HIGH_RISK_NEWS"
-    }
-  ]
+  "blocked_actions": []
 }
