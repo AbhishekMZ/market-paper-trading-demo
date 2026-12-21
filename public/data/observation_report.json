@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-21T20:44:18+05:30",
+  "as_of": "2026-12-21T22:35:04+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 8,
   "triggers_this_run": 3,
-  "escalations": 3,
+  "escalations": 0,
   "actions_taken": [],
   "blocked_actions": [],
-  "throttled": 0,
+  "throttled": 3,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 407,
-    "triggers_detected": 1888,
+    "observation_runs": 408,
+    "triggers_detected": 1891,
     "escalations_created": 1178,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 183,
     "emails_sent_total": 0,
-    "last_run": "2026-12-21T20:44:18+05:30",
+    "last_run": "2026-12-21T22:35:04+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -69,9 +69,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_c4b89be4b7bc",
-        "trigger_id": "trg_3ad5cb0db179",
-        "detected_at": "2026-12-21T20:43:19+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_a9356c9a7f51",
+        "detected_at": "2026-12-21T22:33:14+05:30"
       },
       {
         "symbol": "FINCABLES.NS",
@@ -90,9 +90,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_4f7bad9402c1",
-        "trigger_id": "trg_80ca23ae4a2e",
-        "detected_at": "2026-12-21T20:43:28+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_db64bf217062",
+        "detected_at": "2026-12-21T22:33:31+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
@@ -111,71 +111,32 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_856d0dedb5e2",
-        "trigger_id": "trg_03e8b8691d5a",
-        "detected_at": "2026-12-21T20:43:28+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_3abcc1e5e48b",
+        "detected_at": "2026-12-21T22:33:48+05:30"
       }
     ],
-    "throttled": [],
-    "escalations": [
+    "throttled": [
       {
         "symbol": "WELSPUNLIV.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -5.3% vs previous close.",
-        "trigger_ids": [
-          "trg_3ad5cb0db179"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_c4b89be4b7bc",
-        "created_at": "2026-12-21T20:44:18+05:30",
-        "expires_at": "2026-12-21T20:44:18+05:30"
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
       },
       {
         "symbol": "FINCABLES.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -2.7% vs previous close.",
-        "trigger_ids": [
-          "trg_80ca23ae4a2e"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_4f7bad9402c1",
-        "created_at": "2026-12-21T20:44:18+05:30",
-        "expires_at": "2026-12-21T20:44:18+05:30"
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
       },
       {
         "symbol": "LEMONTREE.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -5.2% vs previous close.",
-        "trigger_ids": [
-          "trg_03e8b8691d5a"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_856d0dedb5e2",
-        "created_at": "2026-12-21T20:44:18+05:30",
-        "expires_at": "2026-12-21T20:44:18+05:30"
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
       }
     ],
+    "escalations": [],
     "actions_taken": [],
     "blocked_actions": [],
     "emails_sent": 0,
-    "as_of": "2026-12-21T20:43:11+05:30"
+    "as_of": "2026-12-21T22:32:57+05:30"
   }
 }

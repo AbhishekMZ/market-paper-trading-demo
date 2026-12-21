@@ -1,62 +1,7 @@
 {
-  "as_of": "2026-12-21T20:44:18+05:30",
+  "as_of": "2026-12-21T22:35:04+05:30",
   "checkpoint": "close",
-  "open_escalations": [
-    {
-      "symbol": "WELSPUNLIV.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -5.3% vs previous close.",
-      "trigger_ids": [
-        "trg_3ad5cb0db179"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_c4b89be4b7bc",
-      "created_at": "2026-12-21T20:44:18+05:30",
-      "expires_at": "2026-12-21T20:44:18+05:30"
-    },
-    {
-      "symbol": "FINCABLES.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -2.7% vs previous close.",
-      "trigger_ids": [
-        "trg_80ca23ae4a2e"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_4f7bad9402c1",
-      "created_at": "2026-12-21T20:44:18+05:30",
-      "expires_at": "2026-12-21T20:44:18+05:30"
-    },
-    {
-      "symbol": "LEMONTREE.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -5.2% vs previous close.",
-      "trigger_ids": [
-        "trg_03e8b8691d5a"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_856d0dedb5e2",
-      "created_at": "2026-12-21T20:44:18+05:30",
-      "expires_at": "2026-12-21T20:44:18+05:30"
-    }
-  ],
+  "open_escalations": [],
   "actions_taken": [],
   "blocked_actions": []
 }
