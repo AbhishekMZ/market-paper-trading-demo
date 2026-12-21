@@ -1,7 +1,179 @@
 {
-  "as_of": "2026-12-21T22:35:04+05:30",
-  "checkpoint": "close",
-  "open_escalations": [],
+  "as_of": "2026-12-22T01:37:31+05:30",
+  "checkpoint": "open",
+  "open_escalations": [
+    {
+      "symbol": "BLUESTARCO.NS",
+      "severity": "HIGH",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved +13.8% since last observation.",
+      "trigger_ids": [
+        "trg_9081abe53801"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "BLUESTARCO.NS",
+        "score": 60.0,
+        "label": "WATCH",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 60.0/100 -> WATCH [regime NEUTRAL]. Top: portfolio_fit=80, news_event_risk=65, volatility_risk=64.",
+        "strengthened": true
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_58270f24793f",
+      "created_at": "2026-12-22T01:37:31+05:30",
+      "expires_at": "2026-12-22T01:37:31+05:30"
+    },
+    {
+      "symbol": "WELSPUNLIV.NS",
+      "severity": "MEDIUM",
+      "action_type": "BLOCKED_BY_RISK",
+      "reason": "Moved +5.6% since last observation.",
+      "trigger_ids": [
+        "trg_1e44387e53b7"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "WELSPUNLIV.NS",
+        "score": 74.9,
+        "label": "BUY_SMALL_PAPER",
+        "previous_label": null,
+        "valid_opportunity": true,
+        "action_allowed": true,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 74.9/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, volatility_risk=86. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
+        "strengthened": false
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Qualified on score but blocked by risk/limits at execution.",
+      "escalation_id": "esc_89fb36cbd813",
+      "created_at": "2026-12-22T01:37:31+05:30",
+      "expires_at": "2026-12-22T01:37:31+05:30"
+    },
+    {
+      "symbol": "LEMONTREE.NS",
+      "severity": "MEDIUM",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved +5.4% since last observation.",
+      "trigger_ids": [
+        "trg_a0c8f4d2a089"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "LEMONTREE.NS",
+        "score": 53.4,
+        "label": "HOLD",
+        "previous_label": null,
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 53.4/100 -> HOLD [regime NEUTRAL]. Top: volatility_risk=79, mean_reversion=68, news_event_risk=65. Disagreement: ['mean_reversion', 'volatility_risk'] positive vs ['portfolio_fit'] negative.",
+        "strengthened": false
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: HOLD — not a buy.",
+      "escalation_id": "esc_7829914a2633",
+      "created_at": "2026-12-22T01:37:31+05:30",
+      "expires_at": "2026-12-22T01:37:31+05:30"
+    },
+    {
+      "symbol": "GROWW.NS",
+      "severity": "LOW",
+      "action_type": "BLOCKED_BY_RISK",
+      "reason": "Gap +4.3% vs previous close.",
+      "trigger_ids": [
+        "trg_427e2d4aa717"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "GROWW.NS",
+        "score": 73.5,
+        "label": "BUY_SMALL_PAPER",
+        "previous_label": null,
+        "valid_opportunity": true,
+        "action_allowed": true,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 73.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
+        "strengthened": false
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Qualified on score but blocked by risk/limits at execution.",
+      "escalation_id": "esc_afb5f61f7ac8",
+      "created_at": "2026-12-22T01:37:31+05:30",
+      "expires_at": "2026-12-22T01:37:31+05:30"
+    },
+    {
+      "symbol": "PNB.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap +3.4% vs previous close.",
+      "trigger_ids": [
+        "trg_bafdaa00403a"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "PNB.NS",
+        "score": 62.5,
+        "label": "WATCH",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 62.5/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, trend_following=68. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
+        "strengthened": true
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_666d193e656c",
+      "created_at": "2026-12-22T01:37:31+05:30",
+      "expires_at": "2026-12-22T01:37:31+05:30"
+    }
+  ],
   "actions_taken": [],
-  "blocked_actions": []
+  "blocked_actions": [
+    {
+      "symbol": "WELSPUNLIV.NS",
+      "blocked_by": "RISK_OR_LIMITS",
+      "trigger": "BUY_CANDIDATE_RECHECK"
+    },
+    {
+      "symbol": "GROWW.NS",
+      "blocked_by": "RISK_OR_LIMITS",
+      "trigger": "BUY_CANDIDATE_RECHECK"
+    }
+  ]
 }
