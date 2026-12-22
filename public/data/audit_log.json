@@ -1,5 +1,57 @@
 [
   {
+    "ts": "2026-12-22T20:04:02+05:30",
+    "event": "OBSERVATION_RUN",
+    "checkpoint": "close",
+    "triggers": 9,
+    "escalations": 5,
+    "actions": 0,
+    "blocked": 2
+  },
+  {
+    "ts": "2026-12-22T20:04:02+05:30",
+    "event": "NO_TRADE",
+    "symbol": "PPLPHARMA.NS",
+    "message": "Price 273.51 exceeds per-trade cap 10000; cannot buy 1 share.",
+    "mode": "paper",
+    "broker_adapter": "paper",
+    "is_paper": true,
+    "signal_id": "sig_cd9b051d85c4",
+    "score": 71.6
+  },
+  {
+    "ts": "2026-12-22T20:04:02+05:30",
+    "event": "NO_TRADE",
+    "symbol": "INDGN.NS",
+    "message": "Price 712.15 exceeds per-trade cap 10000; cannot buy 1 share.",
+    "mode": "paper",
+    "broker_adapter": "paper",
+    "is_paper": true,
+    "signal_id": "sig_7d9210fd197e",
+    "score": 73.3
+  },
+  {
+    "ts": "2026-12-22T20:03:02+05:30",
+    "event": "EMAIL",
+    "details": {
+      "daily": {
+        "sent": false,
+        "reason": "Email disabled or credentials/recipient missing.",
+        "recipient": "sahabhi115@gmail.com"
+      },
+      "trades": {
+        "sent": false,
+        "reason": "Email disabled or credentials/recipient missing.",
+        "recipient": "sahabhi115@gmail.com"
+      },
+      "risk": {
+        "sent": false,
+        "reason": "Email disabled or credentials/recipient missing.",
+        "recipient": "sahabhi115@gmail.com"
+      }
+    }
+  },
+  {
     "ts": "2026-12-22T20:03:00+05:30",
     "event": "SIGNAL_EVALUATED",
     "symbol": "CGCL.NS",
@@ -14448,118 +14500,6 @@
     "broker_adapter": "paper",
     "execution_mode": "paper",
     "estimated_costs": 29.85,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-22T20:03:00+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "ATHERENERG.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 76.4,
-    "strategy_contributions": {
-      "trend_following": 94.6,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 61.7,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "BUY_SMALL_PAPER",
-    "reason": "Final 76.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, portfolio_fit=80.",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 30.43,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-22T20:03:00+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "MOTILALOFS.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 76.5,
-    "strategy_contributions": {
-      "trend_following": 94.0,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 93.7,
-      "portfolio_fit": 35.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "BUY_SMALL_PAPER",
-    "reason": "Final 76.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, volatility_risk=94. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 32.05,
-    "warnings": [
-      "Already held — adding would require averaging (blocked) and reduces diversification."
-    ],
-    "conflicts": [
-      "Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative."
-    ]
-  },
-  {
-    "ts": "2026-12-22T20:03:00+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "INDGN.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 76.9,
-    "strategy_contributions": {
-      "trend_following": 97.6,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.1,
-      "volatility_risk": 61.3,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "PAPER_BUY",
-    "reason": "Final 76.9/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=98, portfolio_fit=80.",
-    "paper_order_created": true,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 35.12,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-22T20:03:00+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "ACUTAAS.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 80.7,
-    "strategy_contributions": {
-      "trend_following": 94.6,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 97.5,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "BUY_SMALL_PAPER",
-    "reason": "Final 80.7/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=98, trend_following=95.",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 31.31,
     "warnings": [],
     "conflicts": []
   }

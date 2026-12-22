@@ -9252,3 +9252,4 @@
 {"ts": "2026-12-22T20:04:02+05:30", "event": "NO_TRADE", "symbol": "INDGN.NS", "message": "Price 712.15 exceeds per-trade cap 10000; cannot buy 1 share.", "mode": "paper", "broker_adapter": "paper", "is_paper": true, "signal_id": "sig_7d9210fd197e", "score": 73.3}
 {"ts": "2026-12-22T20:04:02+05:30", "event": "NO_TRADE", "symbol": "PPLPHARMA.NS", "message": "Price 273.51 exceeds per-trade cap 10000; cannot buy 1 share.", "mode": "paper", "broker_adapter": "paper", "is_paper": true, "signal_id": "sig_cd9b051d85c4", "score": 71.6}
 {"ts": "2026-12-22T20:04:02+05:30", "event": "OBSERVATION_RUN", "checkpoint": "close", "triggers": 9, "escalations": 5, "actions": 0, "blocked": 2}
+{"ts": "2026-12-22T20:45:58+05:30", "event": "OBSERVE_ONLY_RUN", "focused_symbol": null, "triggers": 7, "escalations": 2, "actions": 0}

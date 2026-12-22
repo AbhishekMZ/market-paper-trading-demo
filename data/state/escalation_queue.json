@@ -1,69 +1,5 @@
 [
   {
-    "symbol": "TCS.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +10.6% since last observation.",
-    "trigger_ids": [
-      "trg_3467830cd5aa"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "TCS.NS",
-      "score": 68.4,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 68.4/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_537554f91a5d",
-    "created_at": "2026-12-11T02:19:18+05:30",
-    "expires_at": "2026-12-11T02:19:18+05:30"
-  },
-  {
-    "symbol": "ANGELONE.NS",
-    "severity": "HIGH",
-    "action_type": "BLOCKED_BY_RISK",
-    "reason": "Moved +27.5% since last observation.",
-    "trigger_ids": [
-      "trg_377e75ebe2cd"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "ANGELONE.NS",
-      "score": 72.4,
-      "label": "BUY_SMALL_PAPER",
-      "previous_label": null,
-      "valid_opportunity": true,
-      "action_allowed": true,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 72.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=91, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Qualified on score but blocked by risk/limits at execution.",
-    "escalation_id": "esc_64491bca9ef0",
-    "created_at": "2026-12-11T04:37:36+05:30",
-    "expires_at": "2026-12-11T04:37:36+05:30"
-  },
-  {
     "symbol": "REDINGTON.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2547,5 +2483,41 @@
     "escalation_id": "esc_6d4569429d43",
     "created_at": "2026-12-22T20:04:02+05:30",
     "expires_at": "2026-12-22T20:04:02+05:30"
+  },
+  {
+    "symbol": "EIHOTEL.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.5% vs previous close.",
+    "trigger_ids": [
+      "trg_a402320d841d"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_b8ce879fb7a6",
+    "created_at": "2026-12-22T20:45:58+05:30",
+    "expires_at": "2026-12-22T20:45:58+05:30"
+  },
+  {
+    "symbol": "CPPLUS.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -2.9% vs previous close.",
+    "trigger_ids": [
+      "trg_4c78f4f1150d"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_4b9d1af028f0",
+    "created_at": "2026-12-22T20:45:58+05:30",
+    "expires_at": "2026-12-22T20:45:58+05:30"
   }
 ]
