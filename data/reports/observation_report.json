@@ -1,24 +1,35 @@
 {
-  "as_of": "2026-12-22T18:08:44+05:30",
+  "as_of": "2026-12-22T20:04:02+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 10,
-  "triggers_this_run": 16,
+  "triggers_this_run": 9,
   "escalations": 5,
   "actions_taken": [],
-  "blocked_actions": [],
-  "throttled": 4,
+  "blocked_actions": [
+    {
+      "symbol": "INDGN.NS",
+      "blocked_by": "RISK_OR_LIMITS",
+      "trigger": "BUY_CANDIDATE_RECHECK"
+    },
+    {
+      "symbol": "PPLPHARMA.NS",
+      "blocked_by": "RISK_OR_LIMITS",
+      "trigger": "BUY_CANDIDATE_RECHECK"
+    }
+  ],
+  "throttled": 2,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 410,
-    "triggers_detected": 1912,
-    "escalations_created": 1188,
+    "observation_runs": 411,
+    "triggers_detected": 1921,
+    "escalations_created": 1193,
     "paper_actions_from_triggers": 1,
-    "blocked_actions_from_triggers": 185,
+    "blocked_actions_from_triggers": 187,
     "emails_sent_total": 0,
-    "last_run": "2026-12-22T18:08:44+05:30",
+    "last_run": "2026-12-22T20:04:02+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -31,10 +42,10 @@
       "FINCABLES.NS",
       "MSUMI.NS",
       "LEMONTREE.NS",
-      "MOTILALOFS.NS",
       "GROWW.NS",
-      "THELEELA.NS",
       "MEESHO.NS",
+      "INDGN.NS",
+      "PPLPHARMA.NS",
       "360ONE.NS",
       "EIHOTEL.NS",
       "POONAWALLA.NS",
@@ -48,10 +59,10 @@
       "FINCABLES.NS",
       "MSUMI.NS",
       "LEMONTREE.NS",
-      "MOTILALOFS.NS",
       "GROWW.NS",
-      "THELEELA.NS",
-      "MEESHO.NS"
+      "MEESHO.NS",
+      "INDGN.NS",
+      "PPLPHARMA.NS"
     ],
     "triggers": [
       {
@@ -71,30 +82,9 @@
         "recommended_next_step": "Consider trim (manual).",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_7e307a18a2f1",
-        "trigger_id": "trg_ecd116363605",
-        "detected_at": "2026-12-22T18:07:53+05:30"
-      },
-      {
-        "symbol": "WELSPUNLIV.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "HIGH",
-        "reason": "Moved -10.2% since last observation.",
-        "company_name": "WELSPUNLIV.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 261.20001220703125,
-        "previous_price": null,
-        "change_pct": -10.21,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": false,
-        "blocks_action": false,
-        "created_escalation_id": "esc_7e307a18a2f1",
-        "trigger_id": "trg_a61b178b391b",
-        "detected_at": "2026-12-22T18:07:53+05:30"
+        "created_escalation_id": "esc_292936484acc",
+        "trigger_id": "trg_fc3ee6e523de",
+        "detected_at": "2026-12-22T20:03:10+05:30"
       },
       {
         "symbol": "WELSPUNLIV.NS",
@@ -113,30 +103,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_7e307a18a2f1",
-        "trigger_id": "trg_d92bb9b845a8",
-        "detected_at": "2026-12-22T18:07:53+05:30"
-      },
-      {
-        "symbol": "REDINGTON.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved +3.6% since last observation.",
-        "company_name": "REDINGTON.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 321.04998779296875,
-        "previous_price": null,
-        "change_pct": 3.63,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": "esc_b08374647d84",
-        "trigger_id": "trg_d46bf4d34e65",
-        "detected_at": "2026-12-22T18:07:53+05:30"
+        "created_escalation_id": "esc_292936484acc",
+        "trigger_id": "trg_8a08bf488080",
+        "detected_at": "2026-12-22T20:03:10+05:30"
       },
       {
         "symbol": "REDINGTON.NS",
@@ -155,51 +124,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_b08374647d84",
-        "trigger_id": "trg_45154e19a9aa",
-        "detected_at": "2026-12-22T18:07:53+05:30"
-      },
-      {
-        "symbol": "FINCABLES.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved -5.1% since last observation.",
-        "company_name": "FINCABLES.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 1024.300048828125,
-        "previous_price": null,
-        "change_pct": -5.07,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": false,
-        "blocks_action": false,
-        "created_escalation_id": "esc_42a9287a95c2",
-        "trigger_id": "trg_be5774c94c95",
-        "detected_at": "2026-12-22T18:08:02+05:30"
-      },
-      {
-        "symbol": "MSUMI.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved -3.3% since last observation.",
-        "company_name": "MSUMI.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 41.279998779296875,
-        "previous_price": null,
-        "change_pct": -3.35,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": false,
-        "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_e99acaef6788",
-        "detected_at": "2026-12-22T18:08:02+05:30"
+        "created_escalation_id": "esc_6d4569429d43",
+        "trigger_id": "trg_6b3304df0add",
+        "detected_at": "2026-12-22T20:03:11+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
@@ -218,30 +145,9 @@
         "recommended_next_step": "SELL_REVIEW.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_5cc1d42e1557",
-        "trigger_id": "trg_91e7f0b2fdf3",
-        "detected_at": "2026-12-22T18:08:02+05:30"
-      },
-      {
-        "symbol": "LEMONTREE.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "HIGH",
-        "reason": "Moved -7.6% since last observation.",
-        "company_name": "LEMONTREE.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 113.43000030517578,
-        "previous_price": null,
-        "change_pct": -7.62,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": false,
-        "blocks_action": false,
-        "created_escalation_id": "esc_5cc1d42e1557",
-        "trigger_id": "trg_c157274481bd",
-        "detected_at": "2026-12-22T18:08:02+05:30"
+        "created_escalation_id": "esc_86f370a860a2",
+        "trigger_id": "trg_f86aba998d43",
+        "detected_at": "2026-12-22T20:03:19+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
@@ -260,72 +166,51 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_5cc1d42e1557",
-        "trigger_id": "trg_a8eed7d5af74",
-        "detected_at": "2026-12-22T18:08:02+05:30"
+        "created_escalation_id": "esc_86f370a860a2",
+        "trigger_id": "trg_8c021f161d56",
+        "detected_at": "2026-12-22T20:03:19+05:30"
       },
       {
-        "symbol": "GROWW.NS",
+        "symbol": "INDGN.NS",
         "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved -4.4% since last observation.",
-        "company_name": "GROWW.NS",
+        "severity": "HIGH",
+        "reason": "Moved +22.8% since last observation.",
+        "company_name": "INDGN.NS",
         "status": "DETECTED",
         "source": "observation",
-        "price_at_detection": 235.38999938964844,
+        "price_at_detection": 712.1500244140625,
         "previous_price": null,
-        "change_pct": -4.36,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": false,
-        "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_5a9418bb47a1",
-        "detected_at": "2026-12-22T18:08:11+05:30"
-      },
-      {
-        "symbol": "360ONE.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved +4.3% since last observation.",
-        "company_name": "360 ONE WAM Ltd.",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 1249.0,
-        "previous_price": null,
-        "change_pct": 4.33,
+        "change_pct": 22.76,
         "market_regime": "NEUTRAL",
         "news_event_ids": [],
         "data_quality_flags": [],
         "recommended_next_step": "",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_034bd567b001",
-        "detected_at": "2026-12-22T18:08:27+05:30"
+        "created_escalation_id": "esc_d1d1b3325d41",
+        "trigger_id": "trg_6adbe6460d7b",
+        "detected_at": "2026-12-22T20:03:37+05:30"
       },
       {
-        "symbol": "EIHOTEL.NS",
+        "symbol": "PPLPHARMA.NS",
         "trigger_type": "LARGE_MOVE",
-        "severity": "HIGH",
-        "reason": "Moved -7.0% since last observation.",
-        "company_name": "EIH Ltd.",
+        "severity": "MEDIUM",
+        "reason": "Moved +3.0% since last observation.",
+        "company_name": "PPLPHARMA.NS",
         "status": "DETECTED",
         "source": "observation",
-        "price_at_detection": 348.8999938964844,
+        "price_at_detection": 273.510009765625,
         "previous_price": null,
-        "change_pct": -6.96,
+        "change_pct": 3.02,
         "market_regime": "NEUTRAL",
         "news_event_ids": [],
         "data_quality_flags": [],
         "recommended_next_step": "",
-        "requires_focused_analysis": false,
+        "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_5468aa3c36a7",
-        "trigger_id": "trg_e7bc79f8ff7e",
-        "detected_at": "2026-12-22T18:08:36+05:30"
+        "created_escalation_id": "esc_fede5cc8c9f9",
+        "trigger_id": "trg_47b333e38f91",
+        "detected_at": "2026-12-22T20:03:37+05:30"
       },
       {
         "symbol": "EIHOTEL.NS",
@@ -344,30 +229,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_5468aa3c36a7",
-        "trigger_id": "trg_55b614c80973",
-        "detected_at": "2026-12-22T18:08:36+05:30"
-      },
-      {
-        "symbol": "CPPLUS.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved -3.1% since last observation.",
-        "company_name": "Aditya Infotech Ltd.",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 4194.89990234375,
-        "previous_price": null,
-        "change_pct": -3.12,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": false,
-        "blocks_action": false,
         "created_escalation_id": null,
-        "trigger_id": "trg_c04da6ae4acc",
-        "detected_at": "2026-12-22T18:08:44+05:30"
+        "trigger_id": "trg_9fb846bb403b",
+        "detected_at": "2026-12-22T20:03:53+05:30"
       },
       {
         "symbol": "CPPLUS.NS",
@@ -387,100 +251,132 @@
         "requires_focused_analysis": false,
         "blocks_action": false,
         "created_escalation_id": null,
-        "trigger_id": "trg_063cf30ac8d3",
-        "detected_at": "2026-12-22T18:08:44+05:30"
+        "trigger_id": "trg_298bb7f931c2",
+        "detected_at": "2026-12-22T20:04:02+05:30"
       }
     ],
     "throttled": [
       {
-        "symbol": "MSUMI.NS",
-        "trigger": "LARGE_MOVE",
-        "reason": "max_escalations_per_run"
-      },
-      {
-        "symbol": "GROWW.NS",
-        "trigger": "LARGE_MOVE",
-        "reason": "max_escalations_per_run"
-      },
-      {
-        "symbol": "360ONE.NS",
-        "trigger": "LARGE_MOVE",
+        "symbol": "EIHOTEL.NS",
+        "trigger": "GAP_MOVE",
         "reason": "max_escalations_per_run"
       },
       {
         "symbol": "CPPLUS.NS",
-        "trigger": "LARGE_MOVE",
+        "trigger": "GAP_MOVE",
         "reason": "max_escalations_per_run"
       }
     ],
     "escalations": [
       {
-        "symbol": "WELSPUNLIV.NS",
+        "symbol": "INDGN.NS",
         "severity": "HIGH",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Moved -10.2% since last observation.",
+        "action_type": "BLOCKED_BY_RISK",
+        "reason": "Moved +22.8% since last observation.",
         "trigger_ids": [
-          "trg_ecd116363605",
-          "trg_a61b178b391b",
-          "trg_d92bb9b845a8"
+          "trg_6adbe6460d7b"
         ],
         "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
+        "focused_analysis_required": true,
+        "focused_analysis_result": {
+          "symbol": "INDGN.NS",
+          "score": 73.3,
+          "label": "BUY_SMALL_PAPER",
+          "previous_label": null,
+          "valid_opportunity": true,
+          "action_allowed": true,
+          "manual_review": false,
+          "blocked_by": null,
+          "news_risk_level": "NONE",
+          "data_quality_verdict": "OK",
+          "market_regime": "NEUTRAL",
+          "reason": "Final 73.3/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=98, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'news_event_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
+          "strengthened": false
+        },
         "manual_review_required": false,
         "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_7e307a18a2f1",
-        "created_at": "2026-12-22T18:08:44+05:30",
-        "expires_at": "2026-12-22T18:08:44+05:30"
+        "final_decision": "Qualified on score but blocked by risk/limits at execution.",
+        "escalation_id": "esc_d1d1b3325d41",
+        "created_at": "2026-12-22T20:04:02+05:30",
+        "expires_at": "2026-12-22T20:04:02+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
-        "severity": "HIGH",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Moved -7.6% since last observation.",
+        "severity": "MEDIUM",
+        "action_type": "SELL_REVIEW",
+        "reason": "Held position at -8.0% breaches soft-loss -7%.",
         "trigger_ids": [
-          "trg_91e7f0b2fdf3",
-          "trg_c157274481bd",
-          "trg_a8eed7d5af74"
+          "trg_f86aba998d43",
+          "trg_8c021f161d56"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
         "focused_analysis_result": null,
-        "manual_review_required": false,
+        "manual_review_required": true,
         "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_5cc1d42e1557",
-        "created_at": "2026-12-22T18:08:44+05:30",
-        "expires_at": "2026-12-22T18:08:44+05:30"
+        "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+        "escalation_id": "esc_86f370a860a2",
+        "created_at": "2026-12-22T20:04:02+05:30",
+        "expires_at": "2026-12-22T20:04:02+05:30"
       },
       {
-        "symbol": "EIHOTEL.NS",
-        "severity": "HIGH",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Moved -7.0% since last observation.",
+        "symbol": "PPLPHARMA.NS",
+        "severity": "MEDIUM",
+        "action_type": "BLOCKED_BY_RISK",
+        "reason": "Moved +3.0% since last observation.",
         "trigger_ids": [
-          "trg_e7bc79f8ff7e",
-          "trg_55b614c80973"
+          "trg_47b333e38f91"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": true,
+        "focused_analysis_result": {
+          "symbol": "PPLPHARMA.NS",
+          "score": 71.6,
+          "label": "BUY_SMALL_PAPER",
+          "previous_label": null,
+          "valid_opportunity": true,
+          "action_allowed": true,
+          "manual_review": false,
+          "blocked_by": null,
+          "news_risk_level": "NONE",
+          "data_quality_verdict": "OK",
+          "market_regime": "NEUTRAL",
+          "reason": "Final 71.6/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
+          "strengthened": false
+        },
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Qualified on score but blocked by risk/limits at execution.",
+        "escalation_id": "esc_fede5cc8c9f9",
+        "created_at": "2026-12-22T20:04:02+05:30",
+        "expires_at": "2026-12-22T20:04:02+05:30"
+      },
+      {
+        "symbol": "WELSPUNLIV.NS",
+        "severity": "LOW",
+        "action_type": "TRIM_REVIEW",
+        "reason": "Held position up 13.9% — review for trimming.",
+        "trigger_ids": [
+          "trg_fc3ee6e523de",
+          "trg_8a08bf488080"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
         "focused_analysis_result": null,
-        "manual_review_required": false,
+        "manual_review_required": true,
         "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_5468aa3c36a7",
-        "created_at": "2026-12-22T18:08:44+05:30",
-        "expires_at": "2026-12-22T18:08:44+05:30"
+        "final_decision": "Profit-review — consider trimming (manual).",
+        "escalation_id": "esc_292936484acc",
+        "created_at": "2026-12-22T20:04:02+05:30",
+        "expires_at": "2026-12-22T20:04:02+05:30"
       },
       {
         "symbol": "REDINGTON.NS",
-        "severity": "MEDIUM",
+        "severity": "LOW",
         "action_type": "OBSERVE_ONLY",
-        "reason": "Moved +3.6% since last observation.",
+        "reason": "Gap +4.7% vs previous close.",
         "trigger_ids": [
-          "trg_d46bf4d34e65",
-          "trg_45154e19a9aa"
+          "trg_6b3304df0add"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": true,
@@ -502,32 +398,25 @@
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Focused re-analysis: DO_NOT_BUY — not a buy.",
-        "escalation_id": "esc_b08374647d84",
-        "created_at": "2026-12-22T18:08:44+05:30",
-        "expires_at": "2026-12-22T18:08:44+05:30"
-      },
-      {
-        "symbol": "FINCABLES.NS",
-        "severity": "MEDIUM",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Moved -5.1% since last observation.",
-        "trigger_ids": [
-          "trg_be5774c94c95"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_42a9287a95c2",
-        "created_at": "2026-12-22T18:08:44+05:30",
-        "expires_at": "2026-12-22T18:08:44+05:30"
+        "escalation_id": "esc_6d4569429d43",
+        "created_at": "2026-12-22T20:04:02+05:30",
+        "expires_at": "2026-12-22T20:04:02+05:30"
       }
     ],
     "actions_taken": [],
-    "blocked_actions": [],
+    "blocked_actions": [
+      {
+        "symbol": "INDGN.NS",
+        "blocked_by": "RISK_OR_LIMITS",
+        "trigger": "BUY_CANDIDATE_RECHECK"
+      },
+      {
+        "symbol": "PPLPHARMA.NS",
+        "blocked_by": "RISK_OR_LIMITS",
+        "trigger": "BUY_CANDIDATE_RECHECK"
+      }
+    ],
     "emails_sent": 0,
-    "as_of": "2026-12-22T18:07:44+05:30"
+    "as_of": "2026-12-22T20:03:02+05:30"
   }
 }
