@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-22T01:36:29+05:30",
-  "portfolio_max_drawdown_pct": -12.27,
+  "as_of": "2026-12-22T18:07:43+05:30",
+  "portfolio_max_drawdown_pct": -10.01,
   "total_signals": 2000,
-  "total_paper_trades": 105,
+  "total_paper_trades": 108,
   "strategies": {
     "trend_following": {
       "signals_generated": 1984,
@@ -13,8 +13,8 @@
       "average_gain": 9.45,
       "average_loss": -9.09,
       "false_positive_count": 7,
-      "avoided_bad_trade_count": 894,
-      "average_score_contribution": 45.1,
+      "avoided_bad_trade_count": 929,
+      "average_score_contribution": 43.6,
       "confidence_accuracy": null,
       "notes": "Positive so far, but sample is small — keep paper testing."
     },
@@ -27,8 +27,8 @@
       "average_gain": 9.45,
       "average_loss": -9.09,
       "false_positive_count": 7,
-      "avoided_bad_trade_count": 1479,
-      "average_score_contribution": 23.2,
+      "avoided_bad_trade_count": 1484,
+      "average_score_contribution": 22.7,
       "confidence_accuracy": null,
       "notes": "Positive so far, but sample is small — keep paper testing."
     },
@@ -41,7 +41,7 @@
       "average_gain": 9.45,
       "average_loss": -9.09,
       "false_positive_count": 7,
-      "avoided_bad_trade_count": 1104,
+      "avoided_bad_trade_count": 1129,
       "average_score_contribution": 45.2,
       "confidence_accuracy": null,
       "notes": "Positive so far, but sample is small — keep paper testing."
@@ -56,12 +56,12 @@
       "average_loss": -9.09,
       "false_positive_count": 7,
       "avoided_bad_trade_count": 0,
-      "average_score_contribution": 50.5,
+      "average_score_contribution": 50.4,
       "confidence_accuracy": null,
       "notes": "Positive so far, but sample is small — keep paper testing."
     },
     "news_event_risk": {
-      "signals_generated": 1735,
+      "signals_generated": 1736,
       "paper_trades_triggered": 10,
       "wins": 26,
       "losses": 7,
@@ -69,7 +69,7 @@
       "average_gain": 9.45,
       "average_loss": -9.09,
       "false_positive_count": 7,
-      "avoided_bad_trade_count": 15,
+      "avoided_bad_trade_count": 16,
       "average_score_contribution": 65.0,
       "confidence_accuracy": null,
       "notes": "Positive so far, but sample is small — keep paper testing."
@@ -83,8 +83,8 @@
       "average_gain": 9.45,
       "average_loss": -9.09,
       "false_positive_count": 7,
-      "avoided_bad_trade_count": 446,
-      "average_score_contribution": 56.7,
+      "avoided_bad_trade_count": 450,
+      "average_score_contribution": 56.6,
       "confidence_accuracy": null,
       "notes": "Positive so far, but sample is small — keep paper testing."
     },
@@ -97,7 +97,7 @@
       "average_gain": 9.45,
       "average_loss": -9.09,
       "false_positive_count": 7,
-      "avoided_bad_trade_count": 67,
+      "avoided_bad_trade_count": 69,
       "average_score_contribution": 76.8,
       "confidence_accuracy": null,
       "notes": "Positive so far, but sample is small — keep paper testing."
