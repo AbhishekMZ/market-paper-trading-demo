@@ -7,22 +7,20 @@
 
 ## 💰 Portfolio (fake money)
 - Total value: **INR9,343.62** (started INR10,000.00)
-- Cash: INR179.99 · Holdings: INR9,163.63
+- Cash: INR2.45 · Holdings: INR9,341.17
 - Realized P&L: INR-655.18 · Unrealized: INR-1.20
 - Total return: -6.56% · Max drawdown: -10.01%
-- Monthly budget: deployed INR46,136.20 / INR100,000.00 · buys 54/250
-- **Cost-adjusted** net realized: INR-1,094.77 (est. costs INR184.35)
+- Monthly budget: deployed INR48,450.19 / INR100,000.00 · buys 57/250
+- **Cost-adjusted** net realized: INR-1,102.29 (est. costs INR191.87)
 
 ## ✅ Top paper-buy candidates
 - **ACUTAAS.NS** score 80.7 (LOW risk) — Final 80.7/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=98, trend_following=95.
-- **INDGN.NS** score 76.9 (LOW risk) — Final 76.9/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=98, portfolio_fit=80.
-- **MOTILALOFS.NS** score 76.5 (LOW risk) — Final 76.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, volatility_risk=94. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
+- **MOTILALOFS.NS** score 80.1 (LOW risk) — Final 80.1/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, volatility_risk=94.
+- **THELEELA.NS** score 79.5 (LOW risk) — Final 79.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, portfolio_fit=80.
 - **ATHERENERG.NS** score 76.4 (LOW risk) — Final 76.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, portfolio_fit=80.
 - **SAILIFE.NS** score 76.4 (LOW risk) — Final 76.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=92, portfolio_fit=80.
-- **THELEELA.NS** score 75.9 (LOW risk) — Final 75.9/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, volatility_risk=79. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
 - **COFORGE.NS** score 75.6 (LOW risk) — Final 75.6/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, portfolio_fit=80.
 - **ASAHIINDIA.NS** score 75.3 (LOW risk) — Final 75.3/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=84, portfolio_fit=80.
-- **PPLPHARMA.NS** score 75.2 (LOW risk) — Final 75.2/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, portfolio_fit=80.
 - **HAL.NS** score 74.8 (LOW risk) — Final 74.8/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, portfolio_fit=80.
 - **GROWW.NS** score 74.6 (LOW risk) — Final 74.6/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=89, volatility_risk=84. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
 - **DLF.NS** score 74.5 (LOW risk) — Final 74.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=89, portfolio_fit=80.
@@ -31,6 +29,7 @@
 - **LTTS.NS** score 73.8 (MEDIUM risk) — Final 73.8/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=99, portfolio_fit=80.
 - **ETERNAL.NS** score 73.7 (LOW risk) — Final 73.7/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=97, trend_following=96, portfolio_fit=80.
 - **FORCEMOT.NS** score 73.6 (LOW risk) — Final 73.6/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=92, volatility_risk=72. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
+- **INDGN.NS** score 73.3 (LOW risk) — Final 73.3/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=98, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'news_event_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
 - **INDHOTEL.NS** score 73.1 (LOW risk) — Final 73.1/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, volatility_risk=74.
 - **MINDACORP.NS** score 73.1 (LOW risk) — Final 73.1/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80.
 - **SONACOMS.NS** score 72.8 (LOW risk) — Final 72.8/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=96, trend_following=83, portfolio_fit=80.
@@ -45,6 +44,7 @@
 - **ABDL.NS** score 72.0 (LOW risk) — Final 72.0/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, volatility_risk=74.
 - **ITCHOTELS.NS** score 72.0 (LOW risk) — Final 72.0/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=91, portfolio_fit=80.
 - **ANANDRATHI.NS** score 71.8 (LOW risk) — Final 71.8/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=88, portfolio_fit=80, trend_following=78.
+- **PPLPHARMA.NS** score 71.6 (LOW risk) — Final 71.6/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
 - **HONASA.NS** score 71.1 (LOW risk) — Final 71.1/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
 - **ZENTEC.NS** score 71.1 (LOW risk) — Final 71.1/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=99, trend_following=91, portfolio_fit=80.
 - **ANGELONE.NS** score 71.0 (MEDIUM risk) — Final 71.0/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['mean_reversion'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
@@ -57,10 +57,10 @@
 - **CRAFTSMAN.NS** score 70.4 (LOW risk) — Final 70.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=92, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
 
 ## 🧾 Paper trades executed this run
-- SELL THELEELA.NS x2 @ INR778.90 → FILLED (Paper EXIT filled.)
-- SELL MOTILALOFS.NS x1 @ INR1,299.70 → FILLED (Paper EXIT filled.)
-- BUY INDGN.NS x3 @ INR712.15 → FILLED (Paper BUY filled at limit price.)
-- BUY PPLPHARMA.NS x2 @ INR273.51 → FILLED (Paper BUY filled at limit price.)
+- SELL INDGN.NS x3 @ INR712.15 → FILLED (Paper EXIT filled.)
+- BUY MOTILALOFS.NS x1 @ INR1,299.70 → FILLED (Paper BUY filled at limit price.)
+- BUY THELEELA.NS x1 @ INR778.90 → FILLED (Paper BUY filled at limit price.)
+- BUY GROWW.NS x1 @ INR235.39 → FILLED (Paper BUY filled at limit price.)
 
 ## ⚠️ Positions under review (no auto-sell)
 - LEMONTREE.NS: -8.00% → SELL_REVIEW (LEMONTREE.NS at -8.00% breaches the -7% review level. No automatic sell — flagged for manual review.)
@@ -69,7 +69,7 @@
 NAVINFLUOR.NS(69.8), TRENT.NS(69.8), DATAPATTNS.NS(69.7), EICHERMOT.NS(69.4), CYIENT.NS(69.3), POONAWALLA.NS(69.3), FSL.NS(69.1), MSUMI.NS(68.8), EIHOTEL.NS(68.7), GLAND.NS(68.7), BANKBARODA.NS(68.5), COHANCE.NS(68.5), PVRINOX.NS(68.3), PETRONET.NS(68.2), 360ONE.NS(68.1), DIVISLAB.NS(68.0), IGIL.NS(68.0), ASTERDM.NS(67.6), NYKAA.NS(67.2), TECHM.NS(67.2), ANTHEM.NS(67.1), SUNPHARMA.NS(67.1), PTCIL.NS(66.8), ZYDUSLIFE.NS(66.6), ZENSARTECH.NS(66.1), BIOCON.NS(65.1), MARICO.NS(64.9), HINDPETRO.NS(64.8), ICICIBANK.NS(64.6), BANKINDIA.NS(64.5), PNB.NS(64.4), ABREL.NS(64.3), APOLLOHOSP.NS(64.3), POLYMED.NS(64.3), HEG.NS(63.9), ICICIAMC.NS(63.9), ICICIPRULI.NS(63.9), MARUTI.NS(63.4), LODHA.NS(63.3), DOMS.NS(63.0), KPRMILL.NS(62.9), BEL.NS(62.8), JYOTICNC.NS(62.8), EMCURE.NS(62.3), SHYAMMETL.NS(62.1), TATACONSUM.NS(62.1), ENGINERSIN.NS(62.0), AEGISVOPAK.NS(61.9), TCS.NS(61.8), AXISBANK.NS(61.7), CEMPRO.NS(61.7), BLUESTARCO.NS(61.5), HDFCAMC.NS(61.2), BHEL.NS(61.1), ICICIGI.NS(61.1), CPPLUS.NS(61.0), LT.NS(61.0), UNOMINDA.NS(61.0), DELHIVERY.NS(60.8), CHALET.NS(60.2), WIPRO.NS(60.1)
 
 ## 🚫 Do-not-buy
-HDFCLIFE.NS(49.8), SYRMA.NS(49.8), LALPATHLAB.NS(49.7), GODREJPROP.NS(49.7), GESHIP.NS(49.7), GRSE.NS(49.5), AJANTPHARM.NS(49.3), BLS.NS(49.3), KPIL.NS(49.2), ACMESOLAR.NS(49.0), ABCAPITAL.NS(49.0), KPITTECH.NS(49.0), SIEMENS.NS(49.0), LEMONTREE.NS(48.8), POLICYBZR.NS(48.8), INFY.NS(48.6), BAJFINANCE.NS(48.4), CHOICEIN.NS(48.4), JSWSTEEL.NS(48.4), TATACAP.NS(48.3), CASTROLIND.NS(48.2), PNBHOUSING.NS(48.2), CARTRADE.NS(48.0), INDIANB.NS(48.0), MAZDOCK.NS(48.0), TBOTEK.NS(47.9), DEEPAKFERT.NS(47.8), NH.NS(47.7), GLAXO.NS(47.3), DEEPAKNTR.NS(47.0), TRIDENT.NS(47.0), VIJAYA.NS(47.0), BAYERCROP.NS(46.9), EXIDEIND.NS(46.9), FACT.NS(46.9), IRCON.NS(46.9), MPHASIS.NS(46.9), TORNTPHARM.NS(46.9), HINDALCO.NS(46.8), LTF.NS(46.8), GAIL.NS(46.7), IGL.NS(46.7), UBL.NS(46.7), WOCKPHARMA.NS(46.7), JKCEMENT.NS(46.6), LTFOODS.NS(46.6), WELSPUNLIV.NS(46.6), YESBANK.NS(46.6), MFSL.NS(46.5), SOBHA.NS(46.4), TITAN.NS(46.4), AMBER.NS(46.3), COALINDIA.NS(46.3), IEX.NS(46.2), NHPC.NS(46.2), PINELABS.NS(46.2), RHIM.NS(46.2), PARADEEP.NS(46.1), GPIL.NS(46.0), NATCOPHARM.NS(45.9), ANURAS.NS(45.7), CEATLTD.NS(45.7), GVT&D.NS(45.7), GICRE.NS(45.7), INDUSTOWER.NS(45.6), JINDALSTEL.NS(45.6), SAGILITY.NS(45.6), CESC.NS(45.5), CHOLAHLDNG.NS(45.5), HINDZINC.NS(45.5), JMFINANCIL.NS(45.5), PAYTM.NS(45.5), ELGIEQUIP.NS(45.4), IRFC.NS(45.4), TRITURBINE.NS(45.4), UNITDSPR.NS(45.4), GODREJIND.NS(45.3), IDFCFIRSTB.NS(45.3), JAINREC.NS(45.3), BLUEDART.NS(45.2), ELECON.NS(45.2), JSL.NS(45.2), NBCC.NS(45.2), SARDAEN.NS(45.2), CUMMINSIND.NS(45.1), MRF.NS(45.0), NAVA.NS(45.0), VTL.NS(45.0), UTIAMC.NS(44.9), ASIANPAINT.NS(44.8), ECLERX.NS(44.8), PIDILITIND.NS(44.7), MOTHERSON.NS(44.7), RVNL.NS(44.6), TVSMOTOR.NS(44.6), ULTRACEMCO.NS(44.6), BHARTIHEXA.NS(44.5), TENNIND.NS(44.4), CAMS.NS(44.3), CGPOWER.NS(44.2), HUDCO.NS(44.2), NTPCGREEN.NS(44.2), TECHNOE.NS(44.2), BAJAJHFL.NS(44.1), BIKAJI.NS(44.1), TATATECH.NS(44.1), CONCOR.NS(44.0), JBCHEPHARM.NS(43.9), LTM.NS(43.9), CCL.NS(43.8), COCHINSHIP.NS(43.8), OBEROIRLTY.NS(43.8), RITES.NS(43.8), SHRIRAMFIN.NS(43.8), UCOBANK.NS(43.8), POWERINDIA.NS(43.7), ONGC.NS(43.7), SBILIFE.NS(43.7), SPLPETRO.NS(43.7), TORNTPOWER.NS(43.7), BAJAJFINSV.NS(43.6), RAILTEL.NS(43.5), ADANIPOWER.NS(43.4), ARE&M.NS(43.4), FORTIS.NS(43.4), TITAGARH.NS(43.4), AUBANK.NS(43.3), SAIL.NS(43.3), BPCL.NS(43.2), CRISIL.NS(43.2), NESTLEIND.NS(43.2), KAJARIACER.NS(43.1), NIVABUPA.NS(43.1), WELCORP.NS(43.1), GALLANTT.NS(42.9), IDBI.NS(42.9), SCHAEFFLER.NS(42.9), TATAPOWER.NS(42.9), ALKEM.NS(42.8), RAINBOW.NS(42.8), AADHARHFC.NS(42.6), LUPIN.NS(42.6), POWERGRID.NS(42.6), RADICO.NS(42.6), SWANCORP.NS(42.6), BATAINDIA.NS(42.5), CIEINDIA.NS(42.5), FEDERALBNK.NS(42.5), JSWCEMENT.NS(42.5), CONCORDBIO.NS(42.4), VBL.NS(42.4), WHIRLPOOL.NS(42.4), IRB.NS(42.3), JUBLFOOD.NS(42.3), BANDHANBNK.NS(42.2), EIDPARRY.NS(42.1), INDIAMART.NS(42.0), BLUEJET.NS(41.9), GODIGIT.NS(41.9), HYUNDAI.NS(41.8), SBFC.NS(41.8), SOLARINDS.NS(41.8), APTUS.NS(41.7), JIOFIN.NS(41.7), NCC.NS(41.7), AWL.NS(41.6), AFFLE.NS(41.6), LINDEINDIA.NS(41.6), RELIANCE.NS(41.6), SCHNEIDER.NS(41.6), TATASTEEL.NS(41.6), AIIL.NS(41.5), GRAPHITE.NS(41.5), HOMEFIRST.NS(41.5), JSWENERGY.NS(41.5), JINDALSAW.NS(41.5), M&MFIN.NS(41.5), RECLTD.NS(41.5), ATGL.NS(41.4), ASHOKLEY.NS(41.4), IPCALAB.NS(41.4), JUBLINGREA.NS(41.3), PFIZER.NS(41.3), BHARATFORG.NS(41.2), DEVYANI.NS(41.2), JSWINFRA.NS(41.2), MUTHOOTFIN.NS(41.2), NATIONALUM.NS(41.2), POLYCAB.NS(41.2), IDEA.NS(41.2), GRASIM.NS(41.1), IRCTC.NS(41.1), INOXWIND.NS(41.1), FIRSTCRY.NS(41.0), CARBORUNIV.NS(41.0), GRAVITA.NS(41.0), HINDCOPPER.NS(41.0), BALRAMCHIN.NS(40.9), CROMPTON.NS(40.9), HAVELLS.NS(40.9), GMDCLTD.NS(40.8), NAUKRI.NS(40.8), ADANIENT.NS(40.7), ABSLAMC.NS(40.7), DMART.NS(40.7), HBLENGINE.NS(40.6), HEXT.NS(40.6), ONESOURCE.NS(40.6), CHAMBLFERT.NS(40.5), NMDC.NS(40.5), SBICARD.NS(40.5), SRF.NS(40.5), LGEINDIA.NS(40.4), CLEAN.NS(40.3), HEROMOTOCO.NS(40.3), ITI.NS(40.2), TMCV.NS(40.2), TRAVELFOOD.NS(40.2), ASTRAL.NS(40.1), SUNDARMFIN.NS(40.1), CAPLIPOINT.NS(40.0), CREDITACC.NS(40.0), OIL.NS(40.0), NTPC.NS(39.9), REDINGTON.NS(39.9), GMRAIRPORT.NS(39.8), GODREJCP.NS(39.8), IREDA.NS(39.8), TATACHEM.NS(39.8), THERMAX.NS(39.8), AIAENG.NS(39.6), INDIACEM.NS(39.6), NAM-INDIA.NS(39.6), UPL.NS(39.5), VEDL.NS(39.5), ADANIENSOL.NS(39.4), CANBK.NS(39.4), DALBHARAT.NS(39.4), SWIGGY.NS(39.4), NIACL.NS(39.4), CENTRALBK.NS(39.3), SUZLON.NS(39.3), TMPV.NS(39.3), NEWGEN.NS(39.2), FIVESTAR.NS(39.1), PFC.NS(39.1), KEC.NS(39.0), TIINDIA.NS(39.0), ABLBL.NS(38.9), JKTYRE.NS(38.9), KEI.NS(38.9), ADANIGREEN.NS(38.8), BBTC.NS(38.8), HSCL.NS(38.7), NLCINDIA.NS(38.7), NUVOCO.NS(38.7), SAPPHIRE.NS(38.7), ZEEL.NS(38.6), ZYDUSWELL.NS(38.6), CANFINHOME.NS(38.5), SUPREMEIND.NS(38.5), TATACOMM.NS(38.5), SUMICHEM.NS(38.4), NSLNISP.NS(38.3), USHAMART.NS(38.3), APARINDS.NS(38.1), DIXON.NS(38.1), LICHSGFIN.NS(38.1), MMTC.NS(37.9), SONATSOFTW.NS(37.9), AAVAS.NS(37.8), ANANTRAJ.NS(37.6), BRITANNIA.NS(37.5), ATUL.NS(37.2), BSOFT.NS(37.2), HDBFS.NS(37.1), OFSS.NS(37.1), RPOWER.NS(36.8), SAMMAANCAP.NS(36.8), MAHABANK.NS(36.7), BRIGADE.NS(36.7), DCMSHRIRAM.NS(36.7), HFCL.NS(36.7), IKS.NS(36.7), OLECTRA.NS(36.7), BERGEPAINT.NS(36.6), MRPL.NS(36.5), TEGA.NS(36.3), ZFCVINDIA.NS(36.3), EMMVEE.NS(36.2), JWL.NS(36.2), TARIL.NS(36.2), AMBUJACEM.NS(36.1), KAYNES.NS(36.0), ACC.NS(35.9), DABUR.NS(35.7), JPPOWER.NS(35.7), LLOYDSME.NS(35.7), BAJAJ-AUTO.NS(35.6), J&KBANK.NS(35.6), TEJASNET.NS(35.5), RAMCOCEM.NS(35.4), MANAPPURAM.NS(35.3), JBMA.NS(35.1), KIRLOSENG.NS(35.1), PIRAMALFIN.NS(34.7), ABFRL.NS(34.6), IFCI.NS(34.6), CHENNPETRO.NS(34.5), WAAREEENER.NS(34.2), 3MINDIA.NS(34.1), MAPMYINDIA.NS(34.0), PCBL.NS(34.0), RRKABEL.NS(33.9), FINCABLES.NS(33.8), GODFRYPHLP.NS(33.8), IOB.NS(33.8), TATAINVEST.NS(33.7), PREMIERENE.NS(33.4), HONAUT.NS(33.3), ESCORTS.NS(33.1), PAGEIND.NS(33.1), BAJAJHLDNG.NS(32.8), JSWDULUX.NS(32.7), ABBOTINDIA.NS(32.3), LATENTVIEW.NS(32.3), IIFL.NS(32.0), TTML.NS(31.8), CANHLIFE.NS(31.5), VMM.NS(31.5), KARURVYSYA.NS(31.3), OLAELEC.NS(30.9), COLPAL.NS(30.5), APLAPOLLO.NS(30.2), INTELLECT.NS(30.1), CUB.NS(30.0), PATANJALI.NS(29.8), AFCONS.NS(29.7), PIIND.NS(29.7), SHREECEM.NS(29.0), SJVN.NS(25.8), AARTIIND.NS(21.9), SCI.NS(15.6), CGCL.NS(14.3)
+HDFCLIFE.NS(49.8), SYRMA.NS(49.8), LALPATHLAB.NS(49.7), GODREJPROP.NS(49.7), GESHIP.NS(49.7), GRSE.NS(49.5), AJANTPHARM.NS(49.3), BLS.NS(49.3), KPIL.NS(49.2), ACMESOLAR.NS(49.0), ABCAPITAL.NS(49.0), KPITTECH.NS(49.0), SIEMENS.NS(49.0), LEMONTREE.NS(48.8), POLICYBZR.NS(48.8), INFY.NS(48.6), BAJFINANCE.NS(48.4), CHOICEIN.NS(48.4), JSWSTEEL.NS(48.4), TATACAP.NS(48.3), CASTROLIND.NS(48.2), PNBHOUSING.NS(48.2), CARTRADE.NS(48.0), INDIANB.NS(48.0), MAZDOCK.NS(48.0), TBOTEK.NS(47.9), DEEPAKFERT.NS(47.8), NH.NS(47.7), GLAXO.NS(47.3), DEEPAKNTR.NS(47.0), TRIDENT.NS(47.0), VIJAYA.NS(47.0), BAYERCROP.NS(46.9), EXIDEIND.NS(46.9), FACT.NS(46.9), IRCON.NS(46.9), MPHASIS.NS(46.9), TORNTPHARM.NS(46.9), HINDALCO.NS(46.8), LTF.NS(46.8), GAIL.NS(46.7), IGL.NS(46.7), UBL.NS(46.7), WOCKPHARMA.NS(46.7), JKCEMENT.NS(46.6), LTFOODS.NS(46.6), WELSPUNLIV.NS(46.6), YESBANK.NS(46.6), MFSL.NS(46.5), SOBHA.NS(46.4), TITAN.NS(46.4), AMBER.NS(46.3), COALINDIA.NS(46.3), IEX.NS(46.2), NHPC.NS(46.2), PINELABS.NS(46.2), RHIM.NS(46.2), PARADEEP.NS(46.1), GPIL.NS(46.0), NATCOPHARM.NS(45.9), ANURAS.NS(45.7), CEATLTD.NS(45.7), GVT&D.NS(45.7), GICRE.NS(45.7), INDUSTOWER.NS(45.6), JINDALSTEL.NS(45.6), SAGILITY.NS(45.6), CESC.NS(45.5), CHOLAHLDNG.NS(45.5), HINDZINC.NS(45.5), JMFINANCIL.NS(45.5), PAYTM.NS(45.5), ELGIEQUIP.NS(45.4), IRFC.NS(45.4), TRITURBINE.NS(45.4), UNITDSPR.NS(45.4), JAINREC.NS(45.3), BLUEDART.NS(45.2), ELECON.NS(45.2), IDFCFIRSTB.NS(45.2), JSL.NS(45.2), NBCC.NS(45.2), SARDAEN.NS(45.2), CUMMINSIND.NS(45.1), MRF.NS(45.0), NAVA.NS(45.0), VTL.NS(45.0), UTIAMC.NS(44.9), ASIANPAINT.NS(44.8), ECLERX.NS(44.8), PIDILITIND.NS(44.7), MOTHERSON.NS(44.7), RVNL.NS(44.6), TVSMOTOR.NS(44.6), ULTRACEMCO.NS(44.6), BHARTIHEXA.NS(44.5), TENNIND.NS(44.4), CAMS.NS(44.3), CGPOWER.NS(44.2), HUDCO.NS(44.2), NTPCGREEN.NS(44.2), TECHNOE.NS(44.2), BAJAJHFL.NS(44.1), BIKAJI.NS(44.1), TATATECH.NS(44.1), CONCOR.NS(44.0), JBCHEPHARM.NS(43.9), LTM.NS(43.9), CCL.NS(43.8), COCHINSHIP.NS(43.8), OBEROIRLTY.NS(43.8), RITES.NS(43.8), SHRIRAMFIN.NS(43.8), UCOBANK.NS(43.8), POWERINDIA.NS(43.7), ONGC.NS(43.7), SBILIFE.NS(43.7), SPLPETRO.NS(43.7), TORNTPOWER.NS(43.7), BAJAJFINSV.NS(43.6), RAILTEL.NS(43.5), ADANIPOWER.NS(43.4), ARE&M.NS(43.4), FORTIS.NS(43.4), TITAGARH.NS(43.4), AUBANK.NS(43.3), NESTLEIND.NS(43.3), SAIL.NS(43.3), BPCL.NS(43.2), CRISIL.NS(43.2), KAJARIACER.NS(43.1), NIVABUPA.NS(43.1), WELCORP.NS(43.1), GALLANTT.NS(42.9), IDBI.NS(42.9), SCHAEFFLER.NS(42.9), TATAPOWER.NS(42.9), ALKEM.NS(42.8), RAINBOW.NS(42.8), AADHARHFC.NS(42.6), LUPIN.NS(42.6), POWERGRID.NS(42.6), RADICO.NS(42.6), SWANCORP.NS(42.6), BATAINDIA.NS(42.5), CIEINDIA.NS(42.5), FEDERALBNK.NS(42.5), JSWCEMENT.NS(42.5), CONCORDBIO.NS(42.4), VBL.NS(42.4), WHIRLPOOL.NS(42.4), IRB.NS(42.3), JUBLFOOD.NS(42.3), BANDHANBNK.NS(42.2), EIDPARRY.NS(42.1), GODREJIND.NS(42.1), INDIAMART.NS(42.0), BLUEJET.NS(41.9), GODIGIT.NS(41.9), HYUNDAI.NS(41.8), SBFC.NS(41.8), SOLARINDS.NS(41.8), APTUS.NS(41.7), JIOFIN.NS(41.7), NCC.NS(41.7), AWL.NS(41.6), AFFLE.NS(41.6), LINDEINDIA.NS(41.6), RELIANCE.NS(41.6), SCHNEIDER.NS(41.6), TATASTEEL.NS(41.6), AIIL.NS(41.5), GRAPHITE.NS(41.5), HOMEFIRST.NS(41.5), JSWENERGY.NS(41.5), JINDALSAW.NS(41.5), M&MFIN.NS(41.5), RECLTD.NS(41.5), ATGL.NS(41.4), ASHOKLEY.NS(41.4), IPCALAB.NS(41.4), JUBLINGREA.NS(41.3), PFIZER.NS(41.3), BHARATFORG.NS(41.2), DEVYANI.NS(41.2), JSWINFRA.NS(41.2), MUTHOOTFIN.NS(41.2), NATIONALUM.NS(41.2), POLYCAB.NS(41.2), IDEA.NS(41.2), GRASIM.NS(41.1), IRCTC.NS(41.1), INOXWIND.NS(41.1), FIRSTCRY.NS(41.0), CARBORUNIV.NS(41.0), GRAVITA.NS(41.0), HINDCOPPER.NS(41.0), BALRAMCHIN.NS(40.9), CROMPTON.NS(40.9), HAVELLS.NS(40.9), GMDCLTD.NS(40.8), NAUKRI.NS(40.8), ADANIENT.NS(40.7), ABSLAMC.NS(40.7), DMART.NS(40.7), HBLENGINE.NS(40.6), HEXT.NS(40.6), ONESOURCE.NS(40.6), CHAMBLFERT.NS(40.5), NMDC.NS(40.5), SBICARD.NS(40.5), SRF.NS(40.5), LGEINDIA.NS(40.4), CLEAN.NS(40.3), HEROMOTOCO.NS(40.3), ITI.NS(40.2), TMCV.NS(40.2), TRAVELFOOD.NS(40.2), ASTRAL.NS(40.1), SUNDARMFIN.NS(40.1), CAPLIPOINT.NS(40.0), CREDITACC.NS(40.0), OIL.NS(40.0), NTPC.NS(39.9), REDINGTON.NS(39.9), GMRAIRPORT.NS(39.8), GODREJCP.NS(39.8), IREDA.NS(39.8), TATACHEM.NS(39.8), THERMAX.NS(39.8), AIAENG.NS(39.6), INDIACEM.NS(39.6), NAM-INDIA.NS(39.6), UPL.NS(39.5), VEDL.NS(39.5), ADANIENSOL.NS(39.4), CANBK.NS(39.4), DALBHARAT.NS(39.4), SWIGGY.NS(39.4), NIACL.NS(39.4), CENTRALBK.NS(39.3), SUZLON.NS(39.3), TMPV.NS(39.3), NEWGEN.NS(39.2), FIVESTAR.NS(39.1), PFC.NS(39.1), KEC.NS(39.0), TIINDIA.NS(39.0), ABLBL.NS(38.9), JKTYRE.NS(38.9), KEI.NS(38.9), ADANIGREEN.NS(38.8), BBTC.NS(38.8), HSCL.NS(38.7), NLCINDIA.NS(38.7), NUVOCO.NS(38.7), SAPPHIRE.NS(38.7), ZEEL.NS(38.6), ZYDUSWELL.NS(38.6), CANFINHOME.NS(38.5), SUPREMEIND.NS(38.5), TATACOMM.NS(38.5), SUMICHEM.NS(38.4), NSLNISP.NS(38.3), USHAMART.NS(38.3), APARINDS.NS(38.1), DIXON.NS(38.1), LICHSGFIN.NS(38.1), MMTC.NS(37.9), SONATSOFTW.NS(37.9), AAVAS.NS(37.8), ANANTRAJ.NS(37.6), BRITANNIA.NS(37.5), ATUL.NS(37.2), BSOFT.NS(37.2), HDBFS.NS(37.1), OFSS.NS(37.1), RPOWER.NS(36.8), SAMMAANCAP.NS(36.8), MAHABANK.NS(36.7), BRIGADE.NS(36.7), DCMSHRIRAM.NS(36.7), HFCL.NS(36.7), IKS.NS(36.7), OLECTRA.NS(36.7), BERGEPAINT.NS(36.6), MRPL.NS(36.5), TEGA.NS(36.3), ZFCVINDIA.NS(36.3), EMMVEE.NS(36.2), JWL.NS(36.2), TARIL.NS(36.2), AMBUJACEM.NS(36.1), KAYNES.NS(36.0), ACC.NS(35.9), DABUR.NS(35.7), JPPOWER.NS(35.7), LLOYDSME.NS(35.7), BAJAJ-AUTO.NS(35.6), J&KBANK.NS(35.6), TEJASNET.NS(35.5), RAMCOCEM.NS(35.4), MANAPPURAM.NS(35.3), JBMA.NS(35.1), KIRLOSENG.NS(35.1), PIRAMALFIN.NS(34.7), ABFRL.NS(34.6), IFCI.NS(34.6), CHENNPETRO.NS(34.5), WAAREEENER.NS(34.2), 3MINDIA.NS(34.1), MAPMYINDIA.NS(34.0), PCBL.NS(34.0), RRKABEL.NS(33.9), FINCABLES.NS(33.8), GODFRYPHLP.NS(33.8), IOB.NS(33.8), TATAINVEST.NS(33.7), PREMIERENE.NS(33.4), HONAUT.NS(33.3), ESCORTS.NS(33.1), PAGEIND.NS(33.1), BAJAJHLDNG.NS(32.8), JSWDULUX.NS(32.7), ABBOTINDIA.NS(32.3), LATENTVIEW.NS(32.3), IIFL.NS(32.0), TTML.NS(31.8), CANHLIFE.NS(31.5), VMM.NS(31.5), KARURVYSYA.NS(31.3), OLAELEC.NS(30.9), COLPAL.NS(30.5), APLAPOLLO.NS(30.2), INTELLECT.NS(30.1), CUB.NS(30.0), PATANJALI.NS(29.8), AFCONS.NS(29.7), PIIND.NS(29.7), SHREECEM.NS(29.0), SJVN.NS(25.8), AARTIIND.NS(21.9), SCI.NS(15.6), CGCL.NS(14.3)
 
 ## 🧠 Strategy contribution summary
 - trend_following: avg 42/100 (weight 18)
@@ -81,13 +81,13 @@ HDFCLIFE.NS(49.8), SYRMA.NS(49.8), LALPATHLAB.NS(49.7), GODREJPROP.NS(49.7), GES
 - portfolio_fit: avg 77/100 (weight 8)
 
 ## ❗ Strategy conflicts
-- MOTILALOFS.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
-- THELEELA.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
 - GROWW.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
 - FORCEMOT.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
+- INDGN.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'news_event_risk'] positive vs ['portfolio_fit'] negative.
 - MEESHO.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
 - FLUOROCHEM.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - MCX.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
+- PPLPHARMA.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative.
 - HONASA.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - ANGELONE.NS: Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['mean_reversion'] negative.
 - BEML.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
@@ -140,13 +140,13 @@ HDFCLIFE.NS(49.8), SYRMA.NS(49.8), LALPATHLAB.NS(49.7), GODREJPROP.NS(49.7), GES
 - SYNGENE.NS: Disagreement: ['relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - EMAMILTD.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - ACE.NS: Disagreement: ['trend_following', 'news_event_risk', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
-- GILLETTE.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - VOLTAS.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - COROMANDEL.NS: Disagreement: ['trend_following', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - IOC.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - SAREGAMA.NS: Disagreement: ['relative_strength', 'mean_reversion', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - BALKRISIND.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - PRESTIGE.NS: Disagreement: ['relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
+- GILLETTE.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - NUVAMA.NS: Disagreement: ['mean_reversion', 'volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - MGL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - SBIN.NS: Disagreement: ['portfolio_fit'] positive vs ['volatility_risk'] negative.
@@ -248,11 +248,10 @@ HDFCLIFE.NS(49.8), SYRMA.NS(49.8), LALPATHLAB.NS(49.7), GODREJPROP.NS(49.7), GES
 - IRFC.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - TRITURBINE.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - UNITDSPR.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
-- GODREJIND.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
-- IDFCFIRSTB.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - JAINREC.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - BLUEDART.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - ELECON.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- IDFCFIRSTB.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - JSL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - NBCC.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - SARDAEN.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
@@ -266,6 +265,7 @@ HDFCLIFE.NS(49.8), SYRMA.NS(49.8), LALPATHLAB.NS(49.7), GODREJPROP.NS(49.7), GES
 - MOTHERSON.NS: Disagreement: ['breakout', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - RVNL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - TVSMOTOR.NS: Disagreement: ['mean_reversion', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
+- ULTRACEMCO.NS: Disagreement: ['news_event_risk'] positive vs ['relative_strength', 'volatility_risk', 'portfolio_fit'] negative.
 - BHARTIHEXA.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - TENNIND.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - CAMS.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
@@ -296,13 +296,13 @@ HDFCLIFE.NS(49.8), SYRMA.NS(49.8), LALPATHLAB.NS(49.7), GODREJPROP.NS(49.7), GES
 - FORTIS.NS: Disagreement: ['trend_following', 'portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - TITAGARH.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - AUBANK.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- NESTLEIND.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - SAIL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - BPCL.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - CRISIL.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- NESTLEIND.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - KAJARIACER.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - NIVABUPA.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- WELCORP.NS: Disagreement: ['mean_reversion', 'portfolio_fit'] positive vs ['relative_strength'] negative.
+- WELCORP.NS: Disagreement: ['mean_reversion', 'news_event_risk', 'portfolio_fit'] positive vs ['relative_strength'] negative.
 - GALLANTT.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - IDBI.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - SCHAEFFLER.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
@@ -325,6 +325,7 @@ HDFCLIFE.NS(49.8), SYRMA.NS(49.8), LALPATHLAB.NS(49.7), GODREJPROP.NS(49.7), GES
 - JUBLFOOD.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - BANDHANBNK.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - EIDPARRY.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- GODREJIND.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength'] negative.
 - INDIAMART.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - BLUEJET.NS: Disagreement: ['news_event_risk', 'volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - GODIGIT.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
@@ -469,7 +470,7 @@ HDFCLIFE.NS(49.8), SYRMA.NS(49.8), LALPATHLAB.NS(49.7), GODREJPROP.NS(49.7), GES
 - J&KBANK.NS: Disagreement: ['portfolio_fit'] positive vs ['relative_strength', 'volatility_risk'] negative.
 - TEJASNET.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - RAMCOCEM.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
-- MANAPPURAM.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
+- MANAPPURAM.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - JBMA.NS: Disagreement: ['volatility_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength'] negative.
 - KIRLOSENG.NS: Disagreement: ['news_event_risk', 'portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
 - PIRAMALFIN.NS: Disagreement: ['portfolio_fit'] positive vs ['trend_following', 'relative_strength', 'volatility_risk'] negative.
@@ -519,7 +520,7 @@ HDFCLIFE.NS(49.8), SYRMA.NS(49.8), LALPATHLAB.NS(49.7), GODREJPROP.NS(49.7), GES
 - MSUMI.NS (WATCH, 68.8): Final 68.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=75, trend_following=73. Disagreement: ['trend_following', 'relative_strength', 'news_event_risk', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
 
 ## 📊 Market-data usage
-- Provider: `yfinance` · calls today: 2007 · total this month: 26128 (no API-key quota)
+- Provider: `yfinance` · calls today: 2511 · total this month: 26632 (no API-key quota)
 
 ## 🧪 Data-quality warnings
 - Already held — adding would require averaging (blocked) and reduces diversification.

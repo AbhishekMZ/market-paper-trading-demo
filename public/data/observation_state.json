@@ -5,7 +5,7 @@
       "change_pct": 0.299,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T20:44:00+05:30"
+      "updated_at": "2026-12-22T23:23:46+05:30"
     },
     "RELIANCE.NS": {
       "last_price": 1324.199951171875,
@@ -257,7 +257,7 @@
       "change_pct": 1.3976,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T20:45:16+05:30"
+      "updated_at": "2026-12-22T23:24:04+05:30"
     },
     "INDUSINDBK.NS": {
       "last_price": 992.5999755859375,
@@ -537,7 +537,7 @@
       "change_pct": -1.7761,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T20:45:41+05:30"
+      "updated_at": "2026-12-22T23:24:29+05:30"
     },
     "PFIZER.NS": {
       "last_price": 4925.2001953125,
@@ -1244,7 +1244,7 @@
       "change_pct": -1.4907,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T20:45:24+05:30"
+      "updated_at": "2026-12-22T23:24:21+05:30"
     },
     "HONASA.NS": {
       "last_price": 502.79998779296875,
@@ -1356,7 +1356,7 @@
       "change_pct": -1.0229,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T18:08:19+05:30"
+      "updated_at": "2026-12-22T23:24:12+05:30"
     },
     "CYIENT.NS": {
       "last_price": 1471.300048828125,
@@ -1433,7 +1433,7 @@
       "change_pct": 4.6959,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T20:44:17+05:30"
+      "updated_at": "2026-12-22T23:23:46+05:30"
     },
     "SAPPHIRE.NS": {
       "last_price": 242.33999633789062,
@@ -1503,7 +1503,7 @@
       "change_pct": -0.7105,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T18:08:02+05:30"
+      "updated_at": "2026-12-22T23:24:04+05:30"
     },
     "JSWINFRA.NS": {
       "last_price": 333.75,
@@ -1678,7 +1678,7 @@
       "change_pct": -5.1389,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T20:44:08+05:30"
+      "updated_at": "2026-12-22T23:23:46+05:30"
     },
     "BEML.NS": {
       "last_price": 2013.300048828125,
@@ -1804,7 +1804,7 @@
       "change_pct": -0.9424,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T20:44:59+05:30"
+      "updated_at": "2026-12-22T23:24:04+05:30"
     },
     "PCBL.NS": {
       "last_price": 347.75,
@@ -1853,7 +1853,7 @@
       "change_pct": -2.4383,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T20:44:25+05:30"
+      "updated_at": "2026-12-22T23:23:55+05:30"
     },
     "EMMVEE.NS": {
       "last_price": 339.75,
@@ -1874,7 +1874,7 @@
       "change_pct": -2.8936,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T20:45:49+05:30"
+      "updated_at": "2026-12-22T23:24:37+05:30"
     },
     "CANHLIFE.NS": {
       "last_price": 155.36000061035156,
@@ -1923,7 +1923,7 @@
       "change_pct": -2.3197,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T20:44:50+05:30"
+      "updated_at": "2026-12-22T23:24:03+05:30"
     },
     "MAXHEALTH.NS": {
       "last_price": 1068.0,
@@ -2168,7 +2168,7 @@
       "change_pct": -2.5934,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T20:44:42+05:30"
+      "updated_at": "2026-12-22T23:23:55+05:30"
     },
     "APARINDS.NS": {
       "last_price": 18016.0,
@@ -2273,14 +2273,14 @@
       "change_pct": -3.4721,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T20:45:32+05:30"
+      "updated_at": "2026-12-22T23:24:29+05:30"
     },
     "MSUMI.NS": {
       "last_price": 41.279998779296875,
       "change_pct": -1.7611,
       "news_risk_level": "NONE",
       "data_quality_verdict": "OK",
-      "updated_at": "2026-12-22T20:44:34+05:30"
+      "updated_at": "2026-12-22T23:23:55+05:30"
     },
     "LODHA.NS": {
       "last_price": 1248.0,
@@ -2325,6 +2325,6 @@
       "updated_at": "2026-12-18T22:27:06+05:30"
     }
   },
-  "last_observation_at": "2026-12-22T20:45:58+05:30",
+  "last_observation_at": "2026-12-22T23:24:37+05:30",
   "last_regime": "NEUTRAL"
 }

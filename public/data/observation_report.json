@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-22T20:45:58+05:30",
+  "as_of": "2026-12-22T23:24:37+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
-  "open_positions_observed": 10,
+  "open_positions_observed": 11,
   "triggers_this_run": 7,
-  "escalations": 2,
+  "escalations": 3,
   "actions_taken": [],
   "blocked_actions": [],
-  "throttled": 3,
+  "throttled": 2,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 412,
-    "triggers_detected": 1928,
-    "escalations_created": 1195,
+    "observation_runs": 413,
+    "triggers_detected": 1935,
+    "escalations_created": 1198,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 187,
     "emails_sent_total": 0,
-    "last_run": "2026-12-22T20:45:58+05:30",
+    "last_run": "2026-12-22T23:24:37+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -33,13 +33,13 @@
       "LEMONTREE.NS",
       "GROWW.NS",
       "MEESHO.NS",
-      "INDGN.NS",
       "PPLPHARMA.NS",
+      "MOTILALOFS.NS",
+      "THELEELA.NS",
       "360ONE.NS",
       "EIHOTEL.NS",
       "POONAWALLA.NS",
-      "CPPLUS.NS",
-      "PVRINOX.NS"
+      "CPPLUS.NS"
     ],
     "open_positions_observed": [
       "ITC.NS",
@@ -50,8 +50,9 @@
       "LEMONTREE.NS",
       "GROWW.NS",
       "MEESHO.NS",
-      "INDGN.NS",
-      "PPLPHARMA.NS"
+      "PPLPHARMA.NS",
+      "MOTILALOFS.NS",
+      "THELEELA.NS"
     ],
     "triggers": [
       {
@@ -71,9 +72,9 @@
         "recommended_next_step": "Consider trim (manual).",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_34c560e44c5b",
-        "detected_at": "2026-12-22T20:44:08+05:30"
+        "created_escalation_id": "esc_0db12a5e487e",
+        "trigger_id": "trg_f6f856261c8e",
+        "detected_at": "2026-12-22T23:23:46+05:30"
       },
       {
         "symbol": "WELSPUNLIV.NS",
@@ -92,9 +93,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_e063aaa2074e",
-        "detected_at": "2026-12-22T20:44:08+05:30"
+        "created_escalation_id": "esc_0db12a5e487e",
+        "trigger_id": "trg_40e22ecc98b4",
+        "detected_at": "2026-12-22T23:23:46+05:30"
       },
       {
         "symbol": "REDINGTON.NS",
@@ -113,9 +114,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_6e36dca804a3",
-        "detected_at": "2026-12-22T20:44:17+05:30"
+        "created_escalation_id": "esc_254b1f20a2d7",
+        "trigger_id": "trg_34013d88d3e7",
+        "detected_at": "2026-12-22T23:23:46+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
@@ -134,9 +135,9 @@
         "recommended_next_step": "SELL_REVIEW.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_a660506f43c9",
-        "detected_at": "2026-12-22T20:44:42+05:30"
+        "created_escalation_id": "esc_8dd2ea60132f",
+        "trigger_id": "trg_fc056bf127cb",
+        "detected_at": "2026-12-22T23:23:55+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
@@ -155,9 +156,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_910badc2e819",
-        "detected_at": "2026-12-22T20:44:42+05:30"
+        "created_escalation_id": "esc_8dd2ea60132f",
+        "trigger_id": "trg_1f3e36869970",
+        "detected_at": "2026-12-22T23:23:55+05:30"
       },
       {
         "symbol": "EIHOTEL.NS",
@@ -176,9 +177,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_b8ce879fb7a6",
-        "trigger_id": "trg_a402320d841d",
-        "detected_at": "2026-12-22T20:45:32+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_a8f7c88eaf17",
+        "detected_at": "2026-12-22T23:24:29+05:30"
       },
       {
         "symbol": "CPPLUS.NS",
@@ -197,69 +198,98 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_4b9d1af028f0",
-        "trigger_id": "trg_4c78f4f1150d",
-        "detected_at": "2026-12-22T20:45:49+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_2894a04a0873",
+        "detected_at": "2026-12-22T23:24:37+05:30"
       }
     ],
     "throttled": [
       {
-        "symbol": "LEMONTREE.NS",
-        "trigger": "SOFT_LOSS_REVIEW",
+        "symbol": "EIHOTEL.NS",
+        "trigger": "GAP_MOVE",
         "reason": "cooldown"
       },
       {
-        "symbol": "WELSPUNLIV.NS",
-        "trigger": "PROFIT_REVIEW",
-        "reason": "cooldown"
-      },
-      {
-        "symbol": "REDINGTON.NS",
+        "symbol": "CPPLUS.NS",
         "trigger": "GAP_MOVE",
         "reason": "cooldown"
       }
     ],
     "escalations": [
       {
-        "symbol": "EIHOTEL.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -3.5% vs previous close.",
+        "symbol": "LEMONTREE.NS",
+        "severity": "MEDIUM",
+        "action_type": "SELL_REVIEW",
+        "reason": "Held position at -8.0% breaches soft-loss -7%.",
         "trigger_ids": [
-          "trg_a402320d841d"
+          "trg_fc056bf127cb",
+          "trg_1f3e36869970"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
         "focused_analysis_result": null,
-        "manual_review_required": false,
+        "manual_review_required": true,
         "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_b8ce879fb7a6",
-        "created_at": "2026-12-22T20:45:58+05:30",
-        "expires_at": "2026-12-22T20:45:58+05:30"
+        "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+        "escalation_id": "esc_8dd2ea60132f",
+        "created_at": "2026-12-22T23:24:37+05:30",
+        "expires_at": "2026-12-22T23:24:37+05:30"
       },
       {
-        "symbol": "CPPLUS.NS",
+        "symbol": "WELSPUNLIV.NS",
         "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -2.9% vs previous close.",
+        "action_type": "TRIM_REVIEW",
+        "reason": "Held position up 13.9% — review for trimming.",
         "trigger_ids": [
-          "trg_4c78f4f1150d"
+          "trg_f6f856261c8e",
+          "trg_40e22ecc98b4"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
         "focused_analysis_result": null,
+        "manual_review_required": true,
+        "email_sent": false,
+        "final_decision": "Profit-review — consider trimming (manual).",
+        "escalation_id": "esc_0db12a5e487e",
+        "created_at": "2026-12-22T23:24:37+05:30",
+        "expires_at": "2026-12-22T23:24:37+05:30"
+      },
+      {
+        "symbol": "REDINGTON.NS",
+        "severity": "LOW",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Gap +4.7% vs previous close.",
+        "trigger_ids": [
+          "trg_34013d88d3e7"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": true,
+        "focused_analysis_result": {
+          "symbol": "REDINGTON.NS",
+          "score": 39.9,
+          "label": "DO_NOT_BUY",
+          "previous_label": null,
+          "valid_opportunity": false,
+          "action_allowed": false,
+          "manual_review": false,
+          "blocked_by": null,
+          "news_risk_level": "NONE",
+          "data_quality_verdict": "OK",
+          "market_regime": "NEUTRAL",
+          "reason": "Final 39.9/100 -> DO_NOT_BUY [regime NEUTRAL]. Top: mean_reversion=68, news_event_risk=65, volatility_risk=56. Disagreement: ['mean_reversion', 'news_event_risk'] positive vs ['trend_following', 'relative_strength', 'portfolio_fit'] negative.",
+          "strengthened": false
+        },
         "manual_review_required": false,
         "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_4b9d1af028f0",
-        "created_at": "2026-12-22T20:45:58+05:30",
-        "expires_at": "2026-12-22T20:45:58+05:30"
+        "final_decision": "Focused re-analysis: DO_NOT_BUY — not a buy.",
+        "escalation_id": "esc_254b1f20a2d7",
+        "created_at": "2026-12-22T23:24:37+05:30",
+        "expires_at": "2026-12-22T23:24:37+05:30"
       }
     ],
     "actions_taken": [],
     "blocked_actions": [],
     "emails_sent": 0,
-    "as_of": "2026-12-22T20:43:51+05:30"
+    "as_of": "2026-12-22T23:23:37+05:30"
   }
 }
