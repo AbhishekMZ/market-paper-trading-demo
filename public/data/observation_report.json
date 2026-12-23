@@ -1,24 +1,30 @@
 {
-  "as_of": "2026-12-23T20:35:10+05:30",
+  "as_of": "2026-12-23T23:15:53+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
-  "open_positions_observed": 11,
-  "triggers_this_run": 4,
-  "escalations": 0,
+  "open_positions_observed": 12,
+  "triggers_this_run": 5,
+  "escalations": 4,
   "actions_taken": [],
-  "blocked_actions": [],
-  "throttled": 3,
+  "blocked_actions": [
+    {
+      "symbol": "GROWW.NS",
+      "blocked_by": "RISK_OR_LIMITS",
+      "trigger": "BUY_CANDIDATE_RECHECK"
+    }
+  ],
+  "throttled": 0,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 416,
-    "triggers_detected": 1952,
-    "escalations_created": 1205,
+    "observation_runs": 417,
+    "triggers_detected": 1957,
+    "escalations_created": 1209,
     "paper_actions_from_triggers": 1,
-    "blocked_actions_from_triggers": 189,
+    "blocked_actions_from_triggers": 190,
     "emails_sent_total": 0,
-    "last_run": "2026-12-23T20:35:10+05:30",
+    "last_run": "2026-12-23T23:15:53+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -35,11 +41,11 @@
       "MEESHO.NS",
       "PPLPHARMA.NS",
       "POONAWALLA.NS",
-      "MOTILALOFS.NS",
+      "THELEELA.NS",
+      "ITCHOTELS.NS",
       "AUROPHARMA.NS",
       "PERSISTENT.NS",
-      "CYIENT.NS",
-      "FSL.NS"
+      "CYIENT.NS"
     ],
     "open_positions_observed": [
       "ITC.NS",
@@ -52,7 +58,8 @@
       "MEESHO.NS",
       "PPLPHARMA.NS",
       "POONAWALLA.NS",
-      "MOTILALOFS.NS"
+      "THELEELA.NS",
+      "ITCHOTELS.NS"
     ],
     "triggers": [
       {
@@ -72,9 +79,9 @@
         "recommended_next_step": "Consider trim (manual).",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_0ea56e881c36",
-        "detected_at": "2026-12-23T20:33:18+05:30"
+        "created_escalation_id": "esc_e2f0a6150a17",
+        "trigger_id": "trg_5289157dc4ef",
+        "detected_at": "2026-12-23T23:15:01+05:30"
       },
       {
         "symbol": "WELSPUNLIV.NS",
@@ -93,9 +100,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_4caf752d4073",
-        "detected_at": "2026-12-23T20:33:18+05:30"
+        "created_escalation_id": "esc_e2f0a6150a17",
+        "trigger_id": "trg_e7b42a843aac",
+        "detected_at": "2026-12-23T23:15:01+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
@@ -114,9 +121,9 @@
         "recommended_next_step": "SELL_REVIEW.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_e413b8dd089c",
-        "detected_at": "2026-12-23T20:33:54+05:30"
+        "created_escalation_id": "esc_c6096578fd99",
+        "trigger_id": "trg_8cc35f6f972a",
+        "detected_at": "2026-12-23T23:15:10+05:30"
       },
       {
         "symbol": "GROWW.NS",
@@ -135,32 +142,145 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_66bff016a9f6",
-        "detected_at": "2026-12-23T20:34:02+05:30"
+        "created_escalation_id": "esc_2ccbaac7746f",
+        "trigger_id": "trg_1ab69821c37e",
+        "detected_at": "2026-12-23T23:15:18+05:30"
+      },
+      {
+        "symbol": "ITCHOTELS.NS",
+        "trigger_type": "LARGE_MOVE",
+        "severity": "HIGH",
+        "reason": "Moved +20.3% since last observation.",
+        "company_name": "ITCHOTELS.NS",
+        "status": "DETECTED",
+        "source": "observation",
+        "price_at_detection": 197.52000427246094,
+        "previous_price": null,
+        "change_pct": 20.34,
+        "market_regime": "NEUTRAL",
+        "news_event_ids": [],
+        "data_quality_flags": [],
+        "recommended_next_step": "",
+        "requires_focused_analysis": true,
+        "blocks_action": false,
+        "created_escalation_id": "esc_200d46ebd8fd",
+        "trigger_id": "trg_5bf6e7313fa2",
+        "detected_at": "2026-12-23T23:15:36+05:30"
       }
     ],
-    "throttled": [
+    "throttled": [],
+    "escalations": [
+      {
+        "symbol": "ITCHOTELS.NS",
+        "severity": "HIGH",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Moved +20.3% since last observation.",
+        "trigger_ids": [
+          "trg_5bf6e7313fa2"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": true,
+        "focused_analysis_result": {
+          "symbol": "ITCHOTELS.NS",
+          "score": 68.8,
+          "label": "WATCH",
+          "previous_label": null,
+          "valid_opportunity": false,
+          "action_allowed": false,
+          "manual_review": false,
+          "blocked_by": null,
+          "news_risk_level": "NONE",
+          "data_quality_verdict": "OK",
+          "market_regime": "NEUTRAL",
+          "reason": "Final 68.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=91, news_event_risk=65. Disagreement: ['trend_following', 'relative_strength'] positive vs ['portfolio_fit'] negative.",
+          "strengthened": false
+        },
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Focused re-analysis: WATCH — not a buy.",
+        "escalation_id": "esc_200d46ebd8fd",
+        "created_at": "2026-12-23T23:15:53+05:30",
+        "expires_at": "2026-12-23T23:15:53+05:30"
+      },
       {
         "symbol": "LEMONTREE.NS",
-        "trigger": "SOFT_LOSS_REVIEW",
-        "reason": "cooldown"
+        "severity": "MEDIUM",
+        "action_type": "SELL_REVIEW",
+        "reason": "Held position at -7.3% breaches soft-loss -7%.",
+        "trigger_ids": [
+          "trg_8cc35f6f972a"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": false,
+        "focused_analysis_result": null,
+        "manual_review_required": true,
+        "email_sent": false,
+        "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+        "escalation_id": "esc_c6096578fd99",
+        "created_at": "2026-12-23T23:15:53+05:30",
+        "expires_at": "2026-12-23T23:15:53+05:30"
       },
       {
         "symbol": "WELSPUNLIV.NS",
-        "trigger": "PROFIT_REVIEW",
-        "reason": "cooldown"
+        "severity": "LOW",
+        "action_type": "TRIM_REVIEW",
+        "reason": "Held position up 18.9% — review for trimming.",
+        "trigger_ids": [
+          "trg_5289157dc4ef",
+          "trg_e7b42a843aac"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": false,
+        "focused_analysis_result": null,
+        "manual_review_required": true,
+        "email_sent": false,
+        "final_decision": "Profit-review — consider trimming (manual).",
+        "escalation_id": "esc_e2f0a6150a17",
+        "created_at": "2026-12-23T23:15:53+05:30",
+        "expires_at": "2026-12-23T23:15:53+05:30"
       },
       {
         "symbol": "GROWW.NS",
-        "trigger": "GAP_MOVE",
-        "reason": "cooldown"
+        "severity": "LOW",
+        "action_type": "BLOCKED_BY_RISK",
+        "reason": "Gap +3.1% vs previous close.",
+        "trigger_ids": [
+          "trg_1ab69821c37e"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": true,
+        "focused_analysis_result": {
+          "symbol": "GROWW.NS",
+          "score": 73.7,
+          "label": "BUY_SMALL_PAPER",
+          "previous_label": null,
+          "valid_opportunity": true,
+          "action_allowed": true,
+          "manual_review": false,
+          "blocked_by": null,
+          "news_risk_level": "NONE",
+          "data_quality_verdict": "OK",
+          "market_regime": "NEUTRAL",
+          "reason": "Final 73.7/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
+          "strengthened": false
+        },
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Qualified on score but blocked by risk/limits at execution.",
+        "escalation_id": "esc_2ccbaac7746f",
+        "created_at": "2026-12-23T23:15:53+05:30",
+        "expires_at": "2026-12-23T23:15:53+05:30"
       }
     ],
-    "escalations": [],
     "actions_taken": [],
-    "blocked_actions": [],
+    "blocked_actions": [
+      {
+        "symbol": "GROWW.NS",
+        "blocked_by": "RISK_OR_LIMITS",
+        "trigger": "BUY_CANDIDATE_RECHECK"
+      }
+    ],
     "emails_sent": 0,
-    "as_of": "2026-12-23T20:33:01+05:30"
+    "as_of": "2026-12-23T23:14:52+05:30"
   }
 }
