@@ -1,30 +1,24 @@
 {
-  "as_of": "2026-12-23T19:42:38+05:30",
+  "as_of": "2026-12-23T20:35:10+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 11,
   "triggers_this_run": 4,
-  "escalations": 2,
+  "escalations": 0,
   "actions_taken": [],
-  "blocked_actions": [
-    {
-      "symbol": "GROWW.NS",
-      "blocked_by": "RISK_OR_LIMITS",
-      "trigger": "BUY_CANDIDATE_RECHECK"
-    }
-  ],
-  "throttled": 1,
+  "blocked_actions": [],
+  "throttled": 3,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 415,
-    "triggers_detected": 1948,
+    "observation_runs": 416,
+    "triggers_detected": 1952,
     "escalations_created": 1205,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 189,
     "emails_sent_total": 0,
-    "last_run": "2026-12-23T19:42:38+05:30",
+    "last_run": "2026-12-23T20:35:10+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -78,9 +72,9 @@
         "recommended_next_step": "Consider trim (manual).",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_64450d442680",
-        "trigger_id": "trg_5a19161c30fc",
-        "detected_at": "2026-12-23T19:41:55+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_0ea56e881c36",
+        "detected_at": "2026-12-23T20:33:18+05:30"
       },
       {
         "symbol": "WELSPUNLIV.NS",
@@ -99,9 +93,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_64450d442680",
-        "trigger_id": "trg_3899748bcf09",
-        "detected_at": "2026-12-23T19:41:55+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_4caf752d4073",
+        "detected_at": "2026-12-23T20:33:18+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
@@ -121,8 +115,8 @@
         "requires_focused_analysis": false,
         "blocks_action": false,
         "created_escalation_id": null,
-        "trigger_id": "trg_76ee116b1669",
-        "detected_at": "2026-12-23T19:42:04+05:30"
+        "trigger_id": "trg_e413b8dd089c",
+        "detected_at": "2026-12-23T20:33:54+05:30"
       },
       {
         "symbol": "GROWW.NS",
@@ -141,9 +135,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_2c190b73c6aa",
-        "trigger_id": "trg_9289264955ff",
-        "detected_at": "2026-12-23T19:42:12+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_66bff016a9f6",
+        "detected_at": "2026-12-23T20:34:02+05:30"
       }
     ],
     "throttled": [
@@ -151,70 +145,22 @@
         "symbol": "LEMONTREE.NS",
         "trigger": "SOFT_LOSS_REVIEW",
         "reason": "cooldown"
-      }
-    ],
-    "escalations": [
+      },
       {
         "symbol": "WELSPUNLIV.NS",
-        "severity": "LOW",
-        "action_type": "TRIM_REVIEW",
-        "reason": "Held position up 18.9% — review for trimming.",
-        "trigger_ids": [
-          "trg_5a19161c30fc",
-          "trg_3899748bcf09"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": true,
-        "email_sent": false,
-        "final_decision": "Profit-review — consider trimming (manual).",
-        "escalation_id": "esc_64450d442680",
-        "created_at": "2026-12-23T19:42:38+05:30",
-        "expires_at": "2026-12-23T19:42:38+05:30"
+        "trigger": "PROFIT_REVIEW",
+        "reason": "cooldown"
       },
       {
         "symbol": "GROWW.NS",
-        "severity": "LOW",
-        "action_type": "BLOCKED_BY_RISK",
-        "reason": "Gap +3.1% vs previous close.",
-        "trigger_ids": [
-          "trg_9289264955ff"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "GROWW.NS",
-          "score": 73.7,
-          "label": "BUY_SMALL_PAPER",
-          "previous_label": null,
-          "valid_opportunity": true,
-          "action_allowed": true,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 73.7/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
-          "strengthened": false
-        },
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Qualified on score but blocked by risk/limits at execution.",
-        "escalation_id": "esc_2c190b73c6aa",
-        "created_at": "2026-12-23T19:42:38+05:30",
-        "expires_at": "2026-12-23T19:42:38+05:30"
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
       }
     ],
+    "escalations": [],
     "actions_taken": [],
-    "blocked_actions": [
-      {
-        "symbol": "GROWW.NS",
-        "blocked_by": "RISK_OR_LIMITS",
-        "trigger": "BUY_CANDIDATE_RECHECK"
-      }
-    ],
+    "blocked_actions": [],
     "emails_sent": 0,
-    "as_of": "2026-12-23T19:41:46+05:30"
+    "as_of": "2026-12-23T20:33:01+05:30"
   }
 }
