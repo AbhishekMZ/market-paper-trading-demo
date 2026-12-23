@@ -1,41 +1,5 @@
 [
   {
-    "symbol": "REDINGTON.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -4.5% since last observation.",
-    "trigger_ids": [
-      "trg_46b6ad2e7818"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_a35bc02bd3aa",
-    "created_at": "2026-12-11T09:19:11+05:30",
-    "expires_at": "2026-12-11T09:19:11+05:30"
-  },
-  {
-    "symbol": "ICICIBANK.NS",
-    "severity": "HIGH",
-    "action_type": "BLOCKED_BY_NEWS",
-    "reason": "High-risk adverse news.",
-    "trigger_ids": [
-      "trg_2082e448c907"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Adverse news — buy blocked.",
-    "escalation_id": "esc_82fb033ecd4e",
-    "created_at": "2026-12-12T03:17:50+05:30",
-    "expires_at": "2026-12-12T03:17:50+05:30"
-  },
-  {
     "symbol": "HDFCBANK.NS",
     "severity": "HIGH",
     "action_type": "BLOCKED_BY_NEWS",
@@ -2523,5 +2487,56 @@
     "escalation_id": "esc_f9e2bcbf7725",
     "created_at": "2026-12-23T18:07:47+05:30",
     "expires_at": "2026-12-23T18:07:47+05:30"
+  },
+  {
+    "symbol": "WELSPUNLIV.NS",
+    "severity": "LOW",
+    "action_type": "TRIM_REVIEW",
+    "reason": "Held position up 18.9% — review for trimming.",
+    "trigger_ids": [
+      "trg_5a19161c30fc",
+      "trg_3899748bcf09"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "Profit-review — consider trimming (manual).",
+    "escalation_id": "esc_64450d442680",
+    "created_at": "2026-12-23T19:42:38+05:30",
+    "expires_at": "2026-12-23T19:42:38+05:30"
+  },
+  {
+    "symbol": "GROWW.NS",
+    "severity": "LOW",
+    "action_type": "BLOCKED_BY_RISK",
+    "reason": "Gap +3.1% vs previous close.",
+    "trigger_ids": [
+      "trg_9289264955ff"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "GROWW.NS",
+      "score": 73.7,
+      "label": "BUY_SMALL_PAPER",
+      "previous_label": null,
+      "valid_opportunity": true,
+      "action_allowed": true,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 73.7/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
+      "strengthened": false
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Qualified on score but blocked by risk/limits at execution.",
+    "escalation_id": "esc_2c190b73c6aa",
+    "created_at": "2026-12-23T19:42:38+05:30",
+    "expires_at": "2026-12-23T19:42:38+05:30"
   }
 ]
