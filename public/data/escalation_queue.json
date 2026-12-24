@@ -1,5 +1,95 @@
 [
   {
+    "symbol": "URBANCO.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.0% vs previous close.",
+    "trigger_ids": [
+      "trg_94bf0778865e"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_7498572bd25a",
+    "created_at": "2026-12-24T23:09:58+05:30",
+    "expires_at": "2026-12-24T23:09:58+05:30"
+  },
+  {
+    "symbol": "REDINGTON.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.4% vs previous close.",
+    "trigger_ids": [
+      "trg_117a69484b0c"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_7559cf155284",
+    "created_at": "2026-12-24T23:09:58+05:30",
+    "expires_at": "2026-12-24T23:09:58+05:30"
+  },
+  {
+    "symbol": "WELSPUNLIV.NS",
+    "severity": "LOW",
+    "action_type": "TRIM_REVIEW",
+    "reason": "Held position up 16.4% — review for trimming.",
+    "trigger_ids": [
+      "trg_d3479683fc50"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "Profit-review — consider trimming (manual).",
+    "escalation_id": "esc_c47170c17d13",
+    "created_at": "2026-12-24T23:09:58+05:30",
+    "expires_at": "2026-12-24T23:09:58+05:30"
+  },
+  {
+    "symbol": "DLF.NS",
+    "severity": "MEDIUM",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved -3.0% since last observation.",
+    "trigger_ids": [
+      "trg_e62733895de0"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_88b2249385bb",
+    "created_at": "2026-12-24T23:09:58+05:30",
+    "expires_at": "2026-12-24T23:09:58+05:30"
+  },
+  {
+    "symbol": "LEMONTREE.NS",
+    "severity": "MEDIUM",
+    "action_type": "SELL_REVIEW",
+    "reason": "Held position at -8.5% breaches soft-loss -7%.",
+    "trigger_ids": [
+      "trg_44e25a72c7dd"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+    "escalation_id": "esc_1b8232eb1438",
+    "created_at": "2026-12-24T23:09:58+05:30",
+    "expires_at": "2026-12-24T23:09:58+05:30"
+  },
+  {
     "symbol": "COFORGE.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2406,109 +2496,5 @@
     "escalation_id": "esc_d34bec343dc8",
     "created_at": "2026-12-15T13:15:54+05:30",
     "expires_at": "2026-12-15T13:15:54+05:30"
-  },
-  {
-    "symbol": "CYIENT.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.2% vs previous close.",
-    "trigger_ids": [
-      "trg_04f52c2764aa"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_bd5beaf1e745",
-    "created_at": "2026-12-15T09:29:57+05:30",
-    "expires_at": "2026-12-15T09:29:57+05:30"
-  },
-  {
-    "symbol": "DRREDDY.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.5% vs previous close.",
-    "trigger_ids": [
-      "trg_4ba7f4615589"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_01efd90c69dc",
-    "created_at": "2026-12-15T06:57:58+05:30",
-    "expires_at": "2026-12-15T06:57:58+05:30"
-  },
-  {
-    "symbol": "WELSPUNLIV.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -2.6% vs previous close.",
-    "trigger_ids": [
-      "trg_1ef6a07c3e4b"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_801aaf88ff73",
-    "created_at": "2026-12-15T06:57:58+05:30",
-    "expires_at": "2026-12-15T06:57:58+05:30"
-  },
-  {
-    "symbol": "ENGINERSIN.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +6.1% since last observation.",
-    "trigger_ids": [
-      "trg_4e703ef1b508"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "ENGINERSIN.NS",
-      "score": 68.7,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 68.7/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=81, portfolio_fit=80, trend_following=71.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_86295db6b988",
-    "created_at": "2026-12-15T06:57:58+05:30",
-    "expires_at": "2026-12-15T06:57:58+05:30"
-  },
-  {
-    "symbol": "GESHIP.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -2.5% vs previous close.",
-    "trigger_ids": [
-      "trg_8fa4135eac0d"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_b0b41066a8dc",
-    "created_at": "2026-12-15T03:33:58+05:30",
-    "expires_at": "2026-12-15T03:33:58+05:30"
   }
 ]

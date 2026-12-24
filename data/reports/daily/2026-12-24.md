@@ -7,20 +7,19 @@
 
 ## 💰 Portfolio (fake money)
 - Total value: **INR9,305.17** (started INR10,000.00)
-- Cash: INR78.37 · Holdings: INR9,226.80
+- Cash: INR8.15 · Holdings: INR9,297.02
 - Realized P&L: INR-704.61 · Unrealized: INR9.78
 - Total return: -6.95% · Max drawdown: -10.38%
-- Monthly budget: deployed INR58,337.28 / INR100,000.00 · buys 69/250
-- **Cost-adjusted** net realized: INR-1,178.53 (est. costs INR221.64)
+- Monthly budget: deployed INR60,442.60 / INR100,000.00 · buys 71/250
+- **Cost-adjusted** net realized: INR-1,185.70 (est. costs INR228.81)
 
 ## ✅ Top paper-buy candidates
 - **ACUTAAS.NS** score 81.2 (LOW risk) — Final 81.2/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=100, trend_following=96.
+- **MEESHO.NS** score 79.1 (LOW risk) — Final 79.1/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=97, trend_following=86.
 - **ATHERENERG.NS** score 78.6 (LOW risk) — Final 78.6/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, portfolio_fit=80.
 - **MOTILALOFS.NS** score 76.5 (LOW risk) — Final 76.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, volatility_risk=93. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
 - **ABDL.NS** score 76.3 (LOW risk) — Final 76.3/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, portfolio_fit=80.
 - **HAL.NS** score 75.5 (LOW risk) — Final 75.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, portfolio_fit=80.
-- **THELEELA.NS** score 75.5 (LOW risk) — Final 75.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=97, portfolio_fit=80.
-- **MEESHO.NS** score 75.5 (LOW risk) — Final 75.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=97, trend_following=86. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
 - **BSE.NS** score 75.1 (LOW risk) — Final 75.1/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=98, portfolio_fit=80.
 - **MCX.NS** score 75.0 (LOW risk) — Final 75.0/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=83, portfolio_fit=80.
 - **SAILIFE.NS** score 74.8 (LOW risk) — Final 74.8/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, portfolio_fit=80.
@@ -42,6 +41,7 @@
 - **MANKIND.NS** score 72.0 (LOW risk) — Final 72.0/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: volatility_risk=94, trend_following=84, portfolio_fit=80.
 - **ASAHIINDIA.NS** score 71.9 (LOW risk) — Final 71.9/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, volatility_risk=69.
 - **LAURUSLABS.NS** score 71.9 (LOW risk) — Final 71.9/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
+- **THELEELA.NS** score 71.9 (LOW risk) — Final 71.9/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=97, news_event_risk=65. Disagreement: ['trend_following', 'relative_strength', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.
 - **EICHERMOT.NS** score 71.5 (LOW risk) — Final 71.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: volatility_risk=89, portfolio_fit=80, trend_following=77.
 - **AEGISVOPAK.NS** score 71.4 (LOW risk) — Final 71.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: volatility_risk=97, trend_following=87, portfolio_fit=80.
 - **TRENT.NS** score 71.4 (LOW risk) — Final 71.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, volatility_risk=78.
@@ -59,9 +59,9 @@
 
 ## 🧾 Paper trades executed this run
 - SELL MOTILALOFS.NS x1 @ INR1,289.40 → FILLED (Paper EXIT filled.)
-- SELL MEESHO.NS x3 @ INR266.50 → FILLED (Paper EXIT filled.)
-- BUY MOTILALOFS.NS x1 @ INR1,289.40 → FILLED (Paper BUY filled at limit price.)
-- BUY THELEELA.NS x1 @ INR745.70 → FILLED (Paper BUY filled at limit price.)
+- SELL THELEELA.NS x1 @ INR745.70 → FILLED (Paper EXIT filled.)
+- BUY MEESHO.NS x7 @ INR266.50 → FILLED (Paper BUY filled at limit price.)
+- BUY GROWW.NS x1 @ INR239.82 → FILLED (Paper BUY filled at limit price.)
 
 ## ⚠️ Positions under review (no auto-sell)
 - LEMONTREE.NS: -8.51% → SELL_REVIEW (LEMONTREE.NS at -8.51% breaches the -7% review level. No automatic sell — flagged for manual review.)
@@ -83,11 +83,11 @@ EXIDEIND.NS(49.9), GRANULES.NS(49.9), KIMS.NS(49.9), LALPATHLAB.NS(49.7), ADANIP
 
 ## ❗ Strategy conflicts
 - MOTILALOFS.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
-- MEESHO.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
 - GROWW.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
 - FORCEMOT.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
 - PPLPHARMA.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative.
 - LAURUSLABS.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
+- THELEELA.NS: Disagreement: ['trend_following', 'relative_strength', 'volatility_risk'] positive vs ['portfolio_fit'] negative.
 - HONASA.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 - NAVINFLUOR.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative.
 - CRAFTSMAN.NS: Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative.
@@ -514,7 +514,7 @@ EXIDEIND.NS(49.9), GRANULES.NS(49.9), KIMS.NS(49.9), LALPATHLAB.NS(49.7), ADANIP
 - BANKBARODA.NS (WATCH, 69.2): Final 69.2/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.
 
 ## 📊 Market-data usage
-- Provider: `yfinance` · calls today: 1505 · total this month: 30146 (no API-key quota)
+- Provider: `yfinance` · calls today: 2009 · total this month: 30650 (no API-key quota)
 
 ## 🧪 Data-quality warnings
 - Already held — adding would require averaging (blocked) and reduces diversification.

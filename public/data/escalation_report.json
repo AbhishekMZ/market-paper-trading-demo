@@ -1,7 +1,98 @@
 {
-  "as_of": "2026-12-24T20:33:09+05:30",
+  "as_of": "2026-12-24T23:09:58+05:30",
   "checkpoint": "close",
-  "open_escalations": [],
+  "open_escalations": [
+    {
+      "symbol": "LEMONTREE.NS",
+      "severity": "MEDIUM",
+      "action_type": "SELL_REVIEW",
+      "reason": "Held position at -8.5% breaches soft-loss -7%.",
+      "trigger_ids": [
+        "trg_44e25a72c7dd"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": true,
+      "email_sent": false,
+      "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+      "escalation_id": "esc_1b8232eb1438",
+      "created_at": "2026-12-24T23:09:58+05:30",
+      "expires_at": "2026-12-24T23:09:58+05:30"
+    },
+    {
+      "symbol": "DLF.NS",
+      "severity": "MEDIUM",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved -3.0% since last observation.",
+      "trigger_ids": [
+        "trg_e62733895de0"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_88b2249385bb",
+      "created_at": "2026-12-24T23:09:58+05:30",
+      "expires_at": "2026-12-24T23:09:58+05:30"
+    },
+    {
+      "symbol": "WELSPUNLIV.NS",
+      "severity": "LOW",
+      "action_type": "TRIM_REVIEW",
+      "reason": "Held position up 16.4% — review for trimming.",
+      "trigger_ids": [
+        "trg_d3479683fc50"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": true,
+      "email_sent": false,
+      "final_decision": "Profit-review — consider trimming (manual).",
+      "escalation_id": "esc_c47170c17d13",
+      "created_at": "2026-12-24T23:09:58+05:30",
+      "expires_at": "2026-12-24T23:09:58+05:30"
+    },
+    {
+      "symbol": "REDINGTON.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -3.4% vs previous close.",
+      "trigger_ids": [
+        "trg_117a69484b0c"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_7559cf155284",
+      "created_at": "2026-12-24T23:09:58+05:30",
+      "expires_at": "2026-12-24T23:09:58+05:30"
+    },
+    {
+      "symbol": "URBANCO.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -3.0% vs previous close.",
+      "trigger_ids": [
+        "trg_94bf0778865e"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_7498572bd25a",
+      "created_at": "2026-12-24T23:09:58+05:30",
+      "expires_at": "2026-12-24T23:09:58+05:30"
+    }
+  ],
   "actions_taken": [],
   "blocked_actions": []
 }
