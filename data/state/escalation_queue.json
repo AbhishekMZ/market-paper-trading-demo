@@ -1,73 +1,5 @@
 [
   {
-    "symbol": "WELSPUNLIV.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -2.6% vs previous close.",
-    "trigger_ids": [
-      "trg_6bdd6c4bc838"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_c9b92ac1c1b9",
-    "created_at": "2026-12-15T03:27:30+05:30",
-    "expires_at": "2026-12-15T03:27:30+05:30"
-  },
-  {
-    "symbol": "DRREDDY.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.5% vs previous close.",
-    "trigger_ids": [
-      "trg_065a94406253"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_2bc0facc8f1c",
-    "created_at": "2026-12-15T03:27:30+05:30",
-    "expires_at": "2026-12-15T03:27:30+05:30"
-  },
-  {
-    "symbol": "THELEELA.NS",
-    "severity": "LOW",
-    "action_type": "BLOCKED_BY_RISK",
-    "reason": "Gap +2.9% vs previous close.",
-    "trigger_ids": [
-      "trg_a0d588a85315"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "THELEELA.NS",
-      "score": 75.9,
-      "label": "BUY_SMALL_PAPER",
-      "previous_label": null,
-      "valid_opportunity": true,
-      "action_allowed": true,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 75.9/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, volatility_risk=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Qualified on score but blocked by risk/limits at execution.",
-    "escalation_id": "esc_f23c68d03c34",
-    "created_at": "2026-12-15T03:33:58+05:30",
-    "expires_at": "2026-12-15T03:33:58+05:30"
-  },
-  {
     "symbol": "GESHIP.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2524,5 +2456,59 @@
     "escalation_id": "esc_94a285609bc9",
     "created_at": "2026-12-24T18:08:01+05:30",
     "expires_at": "2026-12-24T18:08:01+05:30"
+  },
+  {
+    "symbol": "REDINGTON.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.4% vs previous close.",
+    "trigger_ids": [
+      "trg_34ef238ea0c8"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_1c8fee1bdca6",
+    "created_at": "2026-12-24T19:49:42+05:30",
+    "expires_at": "2026-12-24T19:49:42+05:30"
+  },
+  {
+    "symbol": "URBANCO.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.0% vs previous close.",
+    "trigger_ids": [
+      "trg_f1c1e42cf56d"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_9e18b363b7e5",
+    "created_at": "2026-12-24T19:49:42+05:30",
+    "expires_at": "2026-12-24T19:49:42+05:30"
+  },
+  {
+    "symbol": "COFORGE.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -4.7% vs previous close.",
+    "trigger_ids": [
+      "trg_cb3635dc03d4"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_b509f19564fe",
+    "created_at": "2026-12-24T19:49:42+05:30",
+    "expires_at": "2026-12-24T19:49:42+05:30"
   }
 ]

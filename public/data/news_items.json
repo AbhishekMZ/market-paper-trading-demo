@@ -7,8 +7,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/olectra-greentech-ltd-bom-532439-010339262.html",
     "summary": "",
     "published_at": "2026-06-03T01:03:39+00:00",
-    "fetched_at": "2026-12-24T12:16:43.313523+00:00",
-    "age_hours": 4907.22,
+    "fetched_at": "2026-12-24T13:58:21.482225+00:00",
+    "age_hours": 4908.91,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -18,7 +18,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "OLECTRA.NS",
@@ -28,8 +28,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/olectra-greentech-ltd-bom-532439-170328926.html",
     "summary": "",
     "published_at": "2026-11-13T17:03:28+00:00",
-    "fetched_at": "2026-12-24T12:16:43.313493+00:00",
-    "age_hours": 979.22,
+    "fetched_at": "2026-12-24T13:58:21.482193+00:00",
+    "age_hours": 980.91,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -41,7 +41,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "HOMEFIRST.NS",
@@ -51,8 +51,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/home-first-finance-co-india-010237261.html",
     "summary": "",
     "published_at": "2026-07-30T01:02:37+00:00",
-    "fetched_at": "2026-12-24T11:57:13.435521+00:00",
-    "age_hours": 3538.91,
+    "fetched_at": "2026-12-24T13:39:36.906138+00:00",
+    "age_hours": 3540.62,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -62,7 +62,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "HOMEFIRST.NS",
@@ -72,8 +72,8 @@
     "url": "https://finance.yahoo.com/real-estate/articles/investors-got-wrong-home-first-131412225.html",
     "summary": "",
     "published_at": "2026-12-09T13:14:12+00:00",
-    "fetched_at": "2026-12-24T11:57:13.435504+00:00",
-    "age_hours": 358.72,
+    "fetched_at": "2026-12-24T13:39:36.906121+00:00",
+    "age_hours": 360.42,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -83,7 +83,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "LICHSGFIN.NS",
@@ -93,8 +93,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/lic-housing-finance-ltd-bom-130022219.html",
     "summary": "",
     "published_at": "2026-05-14T13:00:22+00:00",
-    "fetched_at": "2026-12-24T12:08:44.470985+00:00",
-    "age_hours": 5375.14,
+    "fetched_at": "2026-12-24T13:50:06.997115+00:00",
+    "age_hours": 5376.83,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -104,7 +104,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "LICHSGFIN.NS",
@@ -114,8 +114,8 @@
     "url": "https://finance.yahoo.com/real-estate/articles/lic-housing-finance-ltd-bom-030514025.html",
     "summary": "",
     "published_at": "2026-11-03T03:05:14+00:00",
-    "fetched_at": "2026-12-24T12:08:44.470962+00:00",
-    "age_hours": 1233.06,
+    "fetched_at": "2026-12-24T13:50:06.997091+00:00",
+    "age_hours": 1234.75,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -125,7 +125,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "LICHSGFIN.NS",
@@ -135,8 +135,8 @@
     "url": "https://www.retailbankerinternational.com/news/lic-reconsider-banking-entry/",
     "summary": "",
     "published_at": "2026-11-10T11:48:43+00:00",
-    "fetched_at": "2026-12-24T12:08:44.470945+00:00",
-    "age_hours": 1056.33,
+    "fetched_at": "2026-12-24T13:50:06.997074+00:00",
+    "age_hours": 1058.02,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -150,7 +150,7 @@
       "ban"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SJVN.NS",
@@ -160,8 +160,8 @@
     "url": "https://finance.yahoo.com/sectors/energy/articles/sjvn-ltd-bom-533206-q4-030039616.html",
     "summary": "",
     "published_at": "2026-05-23T03:00:39+00:00",
-    "fetched_at": "2026-12-24T12:23:06.478253+00:00",
-    "age_hours": 5169.37,
+    "fetched_at": "2026-12-24T14:05:11.194711+00:00",
+    "age_hours": 5171.08,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.664,
@@ -176,7 +176,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SJVN.NS",
@@ -186,8 +186,8 @@
     "url": "https://www.power-technology.com/news/tata-power-commissions-solar-plant-rajasthan/",
     "summary": "",
     "published_at": "2026-08-24T14:14:12+00:00",
-    "fetched_at": "2026-12-24T12:23:06.478237+00:00",
-    "age_hours": 2926.15,
+    "fetched_at": "2026-12-24T14:05:11.194697+00:00",
+    "age_hours": 2927.85,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -197,7 +197,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SJVN.NS",
@@ -207,8 +207,8 @@
     "url": "https://www.powermag.com/juniper-green-energy-commissions-new-wind-farms-across-india/",
     "summary": "",
     "published_at": "2026-09-15T14:56:26+00:00",
-    "fetched_at": "2026-12-24T12:23:06.478222+00:00",
-    "age_hours": 2397.44,
+    "fetched_at": "2026-12-24T14:05:11.194688+00:00",
+    "age_hours": 2399.15,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -218,7 +218,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SJVN.NS",
@@ -228,8 +228,8 @@
     "url": "https://www.power-technology.com/news/sumitomo-invest-500mwp-renewable-india/",
     "summary": "",
     "published_at": "2026-10-05T15:56:09+00:00",
-    "fetched_at": "2026-12-24T12:23:06.478208+00:00",
-    "age_hours": 1916.45,
+    "fetched_at": "2026-12-24T14:05:11.194678+00:00",
+    "age_hours": 1918.15,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -239,7 +239,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SJVN.NS",
@@ -249,8 +249,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/sjvn-bears-saw-fall-231925361.html",
     "summary": "",
     "published_at": "2026-11-16T23:19:25+00:00",
-    "fetched_at": "2026-12-24T12:23:06.478190+00:00",
-    "age_hours": 901.06,
+    "fetched_at": "2026-12-24T14:05:11.194668+00:00",
+    "age_hours": 902.76,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -260,7 +260,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SJVN.NS",
@@ -270,8 +270,8 @@
     "url": "https://www.power-technology.com/news/second-buxar-thermal-power-plant-inaugurated/",
     "summary": "",
     "published_at": "2026-11-23T09:09:02+00:00",
-    "fetched_at": "2026-12-24T12:23:06.478174+00:00",
-    "age_hours": 747.23,
+    "fetched_at": "2026-12-24T14:05:11.194657+00:00",
+    "age_hours": 748.94,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -281,7 +281,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SJVN.NS",
@@ -291,8 +291,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/caught-sjvns-slide-heres-bears-220902345.html",
     "summary": "",
     "published_at": "2026-12-08T22:09:02+00:00",
-    "fetched_at": "2026-12-24T12:23:06.478150+00:00",
-    "age_hours": 374.23,
+    "fetched_at": "2026-12-24T14:05:11.194640+00:00",
+    "age_hours": 375.94,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -302,7 +302,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "YESBANK.NS",
@@ -312,8 +312,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/yes-bank-ltd-bom-532648-070029625.html",
     "summary": "",
     "published_at": "2026-04-20T07:00:29+00:00",
-    "fetched_at": "2026-12-24T12:36:10.695455+00:00",
-    "age_hours": 5957.59,
+    "fetched_at": "2026-12-24T14:17:43.614784+00:00",
+    "age_hours": 5959.29,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -327,7 +327,7 @@
       "ban"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "JUBLINGREA.NS",
@@ -337,8 +337,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/jubilant-ingrevia-ltd-bom-543271-210053228.html",
     "summary": "",
     "published_at": "2026-05-26T21:00:53+00:00",
-    "fetched_at": "2026-12-24T12:06:01.670739+00:00",
-    "age_hours": 5079.09,
+    "fetched_at": "2026-12-24T13:47:25.515617+00:00",
+    "age_hours": 5080.78,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -350,7 +350,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "JUBLINGREA.NS",
@@ -360,8 +360,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/jubilant-ingrevia-ltd-bom-543271-190232072.html",
     "summary": "",
     "published_at": "2026-07-23T19:02:32+00:00",
-    "fetched_at": "2026-12-24T12:06:01.670721+00:00",
-    "age_hours": 3689.06,
+    "fetched_at": "2026-12-24T13:47:25.515601+00:00",
+    "age_hours": 3690.75,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -371,7 +371,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SHREECEM.NS",
@@ -381,8 +381,8 @@
     "url": "https://finance.yahoo.com/news/shree-cement-ltd-bom-500387-010056574.html",
     "summary": "",
     "published_at": "2026-02-17T01:00:56+00:00",
-    "fetched_at": "2026-12-24T12:24:43.502302+00:00",
-    "age_hours": 7451.4,
+    "fetched_at": "2026-12-24T14:06:48.387799+00:00",
+    "age_hours": 7453.1,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -396,7 +396,7 @@
       "expansion"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SHREECEM.NS",
@@ -406,8 +406,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/shree-cement-ltd-bom-500387-190134146.html",
     "summary": "",
     "published_at": "2026-07-31T19:01:34+00:00",
-    "fetched_at": "2026-12-24T12:24:43.502290+00:00",
-    "age_hours": 3497.39,
+    "fetched_at": "2026-12-24T14:06:48.387787+00:00",
+    "age_hours": 3499.09,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -417,7 +417,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SHREECEM.NS",
@@ -427,8 +427,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/why-shree-cement-bears-were-140743387.html",
     "summary": "",
     "published_at": "2026-10-28T14:07:43+00:00",
-    "fetched_at": "2026-12-24T12:24:43.502272+00:00",
-    "age_hours": 1366.28,
+    "fetched_at": "2026-12-24T14:06:48.387770+00:00",
+    "age_hours": 1367.98,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -438,7 +438,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "OLAELEC.NS",
@@ -448,8 +448,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/ola-electric-mobility-ltd-nse-030105551.html",
     "summary": "",
     "published_at": "2026-05-28T03:01:05+00:00",
-    "fetched_at": "2026-12-24T12:16:35.241798+00:00",
-    "age_hours": 5049.26,
+    "fetched_at": "2026-12-24T13:58:10.073590+00:00",
+    "age_hours": 5050.95,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -459,7 +459,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "OLAELEC.NS",
@@ -469,8 +469,8 @@
     "url": "https://finance.yahoo.com/technology/articles/indian-ev-startup-river-raises-112600641.html",
     "summary": "",
     "published_at": "2026-08-05T11:26:00+00:00",
-    "fetched_at": "2026-12-24T12:16:35.241787+00:00",
-    "age_hours": 3384.84,
+    "fetched_at": "2026-12-24T13:58:10.073580+00:00",
+    "age_hours": 3386.54,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -480,7 +480,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "OLAELEC.NS",
@@ -490,8 +490,8 @@
     "url": "https://www.energymonitor.ai/news/ola-electric-axis-energy-sign-mou/",
     "summary": "",
     "published_at": "2026-08-06T09:03:35+00:00",
-    "fetched_at": "2026-12-24T12:16:35.241756+00:00",
-    "age_hours": 3363.22,
+    "fetched_at": "2026-12-24T13:58:10.073555+00:00",
+    "age_hours": 3364.91,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -501,7 +501,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "OLAELEC.NS",
@@ -511,8 +511,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/ola-electric-mobility-ltd-nse-030034347.html",
     "summary": "",
     "published_at": "2026-08-13T03:00:34+00:00",
-    "fetched_at": "2026-12-24T12:16:35.241745+00:00",
-    "age_hours": 3201.27,
+    "fetched_at": "2026-12-24T13:58:10.073538+00:00",
+    "age_hours": 3202.96,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -522,7 +522,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "OLAELEC.NS",
@@ -532,8 +532,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/ola-electric-mobility-investors-missed-043005278.html",
     "summary": "",
     "published_at": "2026-11-02T04:30:05+00:00",
-    "fetched_at": "2026-12-24T12:16:35.241733+00:00",
-    "age_hours": 1255.78,
+    "fetched_at": "2026-12-24T13:58:10.073517+00:00",
+    "age_hours": 1257.47,
     "is_fresh": false,
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.38,
@@ -545,7 +545,7 @@
       "miss"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "OLAELEC.NS",
@@ -555,8 +555,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-founder-run-stocks-080847738.html",
     "summary": "",
     "published_at": "2026-11-30T08:08:47+00:00",
-    "fetched_at": "2026-12-24T12:16:35.241716+00:00",
-    "age_hours": 580.13,
+    "fetched_at": "2026-12-24T13:58:10.073501+00:00",
+    "age_hours": 581.82,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -566,7 +566,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "AFCONS.NS",
@@ -576,8 +576,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/afcons-infrastructure-ltd-nse-afcons-010041791.html",
     "summary": "",
     "published_at": "2026-05-27T01:00:41+00:00",
-    "fetched_at": "2026-12-24T11:32:04.467144+00:00",
-    "age_hours": 5074.52,
+    "fetched_at": "2026-12-24T13:13:50.480570+00:00",
+    "age_hours": 5076.22,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -587,7 +587,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "AFCONS.NS",
@@ -597,8 +597,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/afcons-infrastructure-ltd-nse-afcons-010427509.html",
     "summary": "",
     "published_at": "2026-08-12T01:04:27+00:00",
-    "fetched_at": "2026-12-24T11:32:04.467133+00:00",
-    "age_hours": 3226.46,
+    "fetched_at": "2026-12-24T13:13:50.480558+00:00",
+    "age_hours": 3228.16,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -608,7 +608,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "AFCONS.NS",
@@ -618,8 +618,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/afcons-infrastructure-ltd-nse-afcons-051449919.html",
     "summary": "",
     "published_at": "2026-11-07T05:14:49+00:00",
-    "fetched_at": "2026-12-24T11:32:04.467117+00:00",
-    "age_hours": 1134.29,
+    "fetched_at": "2026-12-24T13:13:50.480541+00:00",
+    "age_hours": 1135.98,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -629,7 +629,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PATANJALI.NS",
@@ -639,8 +639,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/patanjali-foods-ltd-bom-500368-010419112.html",
     "summary": "",
     "published_at": "2026-06-02T01:04:19+00:00",
-    "fetched_at": "2026-12-24T12:18:28.533177+00:00",
-    "age_hours": 4931.24,
+    "fetched_at": "2026-12-24T14:00:21.037597+00:00",
+    "age_hours": 4932.93,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -652,7 +652,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PATANJALI.NS",
@@ -662,8 +662,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/patanjali-foods-ltd-bom-500368-110032491.html",
     "summary": "",
     "published_at": "2026-08-17T11:00:32+00:00",
-    "fetched_at": "2026-12-24T12:18:28.533160+00:00",
-    "age_hours": 3097.3,
+    "fetched_at": "2026-12-24T14:00:21.037580+00:00",
+    "age_hours": 3099.0,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -675,7 +675,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "CUB.NS",
@@ -685,8 +685,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/city-union-bank-ltd-bom-070314494.html",
     "summary": "",
     "published_at": "2026-04-28T07:03:14+00:00",
-    "fetched_at": "2026-12-24T11:44:15.090383+00:00",
-    "age_hours": 5764.68,
+    "fetched_at": "2026-12-24T13:26:12.750827+00:00",
+    "age_hours": 5766.38,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -700,7 +700,7 @@
       "ban"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "CUB.NS",
@@ -710,8 +710,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/city-union-bank-ltd-bom-010328745.html",
     "summary": "",
     "published_at": "2026-07-30T01:03:28+00:00",
-    "fetched_at": "2026-12-24T11:44:15.090371+00:00",
-    "age_hours": 3538.68,
+    "fetched_at": "2026-12-24T13:26:12.750813+00:00",
+    "age_hours": 3540.38,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.762,
@@ -728,7 +728,7 @@
       "record profit"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "CUB.NS",
@@ -738,8 +738,8 @@
     "url": "https://finance.yahoo.com/small-business/articles/mastercards-sme-focus-india-drive-152000439.html",
     "summary": "",
     "published_at": "2026-09-28T15:20:00+00:00",
-    "fetched_at": "2026-12-24T11:44:15.090354+00:00",
-    "age_hours": 2084.4,
+    "fetched_at": "2026-12-24T13:26:12.750797+00:00",
+    "age_hours": 2086.1,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -749,7 +749,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PIIND.NS",
@@ -759,8 +759,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/pi-industries-ltd-bom-523642-170104355.html",
     "summary": "",
     "published_at": "2026-05-20T17:01:04+00:00",
-    "fetched_at": "2026-12-24T12:17:39.867087+00:00",
-    "age_hours": 5227.28,
+    "fetched_at": "2026-12-24T13:59:24.946632+00:00",
+    "age_hours": 5228.97,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -770,7 +770,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PIIND.NS",
@@ -780,8 +780,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/pi-industries-ltd-bom-523642-171110902.html",
     "summary": "",
     "published_at": "2026-11-05T17:11:10+00:00",
-    "fetched_at": "2026-12-24T12:17:39.867075+00:00",
-    "age_hours": 1171.11,
+    "fetched_at": "2026-12-24T13:59:24.946621+00:00",
+    "age_hours": 1172.8,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -791,7 +791,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PIIND.NS",
@@ -801,8 +801,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/pi-industries-bears-spotted-53-051508186.html",
     "summary": "",
     "published_at": "2026-11-19T05:15:08+00:00",
-    "fetched_at": "2026-12-24T12:17:39.867064+00:00",
-    "age_hours": 847.04,
+    "fetched_at": "2026-12-24T13:59:24.946609+00:00",
+    "age_hours": 848.74,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -812,7 +812,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PIIND.NS",
@@ -822,8 +822,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/pi-industries-investors-missed-50-020925227.html",
     "summary": "",
     "published_at": "2026-12-09T02:09:25+00:00",
-    "fetched_at": "2026-12-24T12:17:39.867048+00:00",
-    "age_hours": 370.14,
+    "fetched_at": "2026-12-24T13:59:24.946593+00:00",
+    "age_hours": 371.83,
     "is_fresh": false,
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.38,
@@ -835,7 +835,7 @@
       "miss"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "INTELLECT.NS",
@@ -845,8 +845,8 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/intellect-design-arena-ltd-bom-010459659.html",
     "summary": "",
     "published_at": "2026-08-04T01:04:59+00:00",
-    "fetched_at": "2026-12-24T12:02:55.715073+00:00",
-    "age_hours": 3418.97,
+    "fetched_at": "2026-12-24T13:44:19.702156+00:00",
+    "age_hours": 3420.66,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -856,7 +856,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "INTELLECT.NS",
@@ -866,8 +866,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-riding-rules-financial-001410384.html",
     "summary": "",
     "published_at": "2026-09-26T00:14:10+00:00",
-    "fetched_at": "2026-12-24T12:02:55.715056+00:00",
-    "age_hours": 2147.81,
+    "fetched_at": "2026-12-24T13:44:19.702139+00:00",
+    "age_hours": 2149.5,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -877,7 +877,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "CGCL.NS",
@@ -887,8 +887,8 @@
     "url": "https://finance.yahoo.com/news/capri-global-capital-ltd-bom-010108747.html",
     "summary": "",
     "published_at": "2026-02-10T01:01:08+00:00",
-    "fetched_at": "2026-12-24T11:42:12.898680+00:00",
-    "age_hours": 7618.68,
+    "fetched_at": "2026-12-24T13:24:11.577052+00:00",
+    "age_hours": 7620.38,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.762,
@@ -903,7 +903,7 @@
       "record profit"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "CGCL.NS",
@@ -913,8 +913,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/capri-global-capital-ltd-bom-012120829.html",
     "summary": "",
     "published_at": "2026-11-06T01:21:20+00:00",
-    "fetched_at": "2026-12-24T11:42:12.898650+00:00",
-    "age_hours": 1162.35,
+    "fetched_at": "2026-12-24T13:24:11.577022+00:00",
+    "age_hours": 1164.05,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.762,
@@ -929,7 +929,7 @@
       "record profit"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SCI.NS",
@@ -939,8 +939,8 @@
     "url": "https://finance.yahoo.com/news/india-secures-safe-passage-lpg-091431334.html",
     "summary": "",
     "published_at": "2026-03-14T09:14:31+00:00",
-    "fetched_at": "2026-12-24T12:24:35.427166+00:00",
-    "age_hours": 6843.17,
+    "fetched_at": "2026-12-24T14:06:40.303179+00:00",
+    "age_hours": 6844.87,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -950,7 +950,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "VMM.NS",
@@ -960,8 +960,8 @@
     "url": "https://finance.yahoo.com/news/vishal-mega-mart-ltd-nse-130048027.html",
     "summary": "",
     "published_at": "2026-01-28T13:00:48+00:00",
-    "fetched_at": "2026-12-24T12:34:57.965234+00:00",
-    "age_hours": 7919.57,
+    "fetched_at": "2026-12-24T14:16:30.946943+00:00",
+    "age_hours": 7921.26,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -971,7 +971,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "VMM.NS",
@@ -981,8 +981,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/vishal-mega-mart-ltd-nse-150032332.html",
     "summary": "",
     "published_at": "2026-05-15T15:00:32+00:00",
-    "fetched_at": "2026-12-24T12:34:57.965223+00:00",
-    "age_hours": 5349.57,
+    "fetched_at": "2026-12-24T14:16:30.946933+00:00",
+    "age_hours": 5351.27,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -992,7 +992,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "VMM.NS",
@@ -1002,8 +1002,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/partners-group-private-equity-ltd-010330888.html",
     "summary": "",
     "published_at": "2026-06-02T01:03:30+00:00",
-    "fetched_at": "2026-12-24T12:34:57.965212+00:00",
-    "age_hours": 4931.52,
+    "fetched_at": "2026-12-24T14:16:30.946922+00:00",
+    "age_hours": 4933.22,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1013,7 +1013,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "VMM.NS",
@@ -1023,8 +1023,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/vishal-mega-mart-ltd-nse-010310197.html",
     "summary": "",
     "published_at": "2026-07-28T01:03:10+00:00",
-    "fetched_at": "2026-12-24T12:34:57.965199+00:00",
-    "age_hours": 3587.53,
+    "fetched_at": "2026-12-24T14:16:30.946910+00:00",
+    "age_hours": 3589.22,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1034,7 +1034,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "VMM.NS",
@@ -1044,8 +1044,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/india-consumption-stocks-could-hold-061232183.html",
     "summary": "",
     "published_at": "2026-12-04T06:12:32+00:00",
-    "fetched_at": "2026-12-24T12:34:57.965178+00:00",
-    "age_hours": 486.37,
+    "fetched_at": "2026-12-24T14:16:30.946889+00:00",
+    "age_hours": 488.07,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1055,7 +1055,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KARURVYSYA.NS",
@@ -1065,8 +1065,8 @@
     "url": "https://www.retailbankerinternational.com/news/icici-group-stake-hike-eight-banks/",
     "summary": "",
     "published_at": "2026-02-13T12:44:42+00:00",
-    "fetched_at": "2026-12-24T12:07:23.624963+00:00",
-    "age_hours": 7535.38,
+    "fetched_at": "2026-12-24T13:48:46.195095+00:00",
+    "age_hours": 7537.07,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1082,7 +1082,7 @@
       "rbi"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KARURVYSYA.NS",
@@ -1092,8 +1092,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/karur-vysya-bank-ltd-bom-150025722.html",
     "summary": "",
     "published_at": "2026-05-08T15:00:25+00:00",
-    "fetched_at": "2026-12-24T12:07:23.624954+00:00",
-    "age_hours": 5517.12,
+    "fetched_at": "2026-12-24T13:48:46.195085+00:00",
+    "age_hours": 5518.81,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.762,
@@ -1110,7 +1110,7 @@
       "record profit"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KARURVYSYA.NS",
@@ -1120,8 +1120,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/karur-vysya-bank-ltd-bom-210045811.html",
     "summary": "",
     "published_at": "2026-07-20T21:00:45+00:00",
-    "fetched_at": "2026-12-24T12:07:23.624943+00:00",
-    "age_hours": 3759.11,
+    "fetched_at": "2026-12-24T13:48:46.195074+00:00",
+    "age_hours": 3760.8,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1135,7 +1135,7 @@
       "ban"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KARURVYSYA.NS",
@@ -1145,8 +1145,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/missed-karur-vysya-banks-rally-041634509.html",
     "summary": "",
     "published_at": "2026-10-20T04:16:34+00:00",
-    "fetched_at": "2026-12-24T12:07:23.624930+00:00",
-    "age_hours": 1567.85,
+    "fetched_at": "2026-12-24T13:48:46.195062+00:00",
+    "age_hours": 1569.54,
     "is_fresh": false,
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.38,
@@ -1161,7 +1161,7 @@
       "miss"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KARURVYSYA.NS",
@@ -1171,8 +1171,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/bet-karur-vysya-bank-holders-071148794.html",
     "summary": "",
     "published_at": "2026-12-04T07:11:48+00:00",
-    "fetched_at": "2026-12-24T12:07:23.624913+00:00",
-    "age_hours": 484.93,
+    "fetched_at": "2026-12-24T13:48:46.195045+00:00",
+    "age_hours": 486.62,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1186,7 +1186,7 @@
       "ban"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "MANAPPURAM.NS",
@@ -1196,8 +1196,8 @@
     "url": "https://finance.yahoo.com/news/manappuram-finance-ltd-bom-531213-190228661.html",
     "summary": "",
     "published_at": "2026-01-29T19:02:28+00:00",
-    "fetched_at": "2026-12-24T12:11:18.292872+00:00",
-    "age_hours": 7889.15,
+    "fetched_at": "2026-12-24T13:52:40.411129+00:00",
+    "age_hours": 7890.84,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1207,7 +1207,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "MANAPPURAM.NS",
@@ -1217,8 +1217,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/manappuram-finance-ltd-bom-531213-190158001.html",
     "summary": "",
     "published_at": "2026-08-11T19:01:58+00:00",
-    "fetched_at": "2026-12-24T12:11:18.292854+00:00",
-    "age_hours": 3233.16,
+    "fetched_at": "2026-12-24T13:52:40.411113+00:00",
+    "age_hours": 3234.85,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1228,7 +1228,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "IIFL.NS",
@@ -1238,8 +1238,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/iifl-finance-ltd-bom-532636-010058750.html",
     "summary": "",
     "published_at": "2026-07-25T01:00:58+00:00",
-    "fetched_at": "2026-12-24T11:59:07.003029+00:00",
-    "age_hours": 3658.97,
+    "fetched_at": "2026-12-24T13:41:13.809371+00:00",
+    "age_hours": 3660.67,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1249,7 +1249,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "IIFL.NS",
@@ -1259,8 +1259,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-blackstone-eyes-stake-101014054.html",
     "summary": "",
     "published_at": "2026-09-08T10:10:14+00:00",
-    "fetched_at": "2026-12-24T11:59:07.003017+00:00",
-    "age_hours": 2569.81,
+    "fetched_at": "2026-12-24T13:41:13.809345+00:00",
+    "age_hours": 2571.52,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1270,7 +1270,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "IIFL.NS",
@@ -1280,8 +1280,8 @@
     "url": "https://www.retailbankerinternational.com/news/blackstone-explores-stake-in-indias-iifl-finance-report/",
     "summary": "",
     "published_at": "2026-09-08T12:00:53+00:00",
-    "fetched_at": "2026-12-24T11:59:07.003005+00:00",
-    "age_hours": 2567.97,
+    "fetched_at": "2026-12-24T13:41:13.809334+00:00",
+    "age_hours": 2569.67,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1291,7 +1291,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "IIFL.NS",
@@ -1301,8 +1301,8 @@
     "url": "https://www.retailbankerinternational.com/news/iifl-finance-capital-raise-blackstone/",
     "summary": "",
     "published_at": "2026-11-11T12:07:56+00:00",
-    "fetched_at": "2026-12-24T11:59:07.002993+00:00",
-    "age_hours": 1031.85,
+    "fetched_at": "2026-12-24T13:41:13.809315+00:00",
+    "age_hours": 1033.55,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1312,7 +1312,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "IIFL.NS",
@@ -1322,8 +1322,8 @@
     "url": "https://www.retailbankerinternational.com/news/fairfax-iifl-finance-stake-sale/",
     "summary": "",
     "published_at": "2026-11-12T12:02:37+00:00",
-    "fetched_at": "2026-12-24T11:59:07.002980+00:00",
-    "age_hours": 1007.94,
+    "fetched_at": "2026-12-24T13:41:13.809268+00:00",
+    "age_hours": 1009.64,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1333,7 +1333,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "IIFL.NS",
@@ -1343,8 +1343,8 @@
     "url": "http://www.intellinews.com/foreign-banks-keep-buying-into-india-486547/",
     "summary": "",
     "published_at": "2026-11-19T23:36:32+00:00",
-    "fetched_at": "2026-12-24T11:59:07.002955+00:00",
-    "age_hours": 828.38,
+    "fetched_at": "2026-12-24T13:41:13.809242+00:00",
+    "age_hours": 830.08,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1358,7 +1358,7 @@
       "ban"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "MPHASIS.NS",
@@ -1368,8 +1368,8 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/mphasis-ltd-bom-526299-q2-171422502.html",
     "summary": "",
     "published_at": "2026-11-06T17:14:22+00:00",
-    "fetched_at": "2026-12-24T12:12:55.250472+00:00",
-    "age_hours": 1146.98,
+    "fetched_at": "2026-12-24T13:54:19.678186+00:00",
+    "age_hours": 1148.67,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -1381,7 +1381,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "MPHASIS.NS",
@@ -1391,8 +1391,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-blackstone-raise-450-130016955.html",
     "summary": "",
     "published_at": "2026-12-09T13:00:16+00:00",
-    "fetched_at": "2026-12-24T12:12:55.250455+00:00",
-    "age_hours": 359.21,
+    "fetched_at": "2026-12-24T13:54:19.678168+00:00",
+    "age_hours": 360.9,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1402,7 +1402,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "APLAPOLLO.NS",
@@ -1412,8 +1412,8 @@
     "url": "https://finance.yahoo.com/news/apl-apollo-tubes-ltd-bom-170031878.html",
     "summary": "",
     "published_at": "2026-01-22T17:00:31+00:00",
-    "fetched_at": "2026-12-24T11:28:42.775478+00:00",
-    "age_hours": 8058.47,
+    "fetched_at": "2026-12-24T13:10:44.578573+00:00",
+    "age_hours": 8060.17,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1423,7 +1423,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "APLAPOLLO.NS",
@@ -1433,8 +1433,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/apl-apollo-tubes-ltd-bom-010605072.html",
     "summary": "",
     "published_at": "2026-08-04T01:06:05+00:00",
-    "fetched_at": "2026-12-24T11:28:42.775466+00:00",
-    "age_hours": 3418.38,
+    "fetched_at": "2026-12-24T13:10:44.578562+00:00",
+    "age_hours": 3420.08,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1444,7 +1444,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "APLAPOLLO.NS",
@@ -1454,8 +1454,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/tata-steel-acquire-26-4-034343350.html",
     "summary": "",
     "published_at": "2026-11-23T03:43:43+00:00",
-    "fetched_at": "2026-12-24T11:28:42.775453+00:00",
-    "age_hours": 751.75,
+    "fetched_at": "2026-12-24T13:10:44.578550+00:00",
+    "age_hours": 753.45,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1465,7 +1465,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "APLAPOLLO.NS",
@@ -1475,8 +1475,8 @@
     "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-fd3f4387?siteid=yhoof2&yptr=yahoo",
     "summary": "",
     "published_at": "2026-11-26T12:00:00+00:00",
-    "fetched_at": "2026-12-24T11:28:42.775436+00:00",
-    "age_hours": 671.48,
+    "fetched_at": "2026-12-24T13:10:44.578534+00:00",
+    "age_hours": 673.18,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1486,7 +1486,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ACC.NS",
@@ -1496,8 +1496,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/acc-ltd-bom-500410-q1-010245602.html",
     "summary": "",
     "published_at": "2026-07-30T01:02:45+00:00",
-    "fetched_at": "2026-12-24T11:28:18.531247+00:00",
-    "age_hours": 3538.43,
+    "fetched_at": "2026-12-24T13:10:20.311759+00:00",
+    "age_hours": 3540.13,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -1509,7 +1509,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PREMIERENE.NS",
@@ -1519,8 +1519,8 @@
     "url": "https://www.energymonitor.ai/news/premier-energies-trial-production-solar/",
     "summary": "",
     "published_at": "2026-03-31T08:38:49+00:00",
-    "fetched_at": "2026-12-24T12:20:32.944318+00:00",
-    "age_hours": 6435.7,
+    "fetched_at": "2026-12-24T14:02:35.641629+00:00",
+    "age_hours": 6437.4,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1530,7 +1530,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PREMIERENE.NS",
@@ -1540,8 +1540,8 @@
     "url": "https://finance.yahoo.com/sectors/energy/articles/premier-energies-ltd-nse-premierene-010316847.html",
     "summary": "",
     "published_at": "2026-05-19T01:03:16+00:00",
-    "fetched_at": "2026-12-24T12:20:32.944307+00:00",
-    "age_hours": 5267.29,
+    "fetched_at": "2026-12-24T14:02:35.641618+00:00",
+    "age_hours": 5268.99,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -1553,7 +1553,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PREMIERENE.NS",
@@ -1563,8 +1563,8 @@
     "url": "https://finance.yahoo.com/energy/articles/premier-energies-ltd-nse-premierene-010609190.html",
     "summary": "",
     "published_at": "2026-08-13T01:06:09+00:00",
-    "fetched_at": "2026-12-24T12:20:32.944296+00:00",
-    "age_hours": 3203.24,
+    "fetched_at": "2026-12-24T14:02:35.641608+00:00",
+    "age_hours": 3204.94,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -1576,7 +1576,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PREMIERENE.NS",
@@ -1586,8 +1586,8 @@
     "url": "https://www.power-technology.com/news/premier-energies-opens-7gw-solar-plant/",
     "summary": "",
     "published_at": "2026-09-21T08:35:43+00:00",
-    "fetched_at": "2026-12-24T12:20:32.944283+00:00",
-    "age_hours": 2259.75,
+    "fetched_at": "2026-12-24T14:02:35.641596+00:00",
+    "age_hours": 2261.45,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1597,7 +1597,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PREMIERENE.NS",
@@ -1607,8 +1607,8 @@
     "url": "https://finance.yahoo.com/energy/articles/indias-premier-energies-targets-space-024500500.html",
     "summary": "",
     "published_at": "2026-11-30T02:45:00+00:00",
-    "fetched_at": "2026-12-24T12:20:32.944266+00:00",
-    "age_hours": 585.59,
+    "fetched_at": "2026-12-24T14:02:35.641580+00:00",
+    "age_hours": 587.29,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1618,7 +1618,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PCBL.NS",
@@ -1628,8 +1628,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/pcbl-chemical-nsei-pcbl-investment-150659283.html",
     "summary": "",
     "published_at": "2026-04-28T15:06:59+00:00",
-    "fetched_at": "2026-12-24T12:17:23.685489+00:00",
-    "age_hours": 5757.17,
+    "fetched_at": "2026-12-24T13:59:08.799500+00:00",
+    "age_hours": 5758.87,
     "is_fresh": false,
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.38,
@@ -1641,7 +1641,7 @@
       "fine"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PCBL.NS",
@@ -1651,8 +1651,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/pcbl-chemical-ltd-bom-506590-070330609.html",
     "summary": "",
     "published_at": "2026-11-10T07:03:30+00:00",
-    "fetched_at": "2026-12-24T12:17:23.685459+00:00",
-    "age_hours": 1061.23,
+    "fetched_at": "2026-12-24T13:59:08.799472+00:00",
+    "age_hours": 1062.93,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1662,7 +1662,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ESCORTS.NS",
@@ -1672,8 +1672,8 @@
     "url": "https://finance.yahoo.com/news/escorts-kubota-ltd-bom-500495-190038282.html",
     "summary": "",
     "published_at": "2026-02-10T19:00:38+00:00",
-    "fetched_at": "2026-12-24T11:49:46.280800+00:00",
-    "age_hours": 7600.82,
+    "fetched_at": "2026-12-24T13:32:11.628024+00:00",
+    "age_hours": 7602.53,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -1685,7 +1685,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ESCORTS.NS",
@@ -1695,8 +1695,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-overlooked-escorts-kubota-slid-201458261.html",
     "summary": "",
     "published_at": "2026-10-19T20:14:58+00:00",
-    "fetched_at": "2026-12-24T11:49:46.280778+00:00",
-    "age_hours": 1575.58,
+    "fetched_at": "2026-12-24T13:32:11.628003+00:00",
+    "age_hours": 1577.29,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1706,7 +1706,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ESCORTS.NS",
@@ -1716,8 +1716,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/escorts-kubota-ltd-bom-500495-070136361.html",
     "summary": "",
     "published_at": "2026-11-03T07:01:36+00:00",
-    "fetched_at": "2026-12-24T11:49:46.280754+00:00",
-    "age_hours": 1228.8,
+    "fetched_at": "2026-12-24T13:32:11.627993+00:00",
+    "age_hours": 1230.51,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1727,7 +1727,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ESCORTS.NS",
@@ -1737,8 +1737,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/escorts-kubota-shares-slid-even-220701287.html",
     "summary": "",
     "published_at": "2026-11-15T22:07:01+00:00",
-    "fetched_at": "2026-12-24T11:49:46.280742+00:00",
-    "age_hours": 925.71,
+    "fetched_at": "2026-12-24T13:32:11.627980+00:00",
+    "age_hours": 927.42,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1748,7 +1748,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ESCORTS.NS",
@@ -1758,8 +1758,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/did-escorts-kubotas-fall-catch-211201560.html",
     "summary": "",
     "published_at": "2026-12-03T21:12:01+00:00",
-    "fetched_at": "2026-12-24T11:49:46.280727+00:00",
-    "age_hours": 494.63,
+    "fetched_at": "2026-12-24T13:32:11.627964+00:00",
+    "age_hours": 496.34,
     "is_fresh": false,
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.38,
@@ -1771,7 +1771,7 @@
       "miss"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PAGEIND.NS",
@@ -1781,8 +1781,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/page-industries-ltd-bom-532827-190037023.html",
     "summary": "",
     "published_at": "2026-05-21T19:00:37+00:00",
-    "fetched_at": "2026-12-24T12:18:12.331375+00:00",
-    "age_hours": 5201.29,
+    "fetched_at": "2026-12-24T13:59:59.755235+00:00",
+    "age_hours": 5202.99,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1792,7 +1792,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PAGEIND.NS",
@@ -1802,8 +1802,8 @@
     "url": "https://sg.finance.yahoo.com/news/jockey-india-licensees-quarterly-profit-100955275.html",
     "summary": "",
     "published_at": "2026-08-13T10:09:55+00:00",
-    "fetched_at": "2026-12-24T12:18:12.331364+00:00",
-    "age_hours": 3194.14,
+    "fetched_at": "2026-12-24T13:59:59.755224+00:00",
+    "age_hours": 3195.83,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1817,7 +1817,7 @@
       "profit falls"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PAGEIND.NS",
@@ -1827,8 +1827,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/page-industries-ltd-bom-532827-010956101.html",
     "summary": "",
     "published_at": "2026-08-15T01:09:56+00:00",
-    "fetched_at": "2026-12-24T12:18:12.331353+00:00",
-    "age_hours": 3155.14,
+    "fetched_at": "2026-12-24T13:59:59.755213+00:00",
+    "age_hours": 3156.83,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1838,7 +1838,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PAGEIND.NS",
@@ -1848,8 +1848,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/page-industries-2-more-indian-002333883.html",
     "summary": "",
     "published_at": "2026-11-23T00:23:33+00:00",
-    "fetched_at": "2026-12-24T12:18:12.331336+00:00",
-    "age_hours": 755.91,
+    "fetched_at": "2026-12-24T13:59:59.755197+00:00",
+    "age_hours": 757.61,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1859,7 +1859,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "FINCABLES.NS",
@@ -1869,8 +1869,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/finolex-cables-ltd-bom-500144-010256073.html",
     "summary": "",
     "published_at": "2026-06-02T01:02:56+00:00",
-    "fetched_at": "2026-12-24T11:50:34.717993+00:00",
-    "age_hours": 4930.79,
+    "fetched_at": "2026-12-24T13:33:01.106436+00:00",
+    "age_hours": 4932.5,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1880,7 +1880,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "FINCABLES.NS",
@@ -1890,8 +1890,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/finolex-cables-ltd-bom-500144-010105522.html",
     "summary": "",
     "published_at": "2026-11-16T01:01:05+00:00",
-    "fetched_at": "2026-12-24T11:50:34.717960+00:00",
-    "age_hours": 922.82,
+    "fetched_at": "2026-12-24T13:33:01.106400+00:00",
+    "age_hours": 924.53,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -1901,7 +1901,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "RRKABEL.NS",
@@ -1911,8 +1911,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/r-r-kabel-ltd-bom-190047581.html",
     "summary": "",
     "published_at": "2026-05-01T19:00:47+00:00",
-    "fetched_at": "2026-12-24T12:20:57.160867+00:00",
-    "age_hours": 5681.34,
+    "fetched_at": "2026-12-24T14:02:59.871167+00:00",
+    "age_hours": 5683.04,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -1924,7 +1924,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "RRKABEL.NS",
@@ -1934,8 +1934,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/r-r-kabel-ltd-bom-010153183.html",
     "summary": "",
     "published_at": "2026-07-29T01:01:53+00:00",
-    "fetched_at": "2026-12-24T12:20:57.160856+00:00",
-    "age_hours": 3563.32,
+    "fetched_at": "2026-12-24T14:02:59.871157+00:00",
+    "age_hours": 3565.02,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -1947,7 +1947,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "RRKABEL.NS",
@@ -1957,8 +1957,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/missed-r-r-kabels-run-170826027.html",
     "summary": "",
     "published_at": "2026-10-17T17:08:26+00:00",
-    "fetched_at": "2026-12-24T12:20:57.160845+00:00",
-    "age_hours": 1627.21,
+    "fetched_at": "2026-12-24T14:02:59.871146+00:00",
+    "age_hours": 1628.91,
     "is_fresh": false,
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.38,
@@ -1970,7 +1970,7 @@
       "miss"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "RRKABEL.NS",
@@ -1980,8 +1980,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/missed-r-r-kabels-run-120932944.html",
     "summary": "",
     "published_at": "2026-11-09T12:09:32+00:00",
-    "fetched_at": "2026-12-24T12:20:57.160833+00:00",
-    "age_hours": 1080.19,
+    "fetched_at": "2026-12-24T14:02:59.871134+00:00",
+    "age_hours": 1081.89,
     "is_fresh": false,
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.38,
@@ -1993,7 +1993,7 @@
       "miss"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "RRKABEL.NS",
@@ -2003,8 +2003,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/r-r-kabel-holders-bought-231614896.html",
     "summary": "",
     "published_at": "2026-11-25T23:16:14+00:00",
-    "fetched_at": "2026-12-24T12:20:57.160817+00:00",
-    "age_hours": 685.08,
+    "fetched_at": "2026-12-24T14:02:59.871117+00:00",
+    "age_hours": 686.78,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2014,7 +2014,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "PIRAMALFIN.NS",
@@ -2024,8 +2024,8 @@
     "url": "https://www.lifeinsuranceinternational.com/news/shriram-general-insurance-piramal-finance-tie-up/",
     "summary": "",
     "published_at": "2026-05-26T10:23:13+00:00",
-    "fetched_at": "2026-12-24T12:19:33.279016+00:00",
-    "age_hours": 5089.94,
+    "fetched_at": "2026-12-24T14:01:34.884253+00:00",
+    "age_hours": 5091.64,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2035,7 +2035,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "BERGEPAINT.NS",
@@ -2045,8 +2045,8 @@
     "url": "https://finance.yahoo.com/news/berger-paints-india-ltd-bom-190540050.html",
     "summary": "",
     "published_at": "2026-02-05T19:05:40+00:00",
-    "fetched_at": "2026-12-24T11:38:10.360074+00:00",
-    "age_hours": 7720.54,
+    "fetched_at": "2026-12-24T13:19:53.967544+00:00",
+    "age_hours": 7722.24,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -2058,7 +2058,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "AMBUJACEM.NS",
@@ -2068,8 +2068,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-overlooked-ambuja-cements-slid-091209417.html",
     "summary": "",
     "published_at": "2026-11-14T09:12:09+00:00",
-    "fetched_at": "2026-12-24T11:33:00.990365+00:00",
-    "age_hours": 962.35,
+    "fetched_at": "2026-12-24T13:14:46.953652+00:00",
+    "age_hours": 964.04,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2079,7 +2079,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "AMBUJACEM.NS",
@@ -2089,8 +2089,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/bears-saw-ambuja-cements-bse-041914459.html",
     "summary": "",
     "published_at": "2026-12-22T04:19:14+00:00",
-    "fetched_at": "2026-12-24T11:33:00.990349+00:00",
-    "age_hours": 55.23,
+    "fetched_at": "2026-12-24T13:14:46.953633+00:00",
+    "age_hours": 56.93,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2100,7 +2100,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "MAPMYINDIA.NS",
@@ -2110,8 +2110,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/ce-systems-ltd-bom-543425-030040947.html",
     "summary": "",
     "published_at": "2026-05-28T03:00:40+00:00",
-    "fetched_at": "2026-12-24T11:40:52.006148+00:00",
-    "age_hours": 5048.67,
+    "fetched_at": "2026-12-24T13:22:50.900746+00:00",
+    "age_hours": 5050.37,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2121,7 +2121,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "MAPMYINDIA.NS",
@@ -2131,8 +2131,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/ce-systems-ltd-bom-543425-032125940.html",
     "summary": "",
     "published_at": "2026-11-06T03:21:25+00:00",
-    "fetched_at": "2026-12-24T11:40:52.006125+00:00",
-    "age_hours": 1160.32,
+    "fetched_at": "2026-12-24T13:22:50.900722+00:00",
+    "age_hours": 1162.02,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2142,7 +2142,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "MAPMYINDIA.NS",
@@ -2152,8 +2152,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/c-e-systems-bears-saw-121300388.html",
     "summary": "",
     "published_at": "2026-12-08T12:13:00+00:00",
-    "fetched_at": "2026-12-24T11:40:52.006108+00:00",
-    "age_hours": 383.46,
+    "fetched_at": "2026-12-24T13:22:50.900705+00:00",
+    "age_hours": 385.16,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2163,7 +2163,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "WAAREEENER.NS",
@@ -2173,8 +2173,8 @@
     "url": "https://finance.yahoo.com/news/waaree-energies-ltd-nse-waareeener-010042299.html",
     "summary": "",
     "published_at": "2026-01-24T01:00:42+00:00",
-    "fetched_at": "2026-12-24T12:35:22.171991+00:00",
-    "age_hours": 8027.58,
+    "fetched_at": "2026-12-24T14:16:55.139481+00:00",
+    "age_hours": 8029.27,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -2186,7 +2186,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "WAAREEENER.NS",
@@ -2196,8 +2196,8 @@
     "url": "https://www.power-technology.com/news/waaree-subsidiary-begins-operations/",
     "summary": "",
     "published_at": "2026-04-07T11:12:32+00:00",
-    "fetched_at": "2026-12-24T12:35:22.171980+00:00",
-    "age_hours": 6265.38,
+    "fetched_at": "2026-12-24T14:16:55.139470+00:00",
+    "age_hours": 6267.07,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2207,7 +2207,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "WAAREEENER.NS",
@@ -2217,8 +2217,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-higher-131648759.html",
     "summary": "",
     "published_at": "2026-05-29T13:16:48+00:00",
-    "fetched_at": "2026-12-24T12:35:22.171968+00:00",
-    "age_hours": 5015.31,
+    "fetched_at": "2026-12-24T14:16:55.139458+00:00",
+    "age_hours": 5017.0,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2228,7 +2228,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "WAAREEENER.NS",
@@ -2238,8 +2238,8 @@
     "url": "https://finance.yahoo.com/energy/articles/waaree-energies-ltd-nse-waareeener-010117126.html",
     "summary": "",
     "published_at": "2026-08-01T01:01:17+00:00",
-    "fetched_at": "2026-12-24T12:35:22.171952+00:00",
-    "age_hours": 3491.57,
+    "fetched_at": "2026-12-24T14:16:55.139442+00:00",
+    "age_hours": 3493.26,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -2251,7 +2251,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SAGILITY.NS",
@@ -2261,8 +2261,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/sagility-ltd-nse-sagility-q4-010029471.html",
     "summary": "",
     "published_at": "2026-05-19T01:00:29+00:00",
-    "fetched_at": "2026-12-24T12:23:22.654354+00:00",
-    "age_hours": 5267.38,
+    "fetched_at": "2026-12-24T14:05:27.448668+00:00",
+    "age_hours": 5269.08,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2272,7 +2272,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SAGILITY.NS",
@@ -2282,8 +2282,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/sagility-ltd-nse-sagility-q1-010053271.html",
     "summary": "",
     "published_at": "2026-07-23T01:00:53+00:00",
-    "fetched_at": "2026-12-24T12:23:22.654336+00:00",
-    "age_hours": 3707.37,
+    "fetched_at": "2026-12-24T14:05:27.448651+00:00",
+    "age_hours": 3709.08,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2293,7 +2293,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KIRLOSENG.NS",
@@ -2303,8 +2303,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/kirloskar-oil-engines-ltd-bom-010120599.html",
     "summary": "",
     "published_at": "2026-05-22T01:01:20+00:00",
-    "fetched_at": "2026-12-24T12:07:55.951297+00:00",
-    "age_hours": 5195.11,
+    "fetched_at": "2026-12-24T13:49:18.472350+00:00",
+    "age_hours": 5196.8,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -2316,7 +2316,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KIRLOSENG.NS",
@@ -2326,8 +2326,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/kirloskar-oil-engines-ltd-bom-010528800.html",
     "summary": "",
     "published_at": "2026-08-11T01:05:28+00:00",
-    "fetched_at": "2026-12-24T12:07:55.951285+00:00",
-    "age_hours": 3251.04,
+    "fetched_at": "2026-12-24T13:49:18.472339+00:00",
+    "age_hours": 3252.73,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -2339,7 +2339,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KIRLOSENG.NS",
@@ -2349,8 +2349,8 @@
     "url": "https://finance.yahoo.com/energy/articles/kirloskar-oil-engines-2-other-021356934.html",
     "summary": "",
     "published_at": "2026-09-05T02:13:56+00:00",
-    "fetched_at": "2026-12-24T12:07:55.951274+00:00",
-    "age_hours": 2649.9,
+    "fetched_at": "2026-12-24T13:49:18.472328+00:00",
+    "age_hours": 2651.59,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2360,7 +2360,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KIRLOSENG.NS",
@@ -2370,8 +2370,8 @@
     "url": "https://finance.yahoo.com/energy/articles/3-indian-nuclear-stocks-revenue-171316164.html",
     "summary": "",
     "published_at": "2026-09-24T17:13:16+00:00",
-    "fetched_at": "2026-12-24T12:07:55.951262+00:00",
-    "age_hours": 2178.91,
+    "fetched_at": "2026-12-24T13:49:18.472317+00:00",
+    "age_hours": 2180.6,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2381,7 +2381,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KIRLOSENG.NS",
@@ -2391,8 +2391,8 @@
     "url": "https://finance.yahoo.com/energy/articles/3-indian-nuclear-stocks-earnings-001032785.html",
     "summary": "",
     "published_at": "2026-09-29T00:10:32+00:00",
-    "fetched_at": "2026-12-24T12:07:55.951246+00:00",
-    "age_hours": 2075.96,
+    "fetched_at": "2026-12-24T13:49:18.472301+00:00",
+    "age_hours": 2077.65,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2402,7 +2402,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "BAJAJ-AUTO.NS",
@@ -2412,8 +2412,8 @@
     "url": "https://www.rideapart.com/features/783747/bajaj-motorcycle-exports-200k-units-a-month/",
     "summary": "",
     "published_at": "2026-01-09T13:59:22+00:00",
-    "fetched_at": "2026-12-24T11:36:17.034666+00:00",
-    "age_hours": 8373.62,
+    "fetched_at": "2026-12-24T13:18:00.928768+00:00",
+    "age_hours": 8375.31,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2423,7 +2423,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "BAJAJ-AUTO.NS",
@@ -2433,8 +2433,8 @@
     "url": "https://sg.finance.yahoo.com/news/indias-bajaj-auto-posts-quarterly-072212521.html",
     "summary": "",
     "published_at": "2026-07-21T14:17:19+00:00",
-    "fetched_at": "2026-12-24T11:36:17.034652+00:00",
-    "age_hours": 3741.32,
+    "fetched_at": "2026-12-24T13:18:00.928754+00:00",
+    "age_hours": 3743.01,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -2448,7 +2448,7 @@
       "expansion"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "BAJAJ-AUTO.NS",
@@ -2458,8 +2458,8 @@
     "url": "https://finance.yahoo.com/technology/articles/indian-ev-startup-river-raises-112600641.html",
     "summary": "",
     "published_at": "2026-08-05T11:26:00+00:00",
-    "fetched_at": "2026-12-24T11:36:17.034640+00:00",
-    "age_hours": 3384.17,
+    "fetched_at": "2026-12-24T13:18:00.928743+00:00",
+    "age_hours": 3385.87,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2469,7 +2469,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "BAJAJ-AUTO.NS",
@@ -2479,8 +2479,8 @@
     "url": "https://sg.finance.yahoo.com/news/bain-capital-backed-dhoot-transmission-062724717.html",
     "summary": "",
     "published_at": "2026-08-06T06:27:24+00:00",
-    "fetched_at": "2026-12-24T11:36:17.034624+00:00",
-    "age_hours": 3365.15,
+    "fetched_at": "2026-12-24T13:18:00.928726+00:00",
+    "age_hours": 3366.84,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2490,7 +2490,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "IOB.NS",
@@ -2500,8 +2500,8 @@
     "url": "https://finance.yahoo.com/news/indian-overseas-bank-bom-532388-010024546.html",
     "summary": "",
     "published_at": "2026-01-15T01:00:24+00:00",
-    "fetched_at": "2026-12-24T12:01:18.309075+00:00",
-    "age_hours": 8243.02,
+    "fetched_at": "2026-12-24T13:42:58.967869+00:00",
+    "age_hours": 8244.71,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.762,
@@ -2518,7 +2518,7 @@
       "record profit"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "IOB.NS",
@@ -2528,8 +2528,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/indian-overseas-bank-bom-532388-190027085.html",
     "summary": "",
     "published_at": "2026-07-20T19:00:27+00:00",
-    "fetched_at": "2026-12-24T12:01:18.309057+00:00",
-    "age_hours": 3761.01,
+    "fetched_at": "2026-12-24T13:42:58.967851+00:00",
+    "age_hours": 3762.71,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.762,
@@ -2546,7 +2546,7 @@
       "record profit"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "TEGA.NS",
@@ -2556,8 +2556,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/tega-industries-ltd-bom-543413-010121857.html",
     "summary": "",
     "published_at": "2026-06-04T01:01:21+00:00",
-    "fetched_at": "2026-12-24T12:30:29.852333+00:00",
-    "age_hours": 4883.49,
+    "fetched_at": "2026-12-24T14:12:19.510568+00:00",
+    "age_hours": 4885.18,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2567,7 +2567,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "TEGA.NS",
@@ -2577,8 +2577,8 @@
     "url": "https://finance.yahoo.com/economy/policy/articles/3-export-stocks-could-benefit-101046168.html",
     "summary": "",
     "published_at": "2026-09-25T10:10:46+00:00",
-    "fetched_at": "2026-12-24T12:30:29.852321+00:00",
-    "age_hours": 2162.33,
+    "fetched_at": "2026-12-24T14:12:19.510556+00:00",
+    "age_hours": 2164.03,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2588,7 +2588,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "TEGA.NS",
@@ -2598,8 +2598,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/tega-industries-ltd-bom-543413-032137243.html",
     "summary": "",
     "published_at": "2026-11-07T03:21:37+00:00",
-    "fetched_at": "2026-12-24T12:30:29.852304+00:00",
-    "age_hours": 1137.15,
+    "fetched_at": "2026-12-24T14:12:19.510539+00:00",
+    "age_hours": 1138.85,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -2611,7 +2611,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "TEJASNET.NS",
@@ -2621,8 +2621,8 @@
     "url": "https://www.just-auto.com/news/qualcomm-leads-new-6g-coalition/",
     "summary": "",
     "published_at": "2026-03-04T11:43:22+00:00",
-    "fetched_at": "2026-12-24T12:30:40.986093+00:00",
-    "age_hours": 7080.79,
+    "fetched_at": "2026-12-24T14:12:27.590753+00:00",
+    "age_hours": 7082.48,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2632,7 +2632,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "TEJASNET.NS",
@@ -2642,8 +2642,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/tejas-networks-ltd-bom-540595-110033166.html",
     "summary": "",
     "published_at": "2026-04-16T11:00:33+00:00",
-    "fetched_at": "2026-12-24T12:30:40.986083+00:00",
-    "age_hours": 6049.5,
+    "fetched_at": "2026-12-24T14:12:27.590744+00:00",
+    "age_hours": 6051.2,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2653,7 +2653,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "TEJASNET.NS",
@@ -2663,8 +2663,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/suyog-telematics-ltd-bom-537259-010052920.html",
     "summary": "",
     "published_at": "2026-06-10T01:00:52+00:00",
-    "fetched_at": "2026-12-24T12:30:40.986072+00:00",
-    "age_hours": 4739.5,
+    "fetched_at": "2026-12-24T14:12:27.590733+00:00",
+    "age_hours": 4741.19,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2674,7 +2674,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "TEJASNET.NS",
@@ -2684,8 +2684,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/tejas-networks-ltd-bom-540595-170047749.html",
     "summary": "",
     "published_at": "2026-07-28T17:00:47+00:00",
-    "fetched_at": "2026-12-24T12:30:40.986059+00:00",
-    "age_hours": 3571.5,
+    "fetched_at": "2026-12-24T14:12:27.590722+00:00",
+    "age_hours": 3573.19,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2695,7 +2695,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "TEJASNET.NS",
@@ -2705,8 +2705,8 @@
     "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-puts-6g-sensing-001524074.html",
     "summary": "",
     "published_at": "2026-10-12T00:15:24+00:00",
-    "fetched_at": "2026-12-24T12:30:40.986042+00:00",
-    "age_hours": 1764.25,
+    "fetched_at": "2026-12-24T14:12:27.590705+00:00",
+    "age_hours": 1765.95,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2716,7 +2716,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KAYNES.NS",
@@ -2726,8 +2726,8 @@
     "url": "https://www.verdict.co.uk/mitsui-partners-with-kaynes/",
     "summary": "",
     "published_at": "2026-03-09T12:22:47+00:00",
-    "fetched_at": "2026-12-24T12:07:31.698582+00:00",
-    "age_hours": 6959.75,
+    "fetched_at": "2026-12-24T13:48:54.258627+00:00",
+    "age_hours": 6961.44,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2737,7 +2737,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KAYNES.NS",
@@ -2747,8 +2747,8 @@
     "url": "https://finance.yahoo.com/news/mitsui-tse-8031-7-3-231605206.html",
     "summary": "",
     "published_at": "2026-03-11T23:16:05+00:00",
-    "fetched_at": "2026-12-24T12:07:31.698572+00:00",
-    "age_hours": 6900.86,
+    "fetched_at": "2026-12-24T13:48:54.258617+00:00",
+    "age_hours": 6902.55,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2758,7 +2758,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KAYNES.NS",
@@ -2768,8 +2768,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/kaynes-technology-india-ltd-bom-010209501.html",
     "summary": "",
     "published_at": "2026-05-19T01:02:09+00:00",
-    "fetched_at": "2026-12-24T12:07:31.698560+00:00",
-    "age_hours": 5267.09,
+    "fetched_at": "2026-12-24T13:48:54.258605+00:00",
+    "age_hours": 5268.78,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2779,7 +2779,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KAYNES.NS",
@@ -2789,8 +2789,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/caught-kaynes-technology-indias-53-220908957.html",
     "summary": "",
     "published_at": "2026-11-01T22:09:08+00:00",
-    "fetched_at": "2026-12-24T12:07:31.698543+00:00",
-    "age_hours": 1261.97,
+    "fetched_at": "2026-12-24T13:48:54.258588+00:00",
+    "age_hours": 1263.66,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2800,7 +2800,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "DIXON.NS",
@@ -2810,8 +2810,8 @@
     "url": "https://finance.yahoo.com/sectors/technology/articles/india-approves-over-750-million-142758660.html",
     "summary": "",
     "published_at": "2026-03-30T14:27:58+00:00",
-    "fetched_at": "2026-12-24T11:47:53.230506+00:00",
-    "age_hours": 6453.33,
+    "fetched_at": "2026-12-24T13:30:04.176115+00:00",
+    "age_hours": 6455.04,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2821,7 +2821,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "DIXON.NS",
@@ -2831,8 +2831,8 @@
     "url": "https://finance.yahoo.com/news/dixon-technologies-india-ltd-bom-210022224.html",
     "summary": "",
     "published_at": "2026-05-12T21:00:22+00:00",
-    "fetched_at": "2026-12-24T11:47:53.230496+00:00",
-    "age_hours": 5414.79,
+    "fetched_at": "2026-12-24T13:30:04.176104+00:00",
+    "age_hours": 5416.5,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2842,7 +2842,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "DIXON.NS",
@@ -2852,8 +2852,8 @@
     "url": "https://finance.yahoo.com/technology/articles/india-clears-dixon-vivo-jv-160116408.html",
     "summary": "",
     "published_at": "2026-07-09T16:01:16+00:00",
-    "fetched_at": "2026-12-24T11:47:53.230485+00:00",
-    "age_hours": 4027.78,
+    "fetched_at": "2026-12-24T13:30:04.176093+00:00",
+    "age_hours": 4029.48,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2863,7 +2863,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "DIXON.NS",
@@ -2873,8 +2873,8 @@
     "url": "https://finance.yahoo.com/technology/articles/apple-india-smartphone-manufacturing-boom-043620231.html",
     "summary": "",
     "published_at": "2026-07-10T04:36:20+00:00",
-    "fetched_at": "2026-12-24T11:47:53.230473+00:00",
-    "age_hours": 4015.19,
+    "fetched_at": "2026-12-24T13:30:04.176082+00:00",
+    "age_hours": 4016.9,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2884,7 +2884,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "DIXON.NS",
@@ -2894,8 +2894,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/why-dixon-technologies-india-bears-061443463.html",
     "summary": "",
     "published_at": "2026-10-15T06:14:43+00:00",
-    "fetched_at": "2026-12-24T11:47:53.230453+00:00",
-    "age_hours": 1685.55,
+    "fetched_at": "2026-12-24T13:30:04.176062+00:00",
+    "age_hours": 1687.26,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2905,7 +2905,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "HDBFS.NS",
@@ -2915,8 +2915,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/hdb-financial-services-ltd-nse-210040104.html",
     "summary": "",
     "published_at": "2026-07-15T21:00:40+00:00",
-    "fetched_at": "2026-12-24T11:55:04.263216+00:00",
-    "age_hours": 3878.91,
+    "fetched_at": "2026-12-24T13:37:27.714819+00:00",
+    "age_hours": 3880.61,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.762,
@@ -2931,7 +2931,7 @@
       "record profit"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "DCMSHRIRAM.NS",
@@ -2941,8 +2941,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/dcm-shriram-ltd-bom-523367-010344472.html",
     "summary": "",
     "published_at": "2026-05-19T01:03:44+00:00",
-    "fetched_at": "2026-12-24T11:46:24.378353+00:00",
-    "age_hours": 5266.71,
+    "fetched_at": "2026-12-24T13:28:28.632020+00:00",
+    "age_hours": 5268.41,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2952,7 +2952,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "DCMSHRIRAM.NS",
@@ -2962,8 +2962,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/dcm-shriram-ltd-bom-523367-010345534.html",
     "summary": "",
     "published_at": "2026-08-01T01:03:45+00:00",
-    "fetched_at": "2026-12-24T11:46:24.378336+00:00",
-    "age_hours": 3490.71,
+    "fetched_at": "2026-12-24T13:28:28.632004+00:00",
+    "age_hours": 3492.41,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2973,7 +2973,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "APTUS.NS",
@@ -2983,8 +2983,8 @@
     "url": "https://finance.yahoo.com/real-estate/articles/aptus-value-housing-finance-india-030525378.html",
     "summary": "",
     "published_at": "2026-11-05T03:05:25+00:00",
-    "fetched_at": "2026-12-24T11:34:15.826371+00:00",
-    "age_hours": 1184.48,
+    "fetched_at": "2026-12-24T13:15:59.751687+00:00",
+    "age_hours": 1186.18,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -2994,7 +2994,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "BSOFT.NS",
@@ -3004,8 +3004,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/birlasoft-ltd-bom-532400-q1-190111199.html",
     "summary": "",
     "published_at": "2026-07-28T19:01:11+00:00",
-    "fetched_at": "2026-12-24T11:39:39.257026+00:00",
-    "age_hours": 3568.64,
+    "fetched_at": "2026-12-24T13:21:38.190656+00:00",
+    "age_hours": 3570.34,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3015,7 +3015,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "BSOFT.NS",
@@ -3025,8 +3025,8 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/indian-ai-stocks-watch-september-090902535.html",
     "summary": "",
     "published_at": "2026-09-28T09:09:02+00:00",
-    "fetched_at": "2026-12-24T11:39:39.257014+00:00",
-    "age_hours": 2090.51,
+    "fetched_at": "2026-12-24T13:21:38.190645+00:00",
+    "age_hours": 2092.21,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3036,7 +3036,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "BSOFT.NS",
@@ -3046,8 +3046,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/birlasoft-holders-got-wrong-slide-131110423.html",
     "summary": "",
     "published_at": "2026-11-01T13:11:10+00:00",
-    "fetched_at": "2026-12-24T11:39:39.257003+00:00",
-    "age_hours": 1270.47,
+    "fetched_at": "2026-12-24T13:21:38.190634+00:00",
+    "age_hours": 1272.17,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3057,7 +3057,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "BSOFT.NS",
@@ -3067,8 +3067,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/did-birlasofts-fall-catch-investors-181157792.html",
     "summary": "",
     "published_at": "2026-11-18T18:11:57+00:00",
-    "fetched_at": "2026-12-24T11:39:39.256993+00:00",
-    "age_hours": 857.46,
+    "fetched_at": "2026-12-24T13:21:38.190625+00:00",
+    "age_hours": 859.16,
     "is_fresh": false,
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.38,
@@ -3080,7 +3080,7 @@
       "miss"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "BSOFT.NS",
@@ -3090,8 +3090,8 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/ptc-ptc-unveiled-orion-ai-071904654.html",
     "summary": "",
     "published_at": "2026-12-03T07:19:04+00:00",
-    "fetched_at": "2026-12-24T11:39:39.256982+00:00",
-    "age_hours": 508.34,
+    "fetched_at": "2026-12-24T13:21:38.190613+00:00",
+    "age_hours": 510.04,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3101,7 +3101,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "BSOFT.NS",
@@ -3111,8 +3111,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/ptc-ptc-bargain-ai-product-081103860.html",
     "summary": "",
     "published_at": "2026-12-03T08:11:03+00:00",
-    "fetched_at": "2026-12-24T11:39:39.256970+00:00",
-    "age_hours": 507.48,
+    "fetched_at": "2026-12-24T13:21:38.190601+00:00",
+    "age_hours": 509.18,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3122,7 +3122,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "BSOFT.NS",
@@ -3132,8 +3132,8 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/bears-saw-birlasoft-slid-100834173.html",
     "summary": "",
     "published_at": "2026-12-16T10:08:34+00:00",
-    "fetched_at": "2026-12-24T11:39:39.256954+00:00",
-    "age_hours": 193.52,
+    "fetched_at": "2026-12-24T13:21:38.190584+00:00",
+    "age_hours": 195.22,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3143,7 +3143,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SONATSOFTW.NS",
@@ -3153,8 +3153,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/sonata-software-ltd-bom-532221-010045291.html",
     "summary": "",
     "published_at": "2026-05-19T01:00:45+00:00",
-    "fetched_at": "2026-12-24T12:25:56.191308+00:00",
-    "age_hours": 5267.42,
+    "fetched_at": "2026-12-24T14:08:01.100704+00:00",
+    "age_hours": 5269.12,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3164,7 +3164,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SONATSOFTW.NS",
@@ -3174,8 +3174,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/3-capital-efficient-software-stocks-131117371.html",
     "summary": "",
     "published_at": "2026-10-31T13:11:17+00:00",
-    "fetched_at": "2026-12-24T12:25:56.191285+00:00",
-    "age_hours": 1295.24,
+    "fetched_at": "2026-12-24T14:08:01.100682+00:00",
+    "age_hours": 1296.95,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3185,7 +3185,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SONATSOFTW.NS",
@@ -3195,8 +3195,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/sonata-software-ltd-bom-532221-031335260.html",
     "summary": "",
     "published_at": "2026-11-07T03:13:35+00:00",
-    "fetched_at": "2026-12-24T12:25:56.191269+00:00",
-    "age_hours": 1137.21,
+    "fetched_at": "2026-12-24T14:08:01.100664+00:00",
+    "age_hours": 1138.91,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3206,7 +3206,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SUPREMEIND.NS",
@@ -3216,8 +3216,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/supreme-industries-ltd-bom-509930-070201581.html",
     "summary": "",
     "published_at": "2026-04-28T07:02:01+00:00",
-    "fetched_at": "2026-12-24T12:27:00.858123+00:00",
-    "age_hours": 5765.42,
+    "fetched_at": "2026-12-24T14:09:05.671307+00:00",
+    "age_hours": 5767.12,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3227,7 +3227,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SUPREMEIND.NS",
@@ -3237,8 +3237,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/supreme-industries-ltd-bom-509930-190034978.html",
     "summary": "",
     "published_at": "2026-07-28T19:00:34+00:00",
-    "fetched_at": "2026-12-24T12:27:00.858102+00:00",
-    "age_hours": 3569.44,
+    "fetched_at": "2026-12-24T14:09:05.671257+00:00",
+    "age_hours": 3571.14,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3248,7 +3248,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "HFCL.NS",
@@ -3258,8 +3258,8 @@
     "url": "https://finance.yahoo.com/news/hfcl-ltd-bom-500183-q3-010320368.html",
     "summary": "",
     "published_at": "2026-02-10T01:03:20+00:00",
-    "fetched_at": "2026-12-24T11:55:36.543099+00:00",
-    "age_hours": 7618.87,
+    "fetched_at": "2026-12-24T13:38:00.027627+00:00",
+    "age_hours": 7620.58,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3269,7 +3269,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "HFCL.NS",
@@ -3279,8 +3279,8 @@
     "url": "https://finance.yahoo.com/sectors/technology/articles/indias-ai-infrastructure-winners-add-120548927.html",
     "summary": "",
     "published_at": "2026-06-05T12:05:48+00:00",
-    "fetched_at": "2026-12-24T11:55:36.543089+00:00",
-    "age_hours": 4847.83,
+    "fetched_at": "2026-12-24T13:38:00.027616+00:00",
+    "age_hours": 4849.54,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3290,7 +3290,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "HFCL.NS",
@@ -3300,8 +3300,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/hfcl-ltd-bom-500183-q1-010107733.html",
     "summary": "",
     "published_at": "2026-07-24T01:01:07+00:00",
-    "fetched_at": "2026-12-24T11:55:36.543077+00:00",
-    "age_hours": 3682.91,
+    "fetched_at": "2026-12-24T13:38:00.027604+00:00",
+    "age_hours": 3684.61,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -3313,7 +3313,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "HFCL.NS",
@@ -3323,8 +3323,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/bharti-airtel-stock-2-indian-120944242.html",
     "summary": "",
     "published_at": "2026-10-28T12:09:44+00:00",
-    "fetched_at": "2026-12-24T11:55:36.543059+00:00",
-    "age_hours": 1367.76,
+    "fetched_at": "2026-12-24T13:38:00.027586+00:00",
+    "age_hours": 1369.47,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3334,7 +3334,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "IKS.NS",
@@ -3344,8 +3344,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/inventurus-knowledge-solutions-ltd-nse-110015294.html",
     "summary": "",
     "published_at": "2026-05-14T11:00:15+00:00",
-    "fetched_at": "2026-12-24T12:03:19.964919+00:00",
-    "age_hours": 5377.05,
+    "fetched_at": "2026-12-24T13:44:43.892403+00:00",
+    "age_hours": 5378.74,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3355,7 +3355,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "IKS.NS",
@@ -3365,8 +3365,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/tbrg-posts-q1-earnings-play-141300503.html",
     "summary": "",
     "published_at": "2026-05-22T14:13:00+00:00",
-    "fetched_at": "2026-12-24T12:03:19.964908+00:00",
-    "age_hours": 5181.84,
+    "fetched_at": "2026-12-24T13:44:43.892393+00:00",
+    "age_hours": 5183.53,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3376,7 +3376,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "IKS.NS",
@@ -3386,8 +3386,8 @@
     "url": "https://www.marketbeat.com/instant-alerts/trubridge-stockholders-approve-iks-merger-at-special-meeting-2026-07-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
     "summary": "",
     "published_at": "2026-07-11T15:01:59+00:00",
-    "fetched_at": "2026-12-24T12:03:19.964898+00:00",
-    "age_hours": 3981.02,
+    "fetched_at": "2026-12-24T13:44:43.892382+00:00",
+    "age_hours": 3982.71,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3397,7 +3397,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "IKS.NS",
@@ -3407,8 +3407,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/inventurus-knowledge-solutions-ltd-nse-131555787.html",
     "summary": "",
     "published_at": "2026-11-06T13:15:55+00:00",
-    "fetched_at": "2026-12-24T12:03:19.964868+00:00",
-    "age_hours": 1150.79,
+    "fetched_at": "2026-12-24T13:44:43.892354+00:00",
+    "age_hours": 1152.48,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3418,7 +3418,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "REDINGTON.NS",
@@ -3428,8 +3428,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/redington-ltd-bom-532805-q4-010254808.html",
     "summary": "",
     "published_at": "2026-05-15T01:02:54+00:00",
-    "fetched_at": "2026-12-24T12:22:18.061268+00:00",
-    "age_hours": 5363.32,
+    "fetched_at": "2026-12-24T14:04:22.765673+00:00",
+    "age_hours": 5365.02,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -3441,7 +3441,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "REDINGTON.NS",
@@ -3451,8 +3451,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/redington-ltd-bom-532805-q1-110023628.html",
     "summary": "",
     "published_at": "2026-07-30T11:00:23+00:00",
-    "fetched_at": "2026-12-24T12:22:18.061258+00:00",
-    "age_hours": 3529.37,
+    "fetched_at": "2026-12-24T14:04:22.765663+00:00",
+    "age_hours": 3531.07,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.762,
@@ -3467,7 +3467,7 @@
       "record profit"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "REDINGTON.NS",
@@ -3477,8 +3477,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/redington-doubters-got-wrong-221237319.html",
     "summary": "",
     "published_at": "2026-10-22T22:12:37+00:00",
-    "fetched_at": "2026-12-24T12:22:18.061247+00:00",
-    "age_hours": 1502.16,
+    "fetched_at": "2026-12-24T14:04:22.765652+00:00",
+    "age_hours": 1503.86,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3488,7 +3488,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "REDINGTON.NS",
@@ -3498,8 +3498,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/redington-ltd-bom-532805-q2-032159126.html",
     "summary": "",
     "published_at": "2026-11-06T03:21:59+00:00",
-    "fetched_at": "2026-12-24T12:22:18.061237+00:00",
-    "age_hours": 1161.01,
+    "fetched_at": "2026-12-24T14:04:22.765642+00:00",
+    "age_hours": 1162.71,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -3511,7 +3511,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "REDINGTON.NS",
@@ -3521,8 +3521,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/redington-shareholders-got-200847345.html",
     "summary": "",
     "published_at": "2026-11-27T20:08:47+00:00",
-    "fetched_at": "2026-12-24T12:22:18.061208+00:00",
-    "age_hours": 640.23,
+    "fetched_at": "2026-12-24T14:04:22.765614+00:00",
+    "age_hours": 641.93,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3532,7 +3532,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "TIINDIA.NS",
@@ -3542,8 +3542,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/tube-investments-india-nsei-tiindia-030916496.html",
     "summary": "",
     "published_at": "2026-04-07T03:09:16+00:00",
-    "fetched_at": "2026-12-24T12:32:56.515988+00:00",
-    "age_hours": 6273.39,
+    "fetched_at": "2026-12-24T14:14:28.760094+00:00",
+    "age_hours": 6275.09,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3553,7 +3553,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "TIINDIA.NS",
@@ -3563,8 +3563,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/tube-investments-india-ltd-nse-010230407.html",
     "summary": "",
     "published_at": "2026-05-15T01:02:30+00:00",
-    "fetched_at": "2026-12-24T12:32:56.515974+00:00",
-    "age_hours": 5363.51,
+    "fetched_at": "2026-12-24T14:14:28.760079+00:00",
+    "age_hours": 5365.2,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3574,7 +3574,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "TIINDIA.NS",
@@ -3584,8 +3584,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/tube-investments-india-nsei-tiindia-141053744.html",
     "summary": "",
     "published_at": "2026-06-13T14:10:53+00:00",
-    "fetched_at": "2026-12-24T12:32:56.515963+00:00",
-    "age_hours": 4654.37,
+    "fetched_at": "2026-12-24T14:14:28.760069+00:00",
+    "age_hours": 4656.06,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3595,7 +3595,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "TIINDIA.NS",
@@ -3605,8 +3605,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/tube-investments-india-ltd-nse-090355320.html",
     "summary": "",
     "published_at": "2026-11-10T09:03:55+00:00",
-    "fetched_at": "2026-12-24T12:32:56.515934+00:00",
-    "age_hours": 1059.48,
+    "fetched_at": "2026-12-24T14:14:28.760041+00:00",
+    "age_hours": 1061.18,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3616,7 +3616,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SAMMAANCAP.NS",
@@ -3626,8 +3626,8 @@
     "url": "https://www.semafor.com/article/04/01/2026/abu-dhabis-international-deal-machine-still-running",
     "summary": "",
     "published_at": "2026-04-01T12:44:20+00:00",
-    "fetched_at": "2026-12-24T12:23:38.805227+00:00",
-    "age_hours": 6407.66,
+    "fetched_at": "2026-12-24T14:05:43.727216+00:00",
+    "age_hours": 6409.36,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3637,7 +3637,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SAMMAANCAP.NS",
@@ -3647,8 +3647,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/sammaan-capital-ltd-bom-535789-030106058.html",
     "summary": "",
     "published_at": "2026-05-28T03:01:06+00:00",
-    "fetched_at": "2026-12-24T12:23:38.805213+00:00",
-    "age_hours": 5049.38,
+    "fetched_at": "2026-12-24T14:05:43.727202+00:00",
+    "age_hours": 5051.08,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3658,7 +3658,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SAMMAANCAP.NS",
@@ -3668,8 +3668,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/sammaan-capital-ltd-bom-535789-010341927.html",
     "summary": "",
     "published_at": "2026-08-18T01:03:41+00:00",
-    "fetched_at": "2026-12-24T12:23:38.805196+00:00",
-    "age_hours": 3083.33,
+    "fetched_at": "2026-12-24T14:05:43.727185+00:00",
+    "age_hours": 3085.03,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3679,7 +3679,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ZFCVINDIA.NS",
@@ -3689,8 +3689,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/zf-commercial-vehicle-control-systems-030051488.html",
     "summary": "",
     "published_at": "2026-07-30T03:00:51+00:00",
-    "fetched_at": "2026-12-24T12:36:18.771223+00:00",
-    "age_hours": 3537.59,
+    "fetched_at": "2026-12-24T14:17:51.697593+00:00",
+    "age_hours": 3539.28,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3700,7 +3700,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ZFCVINDIA.NS",
@@ -3710,8 +3710,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/vinfast-auto-2-other-ev-201309625.html",
     "summary": "",
     "published_at": "2026-12-10T20:13:09+00:00",
-    "fetched_at": "2026-12-24T12:36:18.771206+00:00",
-    "age_hours": 328.39,
+    "fetched_at": "2026-12-24T14:17:51.697575+00:00",
+    "age_hours": 330.08,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3721,7 +3721,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ABFRL.NS",
@@ -3731,8 +3731,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/aditya-birla-fashion-retail-ltd-030909678.html",
     "summary": "",
     "published_at": "2026-11-10T03:09:09+00:00",
-    "fetched_at": "2026-12-24T11:31:05.895179+00:00",
-    "age_hours": 1064.37,
+    "fetched_at": "2026-12-24T13:12:53.933749+00:00",
+    "age_hours": 1066.06,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3742,7 +3742,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ABFRL.NS",
@@ -3752,8 +3752,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/why-aditya-birla-bears-were-140823283.html",
     "summary": "",
     "published_at": "2026-11-10T14:08:23+00:00",
-    "fetched_at": "2026-12-24T11:31:05.895166+00:00",
-    "age_hours": 1053.38,
+    "fetched_at": "2026-12-24T13:12:53.933737+00:00",
+    "age_hours": 1055.08,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3763,7 +3763,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ABFRL.NS",
@@ -3773,8 +3773,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/aditya-birla-holders-got-wrong-220837944.html",
     "summary": "",
     "published_at": "2026-11-26T22:08:37+00:00",
-    "fetched_at": "2026-12-24T11:31:05.895150+00:00",
-    "age_hours": 661.37,
+    "fetched_at": "2026-12-24T13:12:53.933719+00:00",
+    "age_hours": 663.07,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3784,7 +3784,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "USHAMART.NS",
@@ -3794,8 +3794,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/usha-martin-ltd-bom-517146-190057263.html",
     "summary": "",
     "published_at": "2026-05-01T19:00:57+00:00",
-    "fetched_at": "2026-12-24T12:34:17.392691+00:00",
-    "age_hours": 5681.56,
+    "fetched_at": "2026-12-24T14:15:49.522367+00:00",
+    "age_hours": 5683.25,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3805,7 +3805,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "USHAMART.NS",
@@ -3815,8 +3815,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/usha-martin-ltd-bom-517146-170426123.html",
     "summary": "",
     "published_at": "2026-11-16T17:04:26+00:00",
-    "fetched_at": "2026-12-24T12:34:17.392674+00:00",
-    "age_hours": 907.5,
+    "fetched_at": "2026-12-24T14:15:49.522351+00:00",
+    "age_hours": 909.19,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3826,7 +3826,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "NLCINDIA.NS",
@@ -3836,8 +3836,8 @@
     "url": "https://www.power-technology.com/news/nlcil-nalco-thermal-renewable-energy/",
     "summary": "",
     "published_at": "2026-02-16T11:13:31+00:00",
-    "fetched_at": "2026-12-24T12:13:51.910931+00:00",
-    "age_hours": 7465.01,
+    "fetched_at": "2026-12-24T13:55:16.203073+00:00",
+    "age_hours": 7466.7,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3847,7 +3847,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "NLCINDIA.NS",
@@ -3857,8 +3857,8 @@
     "url": "https://finance.yahoo.com/news/ptc-india-ltd-bom-532524-170039709.html",
     "summary": "",
     "published_at": "2026-02-16T17:00:39+00:00",
-    "fetched_at": "2026-12-24T12:13:51.910922+00:00",
-    "age_hours": 7459.22,
+    "fetched_at": "2026-12-24T13:55:16.203063+00:00",
+    "age_hours": 7460.91,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3868,7 +3868,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "NLCINDIA.NS",
@@ -3878,8 +3878,8 @@
     "url": "https://finance.yahoo.com/sectors/energy/articles/nlc-india-ltd-bom-513683-010109039.html",
     "summary": "",
     "published_at": "2026-06-03T01:01:09+00:00",
-    "fetched_at": "2026-12-24T12:13:51.910911+00:00",
-    "age_hours": 4907.21,
+    "fetched_at": "2026-12-24T13:55:16.203052+00:00",
+    "age_hours": 4908.9,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -3891,7 +3891,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "NLCINDIA.NS",
@@ -3901,8 +3901,8 @@
     "url": "https://www.mining-technology.com/news/nlcil-csir-cecri-mou-critical-mineral-extraction/",
     "summary": "",
     "published_at": "2026-06-11T14:43:43+00:00",
-    "fetched_at": "2026-12-24T12:13:51.910900+00:00",
-    "age_hours": 4701.5,
+    "fetched_at": "2026-12-24T13:55:16.203041+00:00",
+    "age_hours": 4703.19,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3912,7 +3912,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "NLCINDIA.NS",
@@ -3922,8 +3922,8 @@
     "url": "https://www.power-technology.com/news/nlc-india-nalco-1080mw-thermal-plant-odisha/",
     "summary": "",
     "published_at": "2026-07-09T13:12:37+00:00",
-    "fetched_at": "2026-12-24T12:13:51.910889+00:00",
-    "age_hours": 4031.02,
+    "fetched_at": "2026-12-24T13:55:16.203031+00:00",
+    "age_hours": 4032.71,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3933,7 +3933,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "NLCINDIA.NS",
@@ -3943,8 +3943,8 @@
     "url": "https://www.energyglobal.com/wind/30072026/inox-wind-secures-200-mw-turnkey-order-from-nlc-india-ltd/?yptr=yahoo",
     "summary": "",
     "published_at": "2026-07-30T10:00:00+00:00",
-    "fetched_at": "2026-12-24T12:13:51.910872+00:00",
-    "age_hours": 3530.23,
+    "fetched_at": "2026-12-24T13:55:16.203014+00:00",
+    "age_hours": 3531.92,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -3954,7 +3954,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "LLOYDSME.NS",
@@ -3964,8 +3964,8 @@
     "url": "https://finance.yahoo.com/news/lloyds-metals-energy-ltd-bom-010127974.html",
     "summary": "",
     "published_at": "2026-02-06T01:01:27+00:00",
-    "fetched_at": "2026-12-24T12:10:13.574571+00:00",
-    "age_hours": 7715.15,
+    "fetched_at": "2026-12-24T13:51:35.888853+00:00",
+    "age_hours": 7716.84,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -3977,7 +3977,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "LLOYDSME.NS",
@@ -3987,8 +3987,8 @@
     "url": "https://finance.yahoo.com/energy/articles/lloyds-metals-energy-ltd-bom-051831783.html",
     "summary": "",
     "published_at": "2026-11-06T05:18:31+00:00",
-    "fetched_at": "2026-12-24T12:10:13.574538+00:00",
-    "age_hours": 1158.86,
+    "fetched_at": "2026-12-24T13:51:35.888819+00:00",
+    "age_hours": 1160.55,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -4000,7 +4000,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "HEROMOTOCO.NS",
@@ -4010,8 +4010,8 @@
     "url": "https://finance.yahoo.com/news/hero-motocorp-ltd-bom-500182-010337992.html",
     "summary": "",
     "published_at": "2026-02-07T01:03:37+00:00",
-    "fetched_at": "2026-12-24T11:55:52.684206+00:00",
-    "age_hours": 7690.87,
+    "fetched_at": "2026-12-24T13:38:16.175852+00:00",
+    "age_hours": 7692.58,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -4023,7 +4023,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "HEROMOTOCO.NS",
@@ -4033,8 +4033,8 @@
     "url": "https://www.rideapart.com/news/802292/hero-motocorp-zero-investment-92-percent-markdown/",
     "summary": "",
     "published_at": "2026-07-22T11:44:00+00:00",
-    "fetched_at": "2026-12-24T11:55:52.684194+00:00",
-    "age_hours": 3720.2,
+    "fetched_at": "2026-12-24T13:38:16.175841+00:00",
+    "age_hours": 3721.9,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -4044,7 +4044,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "HEROMOTOCO.NS",
@@ -4054,8 +4054,8 @@
     "url": "https://www.rideapart.com/features/803640/tvs-sales-success-beats-honda-hero/",
     "summary": "",
     "published_at": "2026-08-05T12:34:00+00:00",
-    "fetched_at": "2026-12-24T11:55:52.684182+00:00",
-    "age_hours": 3383.36,
+    "fetched_at": "2026-12-24T13:38:16.175828+00:00",
+    "age_hours": 3385.07,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -4065,7 +4065,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "HEROMOTOCO.NS",
@@ -4075,8 +4075,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/hero-motocorp-ltd-bom-500182-130043205.html",
     "summary": "",
     "published_at": "2026-08-07T13:00:43+00:00",
-    "fetched_at": "2026-12-24T11:55:52.684162+00:00",
-    "age_hours": 3334.92,
+    "fetched_at": "2026-12-24T13:38:16.175807+00:00",
+    "age_hours": 3336.63,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -4088,7 +4088,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "TATACHEM.NS",
@@ -4098,8 +4098,8 @@
     "url": "https://finance.yahoo.com/news/tata-chemicals-ltd-bom-500770-210032644.html",
     "summary": "",
     "published_at": "2026-02-02T21:00:32+00:00",
-    "fetched_at": "2026-12-24T12:28:26.275219+00:00",
-    "age_hours": 7791.47,
+    "fetched_at": "2026-12-24T14:10:26.466735+00:00",
+    "age_hours": 7793.17,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -4109,7 +4109,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "FIVESTAR.NS",
@@ -4119,8 +4119,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/five-star-business-finance-ltd-070051208.html",
     "summary": "",
     "published_at": "2026-04-30T07:00:51+00:00",
-    "fetched_at": "2026-12-24T11:50:50.851601+00:00",
-    "age_hours": 5716.83,
+    "fetched_at": "2026-12-24T13:33:17.286159+00:00",
+    "age_hours": 5718.54,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -4130,7 +4130,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "FIVESTAR.NS",
@@ -4140,8 +4140,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/five-star-business-finance-ltd-010303775.html",
     "summary": "",
     "published_at": "2026-07-28T01:03:03+00:00",
-    "fetched_at": "2026-12-24T11:50:50.851584+00:00",
-    "age_hours": 3586.8,
+    "fetched_at": "2026-12-24T13:33:17.286144+00:00",
+    "age_hours": 3588.5,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -4153,7 +4153,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ASTRAL.NS",
@@ -4163,8 +4163,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/astral-ltd-bom-532830-q2-130828772.html",
     "summary": "",
     "published_at": "2026-11-06T13:08:28+00:00",
-    "fetched_at": "2026-12-24T11:34:56.254600+00:00",
-    "age_hours": 1150.44,
+    "fetched_at": "2026-12-24T13:16:40.107950+00:00",
+    "age_hours": 1152.14,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -4176,7 +4176,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SRF.NS",
@@ -4186,8 +4186,8 @@
     "url": "https://finance.yahoo.com/news/srf-ltd-bom-503806-q3-170122921.html",
     "summary": "",
     "published_at": "2026-01-20T17:01:22+00:00",
-    "fetched_at": "2026-12-24T12:23:14.579523+00:00",
-    "age_hours": 8107.36,
+    "fetched_at": "2026-12-24T14:05:19.251487+00:00",
+    "age_hours": 8109.07,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -4197,7 +4197,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "SRF.NS",
@@ -4207,8 +4207,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/srf-ltd-bom-503806-q1-130031388.html",
     "summary": "",
     "published_at": "2026-07-23T13:00:31+00:00",
-    "fetched_at": "2026-12-24T12:23:14.579505+00:00",
-    "age_hours": 3695.38,
+    "fetched_at": "2026-12-24T14:05:19.251470+00:00",
+    "age_hours": 3697.08,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -4222,7 +4222,7 @@
       "expansion"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "CARTRADE.NS",
@@ -4232,8 +4232,8 @@
     "url": "https://finance.yahoo.com/news/evolving-story-shapes-cartrade-tech-231632708.html",
     "summary": "",
     "published_at": "2026-01-26T23:16:32+00:00",
-    "fetched_at": "2026-12-24T11:42:29.037550+00:00",
-    "age_hours": 7956.43,
+    "fetched_at": "2026-12-24T13:24:27.730220+00:00",
+    "age_hours": 7958.13,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -4243,7 +4243,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "CARTRADE.NS",
@@ -4253,8 +4253,8 @@
     "url": "https://finance.yahoo.com/news/cartrade-tech-nsei-cartrade-narrative-091236209.html",
     "summary": "",
     "published_at": "2026-02-25T09:12:36+00:00",
-    "fetched_at": "2026-12-24T11:42:29.037538+00:00",
-    "age_hours": 7250.5,
+    "fetched_at": "2026-12-24T13:24:27.730207+00:00",
+    "age_hours": 7252.2,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -4264,7 +4264,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "CARTRADE.NS",
@@ -4274,8 +4274,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/cartrade-tech-nsei-cartrade-stock-151514804.html",
     "summary": "",
     "published_at": "2026-07-16T15:15:14+00:00",
-    "fetched_at": "2026-12-24T11:42:29.037509+00:00",
-    "age_hours": 3860.45,
+    "fetched_at": "2026-12-24T13:24:27.730165+00:00",
+    "age_hours": 3862.15,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -4285,7 +4285,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "CARTRADE.NS",
@@ -4295,8 +4295,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/cartrade-tech-ltd-bom-543333-030052865.html",
     "summary": "",
     "published_at": "2026-07-30T03:00:52+00:00",
-    "fetched_at": "2026-12-24T11:42:29.037491+00:00",
-    "age_hours": 3536.69,
+    "fetched_at": "2026-12-24T13:24:27.730148+00:00",
+    "age_hours": 3538.39,
     "is_fresh": false,
     "sentiment": "POSITIVE",
     "sentiment_score": 0.38,
@@ -4308,7 +4308,7 @@
       "record"
     ],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ZYDUSWELL.NS",
@@ -4318,8 +4318,8 @@
     "url": "https://finance.yahoo.com/news/zydus-wellness-ltd-bom-531335-010449457.html",
     "summary": "",
     "published_at": "2026-02-05T01:04:49+00:00",
-    "fetched_at": "2026-12-24T12:36:59.149664+00:00",
-    "age_hours": 7739.54,
+    "fetched_at": "2026-12-24T14:18:32.199591+00:00",
+    "age_hours": 7741.23,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -4329,7 +4329,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "ZYDUSWELL.NS",
@@ -4339,8 +4339,8 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/zydus-wellness-ltd-bom-531335-010314398.html",
     "summary": "",
     "published_at": "2026-08-06T01:03:14+00:00",
-    "fetched_at": "2026-12-24T12:36:59.149646+00:00",
-    "age_hours": 3371.56,
+    "fetched_at": "2026-12-24T14:18:32.199574+00:00",
+    "age_hours": 3373.26,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -4350,7 +4350,7 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   },
   {
     "symbol": "KEI.NS",
@@ -4360,8 +4360,8 @@
     "url": "https://finance.yahoo.com/news/kei-industries-ltd-bom-517569-130106421.html",
     "summary": "",
     "published_at": "2026-01-22T13:01:06+00:00",
-    "fetched_at": "2026-12-24T12:06:43.184643+00:00",
-    "age_hours": 8063.09,
+    "fetched_at": "2026-12-24T13:48:05.878691+00:00",
+    "age_hours": 8064.78,
     "is_fresh": false,
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.0,
@@ -4371,6 +4371,6 @@
     "risk_level": "NONE",
     "matched_keywords": [],
     "checkpoint": "close",
-    "decision_at": "2026-12-24T18:07:15+05:30"
+    "decision_at": "2026-12-24T19:48:48+05:30"
   }
 ]

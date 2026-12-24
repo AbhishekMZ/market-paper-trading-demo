@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-24T18:07:15+05:30",
+  "as_of": "2026-12-24T19:48:48+05:30",
   "starting_capital": 10000.0,
   "monthly_capital": 10000.0,
-  "cash": 24.57,
-  "holdings_value": 9280.6,
+  "cash": 78.37,
+  "holdings_value": 9226.8,
   "total_value": 9305.17,
-  "realized_pnl": -702.79,
-  "unrealized_pnl": 7.96,
+  "realized_pnl": -704.61,
+  "unrealized_pnl": 9.78,
   "positions": [
     {
       "symbol": "ITC.NS",
@@ -124,23 +124,6 @@
       "data_status": "OK"
     },
     {
-      "symbol": "MEESHO.NS",
-      "exchange": "NSE",
-      "name": "MEESHO.NS",
-      "quantity": 3,
-      "avg_price": 267.1067,
-      "invested": 801.32,
-      "last_price": 266.5,
-      "current_value": 799.5,
-      "unrealized_pnl": -1.82,
-      "unrealized_pnl_pct": -0.23,
-      "bot_owned": true,
-      "opened_at": "2026-12-22T18:07:43+05:30",
-      "signal_id": "sig_c70a30fd3d7d",
-      "risk_status": "OK",
-      "data_status": "OK"
-    },
-    {
       "symbol": "PPLPHARMA.NS",
       "exchange": "NSE",
       "name": "PPLPHARMA.NS",
@@ -192,23 +175,6 @@
       "data_status": "OK"
     },
     {
-      "symbol": "MOTILALOFS.NS",
-      "exchange": "NSE",
-      "name": "MOTILALOFS.NS",
-      "quantity": 1,
-      "avg_price": 1289.4,
-      "invested": 1289.4,
-      "last_price": 1289.4,
-      "current_value": 1289.4,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
-      "bot_owned": true,
-      "opened_at": "2026-12-24T18:07:15+05:30",
-      "signal_id": "sig_930a8bd840ab",
-      "risk_status": "OK",
-      "data_status": "OK"
-    },
-    {
       "symbol": "URBANCO.NS",
       "exchange": "NSE",
       "name": "URBANCO.NS",
@@ -222,6 +188,40 @@
       "bot_owned": true,
       "opened_at": "2026-12-24T18:07:15+05:30",
       "signal_id": "sig_73bcd08e2d6e",
+      "risk_status": "OK",
+      "data_status": "OK"
+    },
+    {
+      "symbol": "MOTILALOFS.NS",
+      "exchange": "NSE",
+      "name": "MOTILALOFS.NS",
+      "quantity": 1,
+      "avg_price": 1289.4,
+      "invested": 1289.4,
+      "last_price": 1289.4,
+      "current_value": 1289.4,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "bot_owned": true,
+      "opened_at": "2026-12-24T19:48:48+05:30",
+      "signal_id": "sig_435669486daf",
+      "risk_status": "OK",
+      "data_status": "OK"
+    },
+    {
+      "symbol": "THELEELA.NS",
+      "exchange": "NSE",
+      "name": "THELEELA.NS",
+      "quantity": 1,
+      "avg_price": 745.7,
+      "invested": 745.7,
+      "last_price": 745.7,
+      "current_value": 745.7,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "bot_owned": true,
+      "opened_at": "2026-12-24T19:48:48+05:30",
+      "signal_id": "sig_7570936d9c91",
       "risk_status": "OK",
       "data_status": "OK"
     }
@@ -941,6 +941,32 @@
       "closed_at": "2026-12-24T18:07:15+05:30",
       "bot_owned": true,
       "reason": "Paper cash buffer: free ₹1838 (20% of book)."
+    },
+    {
+      "symbol": "MOTILALOFS.NS",
+      "exchange": "NSE",
+      "quantity": 1,
+      "avg_price": 1289.4,
+      "exit_price": 1289.4,
+      "realized_pnl": 0.0,
+      "realized_pnl_pct": 0.0,
+      "opened_at": "2026-12-24T18:07:15+05:30",
+      "closed_at": "2026-12-24T19:48:48+05:30",
+      "bot_owned": true,
+      "reason": "Paper cash buffer: free ₹1836 (20% of book)."
+    },
+    {
+      "symbol": "MEESHO.NS",
+      "exchange": "NSE",
+      "quantity": 3,
+      "avg_price": 267.1067,
+      "exit_price": 266.5,
+      "realized_pnl": -1.82,
+      "realized_pnl_pct": -0.23,
+      "opened_at": "2026-12-22T18:07:43+05:30",
+      "closed_at": "2026-12-24T19:48:48+05:30",
+      "bot_owned": true,
+      "reason": "Paper cash buffer: free ₹547 (20% of book)."
     }
   ],
   "peak_total_value": 10382.7,

@@ -1,48 +1,14 @@
 {
-  "as_of": "2026-12-24T18:08:01+05:30",
+  "as_of": "2026-12-24T19:49:42+05:30",
   "checkpoint": "close",
   "open_escalations": [
     {
-      "symbol": "URBANCO.NS",
-      "severity": "HIGH",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +15.7% since last observation.",
-      "trigger_ids": [
-        "trg_6e282c99c7a3",
-        "trg_c1dab05e1ee6"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "URBANCO.NS",
-        "score": 68.4,
-        "label": "WATCH",
-        "previous_label": null,
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 68.4/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['volatility_risk', 'portfolio_fit'] negative.",
-        "strengthened": false
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_f51b0efebdae",
-      "created_at": "2026-12-24T18:08:01+05:30",
-      "expires_at": "2026-12-24T18:08:01+05:30"
-    },
-    {
       "symbol": "REDINGTON.NS",
-      "severity": "MEDIUM",
+      "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Moved -3.4% since last observation.",
+      "reason": "Gap -3.4% vs previous close.",
       "trigger_ids": [
-        "trg_91def129233e",
-        "trg_2b61e93e019a"
+        "trg_34ef238ea0c8"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -50,78 +16,45 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_1bfefbf7f573",
-      "created_at": "2026-12-24T18:08:01+05:30",
-      "expires_at": "2026-12-24T18:08:01+05:30"
+      "escalation_id": "esc_1c8fee1bdca6",
+      "created_at": "2026-12-24T19:49:42+05:30",
+      "expires_at": "2026-12-24T19:49:42+05:30"
     },
     {
-      "symbol": "LEMONTREE.NS",
-      "severity": "MEDIUM",
-      "action_type": "SELL_REVIEW",
-      "reason": "Held position at -8.5% breaches soft-loss -7%.",
+      "symbol": "URBANCO.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -3.0% vs previous close.",
       "trigger_ids": [
-        "trg_f2e7905fb89c"
+        "trg_f1c1e42cf56d"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
       "focused_analysis_result": null,
-      "manual_review_required": true,
+      "manual_review_required": false,
       "email_sent": false,
-      "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
-      "escalation_id": "esc_35dd784b7215",
-      "created_at": "2026-12-24T18:08:01+05:30",
-      "expires_at": "2026-12-24T18:08:01+05:30"
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_9e18b363b7e5",
+      "created_at": "2026-12-24T19:49:42+05:30",
+      "expires_at": "2026-12-24T19:49:42+05:30"
     },
     {
       "symbol": "COFORGE.NS",
-      "severity": "MEDIUM",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +5.9% since last observation.",
-      "trigger_ids": [
-        "trg_cfd087490ae6",
-        "trg_d37f96d7be51"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "COFORGE.NS",
-        "score": 66.4,
-        "label": "WATCH",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 66.4/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, trend_following=71. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['mean_reversion'] negative.",
-        "strengthened": true
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_e735ce4d1282",
-      "created_at": "2026-12-24T18:08:01+05:30",
-      "expires_at": "2026-12-24T18:08:01+05:30"
-    },
-    {
-      "symbol": "WELSPUNLIV.NS",
       "severity": "LOW",
-      "action_type": "TRIM_REVIEW",
-      "reason": "Held position up 16.4% — review for trimming.",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -4.7% vs previous close.",
       "trigger_ids": [
-        "trg_1bb424a759ee"
+        "trg_cb3635dc03d4"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
       "focused_analysis_result": null,
-      "manual_review_required": true,
+      "manual_review_required": false,
       "email_sent": false,
-      "final_decision": "Profit-review — consider trimming (manual).",
-      "escalation_id": "esc_94a285609bc9",
-      "created_at": "2026-12-24T18:08:01+05:30",
-      "expires_at": "2026-12-24T18:08:01+05:30"
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_b509f19564fe",
+      "created_at": "2026-12-24T19:49:42+05:30",
+      "expires_at": "2026-12-24T19:49:42+05:30"
     }
   ],
   "actions_taken": [],

@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-24T18:08:01+05:30",
+  "as_of": "2026-12-24T19:49:42+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 13,
-  "triggers_this_run": 8,
-  "escalations": 5,
+  "triggers_this_run": 5,
+  "escalations": 3,
   "actions_taken": [],
   "blocked_actions": [],
-  "throttled": 0,
+  "throttled": 2,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 418,
-    "triggers_detected": 1965,
-    "escalations_created": 1214,
+    "observation_runs": 419,
+    "triggers_detected": 1970,
+    "escalations_created": 1217,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 190,
     "emails_sent_total": 0,
-    "last_run": "2026-12-24T18:08:01+05:30",
+    "last_run": "2026-12-24T19:49:42+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -32,12 +32,12 @@
       "MSUMI.NS",
       "LEMONTREE.NS",
       "GROWW.NS",
-      "MEESHO.NS",
       "PPLPHARMA.NS",
       "POONAWALLA.NS",
       "ITCHOTELS.NS",
-      "MOTILALOFS.NS",
       "URBANCO.NS",
+      "MOTILALOFS.NS",
+      "THELEELA.NS",
       "COFORGE.NS",
       "M&M.NS"
     ],
@@ -49,12 +49,12 @@
       "MSUMI.NS",
       "LEMONTREE.NS",
       "GROWW.NS",
-      "MEESHO.NS",
       "PPLPHARMA.NS",
       "POONAWALLA.NS",
       "ITCHOTELS.NS",
+      "URBANCO.NS",
       "MOTILALOFS.NS",
-      "URBANCO.NS"
+      "THELEELA.NS"
     ],
     "triggers": [
       {
@@ -74,30 +74,9 @@
         "recommended_next_step": "Consider trim (manual).",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_94a285609bc9",
-        "trigger_id": "trg_1bb424a759ee",
-        "detected_at": "2026-12-24T18:07:26+05:30"
-      },
-      {
-        "symbol": "REDINGTON.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved -3.4% since last observation.",
-        "company_name": "REDINGTON.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 310.6499938964844,
-        "previous_price": null,
-        "change_pct": -3.43,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": false,
-        "blocks_action": false,
-        "created_escalation_id": "esc_1bfefbf7f573",
-        "trigger_id": "trg_91def129233e",
-        "detected_at": "2026-12-24T18:07:26+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_71edb20cafd9",
+        "detected_at": "2026-12-24T19:48:59+05:30"
       },
       {
         "symbol": "REDINGTON.NS",
@@ -116,9 +95,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_1bfefbf7f573",
-        "trigger_id": "trg_2b61e93e019a",
-        "detected_at": "2026-12-24T18:07:26+05:30"
+        "created_escalation_id": "esc_1c8fee1bdca6",
+        "trigger_id": "trg_34ef238ea0c8",
+        "detected_at": "2026-12-24T19:48:59+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
@@ -137,30 +116,9 @@
         "recommended_next_step": "SELL_REVIEW.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_35dd784b7215",
-        "trigger_id": "trg_f2e7905fb89c",
-        "detected_at": "2026-12-24T18:07:35+05:30"
-      },
-      {
-        "symbol": "URBANCO.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "HIGH",
-        "reason": "Moved +15.7% since last observation.",
-        "company_name": "URBANCO.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 200.6699981689453,
-        "previous_price": null,
-        "change_pct": 15.73,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": "esc_f51b0efebdae",
-        "trigger_id": "trg_6e282c99c7a3",
-        "detected_at": "2026-12-24T18:07:53+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_cc30c7f9b1cf",
+        "detected_at": "2026-12-24T19:49:08+05:30"
       },
       {
         "symbol": "URBANCO.NS",
@@ -179,30 +137,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_f51b0efebdae",
-        "trigger_id": "trg_c1dab05e1ee6",
-        "detected_at": "2026-12-24T18:07:53+05:30"
-      },
-      {
-        "symbol": "COFORGE.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved +5.9% since last observation.",
-        "company_name": "Coforge Ltd.",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 2180.0,
-        "previous_price": null,
-        "change_pct": 5.9,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": "esc_e735ce4d1282",
-        "trigger_id": "trg_cfd087490ae6",
-        "detected_at": "2026-12-24T18:08:01+05:30"
+        "created_escalation_id": "esc_9e18b363b7e5",
+        "trigger_id": "trg_f1c1e42cf56d",
+        "detected_at": "2026-12-24T19:49:25+05:30"
       },
       {
         "symbol": "COFORGE.NS",
@@ -221,54 +158,31 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_e735ce4d1282",
-        "trigger_id": "trg_d37f96d7be51",
-        "detected_at": "2026-12-24T18:08:01+05:30"
+        "created_escalation_id": "esc_b509f19564fe",
+        "trigger_id": "trg_cb3635dc03d4",
+        "detected_at": "2026-12-24T19:49:42+05:30"
       }
     ],
-    "throttled": [],
-    "escalations": [
+    "throttled": [
       {
-        "symbol": "URBANCO.NS",
-        "severity": "HIGH",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Moved +15.7% since last observation.",
-        "trigger_ids": [
-          "trg_6e282c99c7a3",
-          "trg_c1dab05e1ee6"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "URBANCO.NS",
-          "score": 68.4,
-          "label": "WATCH",
-          "previous_label": null,
-          "valid_opportunity": false,
-          "action_allowed": false,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 68.4/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['volatility_risk', 'portfolio_fit'] negative.",
-          "strengthened": false
-        },
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_f51b0efebdae",
-        "created_at": "2026-12-24T18:08:01+05:30",
-        "expires_at": "2026-12-24T18:08:01+05:30"
+        "symbol": "LEMONTREE.NS",
+        "trigger": "SOFT_LOSS_REVIEW",
+        "reason": "cooldown"
       },
       {
+        "symbol": "WELSPUNLIV.NS",
+        "trigger": "PROFIT_REVIEW",
+        "reason": "cooldown"
+      }
+    ],
+    "escalations": [
+      {
         "symbol": "REDINGTON.NS",
-        "severity": "MEDIUM",
+        "severity": "LOW",
         "action_type": "OBSERVE_ONLY",
-        "reason": "Moved -3.4% since last observation.",
+        "reason": "Gap -3.4% vs previous close.",
         "trigger_ids": [
-          "trg_91def129233e",
-          "trg_2b61e93e019a"
+          "trg_34ef238ea0c8"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
@@ -276,83 +190,50 @@
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Logged for observation.",
-        "escalation_id": "esc_1bfefbf7f573",
-        "created_at": "2026-12-24T18:08:01+05:30",
-        "expires_at": "2026-12-24T18:08:01+05:30"
+        "escalation_id": "esc_1c8fee1bdca6",
+        "created_at": "2026-12-24T19:49:42+05:30",
+        "expires_at": "2026-12-24T19:49:42+05:30"
       },
       {
-        "symbol": "LEMONTREE.NS",
-        "severity": "MEDIUM",
-        "action_type": "SELL_REVIEW",
-        "reason": "Held position at -8.5% breaches soft-loss -7%.",
+        "symbol": "URBANCO.NS",
+        "severity": "LOW",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Gap -3.0% vs previous close.",
         "trigger_ids": [
-          "trg_f2e7905fb89c"
+          "trg_f1c1e42cf56d"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
         "focused_analysis_result": null,
-        "manual_review_required": true,
+        "manual_review_required": false,
         "email_sent": false,
-        "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
-        "escalation_id": "esc_35dd784b7215",
-        "created_at": "2026-12-24T18:08:01+05:30",
-        "expires_at": "2026-12-24T18:08:01+05:30"
+        "final_decision": "Logged for observation.",
+        "escalation_id": "esc_9e18b363b7e5",
+        "created_at": "2026-12-24T19:49:42+05:30",
+        "expires_at": "2026-12-24T19:49:42+05:30"
       },
       {
         "symbol": "COFORGE.NS",
-        "severity": "MEDIUM",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Moved +5.9% since last observation.",
-        "trigger_ids": [
-          "trg_cfd087490ae6",
-          "trg_d37f96d7be51"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "COFORGE.NS",
-          "score": 66.4,
-          "label": "WATCH",
-          "previous_label": "WATCH",
-          "valid_opportunity": false,
-          "action_allowed": false,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 66.4/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, trend_following=71. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['mean_reversion'] negative.",
-          "strengthened": true
-        },
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_e735ce4d1282",
-        "created_at": "2026-12-24T18:08:01+05:30",
-        "expires_at": "2026-12-24T18:08:01+05:30"
-      },
-      {
-        "symbol": "WELSPUNLIV.NS",
         "severity": "LOW",
-        "action_type": "TRIM_REVIEW",
-        "reason": "Held position up 16.4% — review for trimming.",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Gap -4.7% vs previous close.",
         "trigger_ids": [
-          "trg_1bb424a759ee"
+          "trg_cb3635dc03d4"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
         "focused_analysis_result": null,
-        "manual_review_required": true,
+        "manual_review_required": false,
         "email_sent": false,
-        "final_decision": "Profit-review — consider trimming (manual).",
-        "escalation_id": "esc_94a285609bc9",
-        "created_at": "2026-12-24T18:08:01+05:30",
-        "expires_at": "2026-12-24T18:08:01+05:30"
+        "final_decision": "Logged for observation.",
+        "escalation_id": "esc_b509f19564fe",
+        "created_at": "2026-12-24T19:49:42+05:30",
+        "expires_at": "2026-12-24T19:49:42+05:30"
       }
     ],
     "actions_taken": [],
     "blocked_actions": [],
     "emails_sent": 0,
-    "as_of": "2026-12-24T18:07:17+05:30"
+    "as_of": "2026-12-24T19:48:50+05:30"
   }
 }
