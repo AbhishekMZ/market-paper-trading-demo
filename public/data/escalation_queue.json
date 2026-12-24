@@ -1,5 +1,126 @@
 [
   {
+    "symbol": "WELSPUNLIV.NS",
+    "severity": "LOW",
+    "action_type": "TRIM_REVIEW",
+    "reason": "Held position up 16.4% — review for trimming.",
+    "trigger_ids": [
+      "trg_1bb424a759ee"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "Profit-review — consider trimming (manual).",
+    "escalation_id": "esc_94a285609bc9",
+    "created_at": "2026-12-24T18:08:01+05:30",
+    "expires_at": "2026-12-24T18:08:01+05:30"
+  },
+  {
+    "symbol": "COFORGE.NS",
+    "severity": "MEDIUM",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +5.9% since last observation.",
+    "trigger_ids": [
+      "trg_cfd087490ae6",
+      "trg_d37f96d7be51"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "COFORGE.NS",
+      "score": 66.4,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 66.4/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, trend_following=71. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['mean_reversion'] negative.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_e735ce4d1282",
+    "created_at": "2026-12-24T18:08:01+05:30",
+    "expires_at": "2026-12-24T18:08:01+05:30"
+  },
+  {
+    "symbol": "LEMONTREE.NS",
+    "severity": "MEDIUM",
+    "action_type": "SELL_REVIEW",
+    "reason": "Held position at -8.5% breaches soft-loss -7%.",
+    "trigger_ids": [
+      "trg_f2e7905fb89c"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+    "escalation_id": "esc_35dd784b7215",
+    "created_at": "2026-12-24T18:08:01+05:30",
+    "expires_at": "2026-12-24T18:08:01+05:30"
+  },
+  {
+    "symbol": "REDINGTON.NS",
+    "severity": "MEDIUM",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved -3.4% since last observation.",
+    "trigger_ids": [
+      "trg_91def129233e",
+      "trg_2b61e93e019a"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_1bfefbf7f573",
+    "created_at": "2026-12-24T18:08:01+05:30",
+    "expires_at": "2026-12-24T18:08:01+05:30"
+  },
+  {
+    "symbol": "URBANCO.NS",
+    "severity": "HIGH",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +15.7% since last observation.",
+    "trigger_ids": [
+      "trg_6e282c99c7a3",
+      "trg_c1dab05e1ee6"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "URBANCO.NS",
+      "score": 68.4,
+      "label": "WATCH",
+      "previous_label": null,
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 68.4/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=90, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['volatility_risk', 'portfolio_fit'] negative.",
+      "strengthened": false
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_f51b0efebdae",
+    "created_at": "2026-12-24T18:08:01+05:30",
+    "expires_at": "2026-12-24T18:08:01+05:30"
+  },
+  {
     "symbol": "GROWW.NS",
     "severity": "LOW",
     "action_type": "BLOCKED_BY_RISK",
@@ -2403,141 +2524,5 @@
     "escalation_id": "esc_c9b92ac1c1b9",
     "created_at": "2026-12-15T03:27:30+05:30",
     "expires_at": "2026-12-15T03:27:30+05:30"
-  },
-  {
-    "symbol": "GESHIP.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -3.5% since last observation.",
-    "trigger_ids": [
-      "trg_5e9ec6339242",
-      "trg_ee7cc724002e"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_264cac3b3fac",
-    "created_at": "2026-12-15T03:27:30+05:30",
-    "expires_at": "2026-12-15T03:27:30+05:30"
-  },
-  {
-    "symbol": "THELEELA.NS",
-    "severity": "MEDIUM",
-    "action_type": "BLOCKED_BY_RISK",
-    "reason": "Moved +6.0% since last observation.",
-    "trigger_ids": [
-      "trg_4f2e592eeed6",
-      "trg_c66bca409e50"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "THELEELA.NS",
-      "score": 75.9,
-      "label": "BUY_SMALL_PAPER",
-      "previous_label": null,
-      "valid_opportunity": true,
-      "action_allowed": true,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 75.9/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: trend_following=100, relative_strength=100, volatility_risk=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Qualified on score but blocked by risk/limits at execution.",
-    "escalation_id": "esc_97856fb02218",
-    "created_at": "2026-12-15T03:27:30+05:30",
-    "expires_at": "2026-12-15T03:27:30+05:30"
-  },
-  {
-    "symbol": "DRREDDY.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -5.1% since last observation.",
-    "trigger_ids": [
-      "trg_34470c4a0da3"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_d97bd4843591",
-    "created_at": "2026-12-14T20:11:58+05:30",
-    "expires_at": "2026-12-14T20:11:58+05:30"
-  },
-  {
-    "symbol": "PNB.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +17.7% since last observation.",
-    "trigger_ids": [
-      "trg_e28481424b79",
-      "trg_7af06c17bad2"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "PNB.NS",
-      "score": 66.0,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 66.0/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=92, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['mean_reversion', 'volatility_risk'] negative.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_24d57909d68f",
-    "created_at": "2026-12-14T20:11:58+05:30",
-    "expires_at": "2026-12-14T20:11:58+05:30"
-  },
-  {
-    "symbol": "CYIENT.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +27.7% since last observation.",
-    "trigger_ids": [
-      "trg_dd4b0a24671a",
-      "trg_4e4ca5ce6a4c"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "CYIENT.NS",
-      "score": 69.8,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 69.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_a34f5faac47a",
-    "created_at": "2026-12-14T20:11:58+05:30",
-    "expires_at": "2026-12-14T20:11:58+05:30"
   }
 ]
