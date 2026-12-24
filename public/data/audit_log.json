@@ -1,5 +1,35 @@
 [
   {
+    "ts": "2026-12-24T19:49:43+05:30",
+    "event": "OBSERVATION_RUN",
+    "checkpoint": "close",
+    "triggers": 5,
+    "escalations": 3,
+    "actions": 0,
+    "blocked": 0
+  },
+  {
+    "ts": "2026-12-24T19:48:50+05:30",
+    "event": "EMAIL",
+    "details": {
+      "daily": {
+        "sent": false,
+        "reason": "Email disabled or credentials/recipient missing.",
+        "recipient": "sahabhi115@gmail.com"
+      },
+      "trades": {
+        "sent": false,
+        "reason": "Email disabled or credentials/recipient missing.",
+        "recipient": "sahabhi115@gmail.com"
+      },
+      "risk": {
+        "sent": false,
+        "reason": "Email disabled or credentials/recipient missing.",
+        "recipient": "sahabhi115@gmail.com"
+      }
+    }
+  },
+  {
     "ts": "2026-12-24T19:48:48+05:30",
     "event": "SIGNAL_EVALUATED",
     "symbol": "OLECTRA.NS",
@@ -14495,59 +14525,5 @@
     "conflicts": [
       "Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative."
     ]
-  },
-  {
-    "ts": "2026-12-24T19:48:48+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "ATHERENERG.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 78.6,
-    "strategy_contributions": {
-      "trend_following": 95.2,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 78.9,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "BUY_SMALL_PAPER",
-    "reason": "Final 78.6/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, portfolio_fit=80.",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 30.44,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2026-12-24T19:48:48+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "ACUTAAS.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 81.2,
-    "strategy_contributions": {
-      "trend_following": 95.8,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 99.8,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "BUY_SMALL_PAPER",
-    "reason": "Final 81.2/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=100, trend_following=96.",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 31.98,
-    "warnings": [],
-    "conflicts": []
   }
 ]

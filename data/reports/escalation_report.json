@@ -1,62 +1,7 @@
 {
-  "as_of": "2026-12-24T19:49:42+05:30",
+  "as_of": "2026-12-24T20:33:09+05:30",
   "checkpoint": "close",
-  "open_escalations": [
-    {
-      "symbol": "REDINGTON.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -3.4% vs previous close.",
-      "trigger_ids": [
-        "trg_34ef238ea0c8"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_1c8fee1bdca6",
-      "created_at": "2026-12-24T19:49:42+05:30",
-      "expires_at": "2026-12-24T19:49:42+05:30"
-    },
-    {
-      "symbol": "URBANCO.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -3.0% vs previous close.",
-      "trigger_ids": [
-        "trg_f1c1e42cf56d"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_9e18b363b7e5",
-      "created_at": "2026-12-24T19:49:42+05:30",
-      "expires_at": "2026-12-24T19:49:42+05:30"
-    },
-    {
-      "symbol": "COFORGE.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -4.7% vs previous close.",
-      "trigger_ids": [
-        "trg_cb3635dc03d4"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_b509f19564fe",
-      "created_at": "2026-12-24T19:49:42+05:30",
-      "expires_at": "2026-12-24T19:49:42+05:30"
-    }
-  ],
+  "open_escalations": [],
   "actions_taken": [],
   "blocked_actions": []
 }

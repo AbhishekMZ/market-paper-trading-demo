@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-24T19:49:42+05:30",
+  "as_of": "2026-12-24T20:33:09+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 13,
   "triggers_this_run": 5,
-  "escalations": 3,
+  "escalations": 0,
   "actions_taken": [],
   "blocked_actions": [],
-  "throttled": 2,
+  "throttled": 5,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 419,
-    "triggers_detected": 1970,
+    "observation_runs": 420,
+    "triggers_detected": 1975,
     "escalations_created": 1217,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 190,
     "emails_sent_total": 0,
-    "last_run": "2026-12-24T19:49:42+05:30",
+    "last_run": "2026-12-24T20:33:09+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -75,8 +75,8 @@
         "requires_focused_analysis": false,
         "blocks_action": false,
         "created_escalation_id": null,
-        "trigger_id": "trg_71edb20cafd9",
-        "detected_at": "2026-12-24T19:48:59+05:30"
+        "trigger_id": "trg_faa98feb38fd",
+        "detected_at": "2026-12-24T20:31:12+05:30"
       },
       {
         "symbol": "REDINGTON.NS",
@@ -95,9 +95,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_1c8fee1bdca6",
-        "trigger_id": "trg_34ef238ea0c8",
-        "detected_at": "2026-12-24T19:48:59+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_c874d982fa68",
+        "detected_at": "2026-12-24T20:31:22+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
@@ -117,8 +117,8 @@
         "requires_focused_analysis": false,
         "blocks_action": false,
         "created_escalation_id": null,
-        "trigger_id": "trg_cc30c7f9b1cf",
-        "detected_at": "2026-12-24T19:49:08+05:30"
+        "trigger_id": "trg_d34c90496460",
+        "detected_at": "2026-12-24T20:31:49+05:30"
       },
       {
         "symbol": "URBANCO.NS",
@@ -137,9 +137,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_9e18b363b7e5",
-        "trigger_id": "trg_f1c1e42cf56d",
-        "detected_at": "2026-12-24T19:49:25+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_24e26928701c",
+        "detected_at": "2026-12-24T20:32:35+05:30"
       },
       {
         "symbol": "COFORGE.NS",
@@ -158,9 +158,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_b509f19564fe",
-        "trigger_id": "trg_cb3635dc03d4",
-        "detected_at": "2026-12-24T19:49:42+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_db623dde010b",
+        "detected_at": "2026-12-24T20:33:00+05:30"
       }
     ],
     "throttled": [
@@ -173,67 +173,27 @@
         "symbol": "WELSPUNLIV.NS",
         "trigger": "PROFIT_REVIEW",
         "reason": "cooldown"
-      }
-    ],
-    "escalations": [
+      },
       {
         "symbol": "REDINGTON.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -3.4% vs previous close.",
-        "trigger_ids": [
-          "trg_34ef238ea0c8"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_1c8fee1bdca6",
-        "created_at": "2026-12-24T19:49:42+05:30",
-        "expires_at": "2026-12-24T19:49:42+05:30"
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
       },
       {
         "symbol": "URBANCO.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -3.0% vs previous close.",
-        "trigger_ids": [
-          "trg_f1c1e42cf56d"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_9e18b363b7e5",
-        "created_at": "2026-12-24T19:49:42+05:30",
-        "expires_at": "2026-12-24T19:49:42+05:30"
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
       },
       {
         "symbol": "COFORGE.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -4.7% vs previous close.",
-        "trigger_ids": [
-          "trg_cb3635dc03d4"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_b509f19564fe",
-        "created_at": "2026-12-24T19:49:42+05:30",
-        "expires_at": "2026-12-24T19:49:42+05:30"
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
       }
     ],
+    "escalations": [],
     "actions_taken": [],
     "blocked_actions": [],
     "emails_sent": 0,
-    "as_of": "2026-12-24T19:48:50+05:30"
+    "as_of": "2026-12-24T20:30:52+05:30"
   }
 }
