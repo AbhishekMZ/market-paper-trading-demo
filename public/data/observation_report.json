@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T17:32:03+05:30",
+  "as_of": "2026-12-25T20:32:59+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
@@ -12,13 +12,13 @@
   "throttled": 0,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 422,
-    "triggers_detected": 1986,
-    "escalations_created": 1227,
+    "observation_runs": 423,
+    "triggers_detected": 1991,
+    "escalations_created": 1232,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 190,
     "emails_sent_total": 0,
-    "last_run": "2026-12-25T17:32:03+05:30",
+    "last_run": "2026-12-25T20:32:59+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -73,9 +73,9 @@
         "recommended_next_step": "Consider trim (manual).",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_9e462acaa883",
-        "trigger_id": "trg_7ce4227efecf",
-        "detected_at": "2026-12-25T17:29:42+05:30"
+        "created_escalation_id": "esc_4cee96edb04c",
+        "trigger_id": "trg_83be62106bed",
+        "detected_at": "2026-12-25T20:31:02+05:30"
       },
       {
         "symbol": "REDINGTON.NS",
@@ -94,9 +94,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_aaa547d7ab41",
-        "trigger_id": "trg_f510566c529f",
-        "detected_at": "2026-12-25T17:29:56+05:30"
+        "created_escalation_id": "esc_a45bcca0d2ee",
+        "trigger_id": "trg_a367a6b41cd0",
+        "detected_at": "2026-12-25T20:31:11+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
@@ -115,9 +115,9 @@
         "recommended_next_step": "SELL_REVIEW.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_9e29d2e6fa01",
-        "trigger_id": "trg_8b600d74197c",
-        "detected_at": "2026-12-25T17:30:24+05:30"
+        "created_escalation_id": "esc_8bf00f13bd39",
+        "trigger_id": "trg_ee554888b7f3",
+        "detected_at": "2026-12-25T20:31:39+05:30"
       },
       {
         "symbol": "URBANCO.NS",
@@ -136,9 +136,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_3fe08a4b239a",
-        "trigger_id": "trg_4cf822a3fe28",
-        "detected_at": "2026-12-25T17:31:23+05:30"
+        "created_escalation_id": "esc_31ecd75c02c3",
+        "trigger_id": "trg_db9c06c72150",
+        "detected_at": "2026-12-25T20:32:26+05:30"
       },
       {
         "symbol": "COFORGE.NS",
@@ -157,9 +157,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_acccb806478a",
-        "trigger_id": "trg_7f9d98891cea",
-        "detected_at": "2026-12-25T17:31:44+05:30"
+        "created_escalation_id": "esc_f2dfb9f1f99b",
+        "trigger_id": "trg_dd61872042e0",
+        "detected_at": "2026-12-25T20:32:42+05:30"
       }
     ],
     "throttled": [],
@@ -170,7 +170,7 @@
         "action_type": "SELL_REVIEW",
         "reason": "Held position at -8.5% breaches soft-loss -7%.",
         "trigger_ids": [
-          "trg_8b600d74197c"
+          "trg_ee554888b7f3"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
@@ -178,9 +178,9 @@
         "manual_review_required": true,
         "email_sent": false,
         "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
-        "escalation_id": "esc_9e29d2e6fa01",
-        "created_at": "2026-12-25T17:32:03+05:30",
-        "expires_at": "2026-12-25T17:32:03+05:30"
+        "escalation_id": "esc_8bf00f13bd39",
+        "created_at": "2026-12-25T20:32:59+05:30",
+        "expires_at": "2026-12-25T20:32:59+05:30"
       },
       {
         "symbol": "WELSPUNLIV.NS",
@@ -188,7 +188,7 @@
         "action_type": "TRIM_REVIEW",
         "reason": "Held position up 16.4% — review for trimming.",
         "trigger_ids": [
-          "trg_7ce4227efecf"
+          "trg_83be62106bed"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
@@ -196,9 +196,9 @@
         "manual_review_required": true,
         "email_sent": false,
         "final_decision": "Profit-review — consider trimming (manual).",
-        "escalation_id": "esc_9e462acaa883",
-        "created_at": "2026-12-25T17:32:03+05:30",
-        "expires_at": "2026-12-25T17:32:03+05:30"
+        "escalation_id": "esc_4cee96edb04c",
+        "created_at": "2026-12-25T20:32:59+05:30",
+        "expires_at": "2026-12-25T20:32:59+05:30"
       },
       {
         "symbol": "REDINGTON.NS",
@@ -206,7 +206,7 @@
         "action_type": "OBSERVE_ONLY",
         "reason": "Gap -3.4% vs previous close.",
         "trigger_ids": [
-          "trg_f510566c529f"
+          "trg_a367a6b41cd0"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
@@ -214,9 +214,9 @@
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Logged for observation.",
-        "escalation_id": "esc_aaa547d7ab41",
-        "created_at": "2026-12-25T17:32:03+05:30",
-        "expires_at": "2026-12-25T17:32:03+05:30"
+        "escalation_id": "esc_a45bcca0d2ee",
+        "created_at": "2026-12-25T20:32:59+05:30",
+        "expires_at": "2026-12-25T20:32:59+05:30"
       },
       {
         "symbol": "URBANCO.NS",
@@ -224,7 +224,7 @@
         "action_type": "OBSERVE_ONLY",
         "reason": "Gap -3.0% vs previous close.",
         "trigger_ids": [
-          "trg_4cf822a3fe28"
+          "trg_db9c06c72150"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
@@ -232,9 +232,9 @@
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Logged for observation.",
-        "escalation_id": "esc_3fe08a4b239a",
-        "created_at": "2026-12-25T17:32:03+05:30",
-        "expires_at": "2026-12-25T17:32:03+05:30"
+        "escalation_id": "esc_31ecd75c02c3",
+        "created_at": "2026-12-25T20:32:59+05:30",
+        "expires_at": "2026-12-25T20:32:59+05:30"
       },
       {
         "symbol": "COFORGE.NS",
@@ -242,7 +242,7 @@
         "action_type": "OBSERVE_ONLY",
         "reason": "Gap -4.7% vs previous close.",
         "trigger_ids": [
-          "trg_7f9d98891cea"
+          "trg_dd61872042e0"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
@@ -250,14 +250,14 @@
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Logged for observation.",
-        "escalation_id": "esc_acccb806478a",
-        "created_at": "2026-12-25T17:32:03+05:30",
-        "expires_at": "2026-12-25T17:32:03+05:30"
+        "escalation_id": "esc_f2dfb9f1f99b",
+        "created_at": "2026-12-25T20:32:59+05:30",
+        "expires_at": "2026-12-25T20:32:59+05:30"
       }
     ],
     "actions_taken": [],
     "blocked_actions": [],
     "emails_sent": 0,
-    "as_of": "2026-12-25T17:29:22+05:30"
+    "as_of": "2026-12-25T20:30:42+05:30"
   }
 }

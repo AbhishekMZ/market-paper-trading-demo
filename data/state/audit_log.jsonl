@@ -7431,3 +7431,4 @@
 {"ts": "2026-12-24T23:09:06+05:30", "event": "EMAIL", "details": {"daily": {"sent": false, "reason": "Email disabled or credentials/recipient missing.", "recipient": "sahabhi115@gmail.com"}, "trades": {"sent": false, "reason": "Email disabled or credentials/recipient missing.", "recipient": "sahabhi115@gmail.com"}, "risk": {"sent": false, "reason": "Email disabled or credentials/recipient missing.", "recipient": "sahabhi115@gmail.com"}}}
 {"ts": "2026-12-24T23:09:58+05:30", "event": "OBSERVATION_RUN", "checkpoint": "close", "triggers": 6, "escalations": 5, "actions": 0, "blocked": 0}
 {"ts": "2026-12-25T17:32:03+05:30", "event": "OBSERVE_ONLY_RUN", "focused_symbol": null, "triggers": 5, "escalations": 5, "actions": 0}
+{"ts": "2026-12-25T20:33:00+05:30", "event": "OBSERVE_ONLY_RUN", "focused_symbol": null, "triggers": 5, "escalations": 5, "actions": 0}

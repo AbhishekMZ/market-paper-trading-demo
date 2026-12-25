@@ -1,139 +1,5 @@
 [
   {
-    "symbol": "PPLPHARMA.NS",
-    "severity": "HIGH",
-    "action_type": "BLOCKED_BY_RISK",
-    "reason": "Moved +23.8% since last observation.",
-    "trigger_ids": [
-      "trg_946955f5e509"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "PPLPHARMA.NS",
-      "score": 72.4,
-      "label": "BUY_SMALL_PAPER",
-      "previous_label": null,
-      "valid_opportunity": true,
-      "action_allowed": true,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 72.4/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=89, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Qualified on score but blocked by risk/limits at execution.",
-    "escalation_id": "esc_37c2271aeb48",
-    "created_at": "2026-12-16T06:59:08+05:30",
-    "expires_at": "2026-12-16T06:59:08+05:30"
-  },
-  {
-    "symbol": "KOTAKBANK.NS",
-    "severity": "HIGH",
-    "action_type": "BLOCKED_BY_NEWS",
-    "reason": "High-risk adverse news.",
-    "trigger_ids": [
-      "trg_073bf3ad958d"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Adverse news — buy blocked.",
-    "escalation_id": "esc_1a8e51933ad6",
-    "created_at": "2026-12-16T06:59:08+05:30",
-    "expires_at": "2026-12-16T06:59:08+05:30"
-  },
-  {
-    "symbol": "BANKINDIA.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -4.7% since last observation.",
-    "trigger_ids": [
-      "trg_18bb5ad9cc25",
-      "trg_35e5bd134112"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_2df6cd556e85",
-    "created_at": "2026-12-16T06:59:08+05:30",
-    "expires_at": "2026-12-16T06:59:08+05:30"
-  },
-  {
-    "symbol": "CYIENT.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +3.7% since last observation.",
-    "trigger_ids": [
-      "trg_0ba92aab2238",
-      "trg_efe92f9acd2a"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "CYIENT.NS",
-      "score": 69.8,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 69.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_4263ab410a10",
-    "created_at": "2026-12-16T06:59:08+05:30",
-    "expires_at": "2026-12-16T06:59:08+05:30"
-  },
-  {
-    "symbol": "MSUMI.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +3.5% vs previous close.",
-    "trigger_ids": [
-      "trg_3750b972787b"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "MSUMI.NS",
-      "score": 65.8,
-      "label": "WATCH",
-      "previous_label": null,
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 65.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=88, news_event_risk=65. Disagreement: ['trend_following', 'relative_strength', 'news_event_risk'] positive vs ['volatility_risk', 'portfolio_fit'] negative.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_2590bbbfd1d6",
-    "created_at": "2026-12-16T06:59:08+05:30",
-    "expires_at": "2026-12-16T06:59:08+05:30"
-  },
-  {
     "symbol": "BANKINDIA.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2454,5 +2320,95 @@
     "escalation_id": "esc_acccb806478a",
     "created_at": "2026-12-25T17:32:03+05:30",
     "expires_at": "2026-12-25T17:32:03+05:30"
+  },
+  {
+    "symbol": "LEMONTREE.NS",
+    "severity": "MEDIUM",
+    "action_type": "SELL_REVIEW",
+    "reason": "Held position at -8.5% breaches soft-loss -7%.",
+    "trigger_ids": [
+      "trg_ee554888b7f3"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+    "escalation_id": "esc_8bf00f13bd39",
+    "created_at": "2026-12-25T20:32:59+05:30",
+    "expires_at": "2026-12-25T20:32:59+05:30"
+  },
+  {
+    "symbol": "WELSPUNLIV.NS",
+    "severity": "LOW",
+    "action_type": "TRIM_REVIEW",
+    "reason": "Held position up 16.4% — review for trimming.",
+    "trigger_ids": [
+      "trg_83be62106bed"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "Profit-review — consider trimming (manual).",
+    "escalation_id": "esc_4cee96edb04c",
+    "created_at": "2026-12-25T20:32:59+05:30",
+    "expires_at": "2026-12-25T20:32:59+05:30"
+  },
+  {
+    "symbol": "REDINGTON.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.4% vs previous close.",
+    "trigger_ids": [
+      "trg_a367a6b41cd0"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_a45bcca0d2ee",
+    "created_at": "2026-12-25T20:32:59+05:30",
+    "expires_at": "2026-12-25T20:32:59+05:30"
+  },
+  {
+    "symbol": "URBANCO.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.0% vs previous close.",
+    "trigger_ids": [
+      "trg_db9c06c72150"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_31ecd75c02c3",
+    "created_at": "2026-12-25T20:32:59+05:30",
+    "expires_at": "2026-12-25T20:32:59+05:30"
+  },
+  {
+    "symbol": "COFORGE.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -4.7% vs previous close.",
+    "trigger_ids": [
+      "trg_dd61872042e0"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_f2dfb9f1f99b",
+    "created_at": "2026-12-25T20:32:59+05:30",
+    "expires_at": "2026-12-25T20:32:59+05:30"
   }
 ]
