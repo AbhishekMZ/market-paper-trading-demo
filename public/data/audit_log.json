@@ -1,5 +1,13 @@
 [
   {
+    "ts": "2026-12-25T17:32:03+05:30",
+    "event": "OBSERVE_ONLY_RUN",
+    "focused_symbol": null,
+    "triggers": 5,
+    "escalations": 5,
+    "actions": 0
+  },
+  {
     "ts": "2026-12-24T23:09:58+05:30",
     "event": "OBSERVATION_RUN",
     "checkpoint": "close",
@@ -14498,32 +14506,5 @@
     "conflicts": [
       "Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative."
     ]
-  },
-  {
-    "ts": "2026-12-24T23:09:04+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "ATHERENERG.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 78.6,
-    "strategy_contributions": {
-      "trend_following": 95.2,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 78.9,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "BUY_SMALL_PAPER",
-    "reason": "Final 78.6/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, portfolio_fit=80.",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 30.44,
-    "warnings": [],
-    "conflicts": []
   }
 ]
