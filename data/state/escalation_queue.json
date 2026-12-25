@@ -1,137 +1,5 @@
 [
   {
-    "symbol": "AXISBANK.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +10.9% since last observation.",
-    "trigger_ids": [
-      "trg_61a662b298b6"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "AXISBANK.NS",
-      "score": 69.6,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 69.6/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=97, trend_following=91, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_d34bec343dc8",
-    "created_at": "2026-12-15T13:15:54+05:30",
-    "expires_at": "2026-12-15T13:15:54+05:30"
-  },
-  {
-    "symbol": "NAVINFLUOR.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +53.9% since last observation.",
-    "trigger_ids": [
-      "trg_afc04c511fba"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "NAVINFLUOR.NS",
-      "score": 69.1,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 69.1/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_919c82e26dfd",
-    "created_at": "2026-12-15T13:15:54+05:30",
-    "expires_at": "2026-12-15T13:15:54+05:30"
-  },
-  {
-    "symbol": "EIHOTEL.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +4.8% since last observation.",
-    "trigger_ids": [
-      "trg_349c696ad0d8"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "EIHOTEL.NS",
-      "score": 69.0,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 69.0/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=87, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'news_event_risk', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_d58d3e1e0a48",
-    "created_at": "2026-12-15T13:15:54+05:30",
-    "expires_at": "2026-12-15T13:15:54+05:30"
-  },
-  {
-    "symbol": "FINCABLES.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.2% vs previous close.",
-    "trigger_ids": [
-      "trg_fc1bb59f5976"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_af321b163aab",
-    "created_at": "2026-12-15T13:15:54+05:30",
-    "expires_at": "2026-12-15T13:15:54+05:30"
-  },
-  {
-    "symbol": "CYIENT.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.6% vs previous close.",
-    "trigger_ids": [
-      "trg_820f49e95a35"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_30c3a160780d",
-    "created_at": "2026-12-15T13:15:54+05:30",
-    "expires_at": "2026-12-15T13:15:54+05:30"
-  },
-  {
     "symbol": "PPLPHARMA.NS",
     "severity": "HIGH",
     "action_type": "BLOCKED_BY_RISK",
@@ -2496,5 +2364,95 @@
     "escalation_id": "esc_7498572bd25a",
     "created_at": "2026-12-24T23:09:58+05:30",
     "expires_at": "2026-12-24T23:09:58+05:30"
+  },
+  {
+    "symbol": "LEMONTREE.NS",
+    "severity": "MEDIUM",
+    "action_type": "SELL_REVIEW",
+    "reason": "Held position at -8.5% breaches soft-loss -7%.",
+    "trigger_ids": [
+      "trg_8b600d74197c"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+    "escalation_id": "esc_9e29d2e6fa01",
+    "created_at": "2026-12-25T17:32:03+05:30",
+    "expires_at": "2026-12-25T17:32:03+05:30"
+  },
+  {
+    "symbol": "WELSPUNLIV.NS",
+    "severity": "LOW",
+    "action_type": "TRIM_REVIEW",
+    "reason": "Held position up 16.4% — review for trimming.",
+    "trigger_ids": [
+      "trg_7ce4227efecf"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "Profit-review — consider trimming (manual).",
+    "escalation_id": "esc_9e462acaa883",
+    "created_at": "2026-12-25T17:32:03+05:30",
+    "expires_at": "2026-12-25T17:32:03+05:30"
+  },
+  {
+    "symbol": "REDINGTON.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.4% vs previous close.",
+    "trigger_ids": [
+      "trg_f510566c529f"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_aaa547d7ab41",
+    "created_at": "2026-12-25T17:32:03+05:30",
+    "expires_at": "2026-12-25T17:32:03+05:30"
+  },
+  {
+    "symbol": "URBANCO.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.0% vs previous close.",
+    "trigger_ids": [
+      "trg_4cf822a3fe28"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_3fe08a4b239a",
+    "created_at": "2026-12-25T17:32:03+05:30",
+    "expires_at": "2026-12-25T17:32:03+05:30"
+  },
+  {
+    "symbol": "COFORGE.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -4.7% vs previous close.",
+    "trigger_ids": [
+      "trg_7f9d98891cea"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_acccb806478a",
+    "created_at": "2026-12-25T17:32:03+05:30",
+    "expires_at": "2026-12-25T17:32:03+05:30"
   }
 ]
