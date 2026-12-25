@@ -1,5 +1,13 @@
 [
   {
+    "ts": "2026-12-25T20:33:00+05:30",
+    "event": "OBSERVE_ONLY_RUN",
+    "focused_symbol": null,
+    "triggers": 5,
+    "escalations": 5,
+    "actions": 0
+  },
+  {
     "ts": "2026-12-25T17:32:03+05:30",
     "event": "OBSERVE_ONLY_RUN",
     "focused_symbol": null,
@@ -14475,36 +14483,5 @@
     "estimated_costs": 32.86,
     "warnings": [],
     "conflicts": []
-  },
-  {
-    "ts": "2026-12-24T23:09:04+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "MOTILALOFS.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "BUY_SMALL_PAPER",
-    "final_score": 76.5,
-    "strategy_contributions": {
-      "trend_following": 94.0,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 93.3,
-      "portfolio_fit": 35.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "BUY_SMALL_PAPER",
-    "reason": "Final 76.5/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, volatility_risk=93. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 31.79,
-    "warnings": [
-      "Already held — adding would require averaging (blocked) and reduces diversification."
-    ],
-    "conflicts": [
-      "Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative."
-    ]
   }
 ]
