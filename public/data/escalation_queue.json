@@ -1,5 +1,74 @@
 [
   {
+    "symbol": "WELSPUNLIV.NS",
+    "severity": "LOW",
+    "action_type": "TRIM_REVIEW",
+    "reason": "Held position up 15.5% — review for trimming.",
+    "trigger_ids": [
+      "trg_a64deb571376"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "Profit-review — consider trimming (manual).",
+    "escalation_id": "esc_14feebca3601",
+    "created_at": "2026-12-28T19:41:53+05:30",
+    "expires_at": "2026-12-28T19:41:53+05:30"
+  },
+  {
+    "symbol": "LEMONTREE.NS",
+    "severity": "MEDIUM",
+    "action_type": "SELL_REVIEW",
+    "reason": "Held position at -7.9% breaches soft-loss -7%.",
+    "trigger_ids": [
+      "trg_8567d7172a3b"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+    "escalation_id": "esc_baccbdad1c13",
+    "created_at": "2026-12-28T19:41:53+05:30",
+    "expires_at": "2026-12-28T19:41:53+05:30"
+  },
+  {
+    "symbol": "MCX.NS",
+    "severity": "HIGH",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Moved +15.5% since last observation.",
+    "trigger_ids": [
+      "trg_078dc9eb2cf3",
+      "trg_2e2c27214a92"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "MCX.NS",
+      "score": 68.8,
+      "label": "WATCH",
+      "previous_label": "WATCH",
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 68.8/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=86, portfolio_fit=80, breakout=70.",
+      "strengthened": true
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_3a102940a427",
+    "created_at": "2026-12-28T19:41:53+05:30",
+    "expires_at": "2026-12-28T19:41:53+05:30"
+  },
+  {
     "symbol": "COFORGE.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2342,73 +2411,5 @@
     "escalation_id": "esc_6cba74cca336",
     "created_at": "2026-12-16T11:00:09+05:30",
     "expires_at": "2026-12-16T11:00:09+05:30"
-  },
-  {
-    "symbol": "KOTAKBANK.NS",
-    "severity": "HIGH",
-    "action_type": "BLOCKED_BY_NEWS",
-    "reason": "High-risk adverse news.",
-    "trigger_ids": [
-      "trg_af07aceaa4c5"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Adverse news — buy blocked.",
-    "escalation_id": "esc_c892df400663",
-    "created_at": "2026-12-16T11:00:09+05:30",
-    "expires_at": "2026-12-16T11:00:09+05:30"
-  },
-  {
-    "symbol": "NAVINFLUOR.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +2.8% vs previous close.",
-    "trigger_ids": [
-      "trg_b27fe7032cf9"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "NAVINFLUOR.NS",
-      "score": 69.1,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 69.1/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_7cb53e483c68",
-    "created_at": "2026-12-16T08:34:27+05:30",
-    "expires_at": "2026-12-16T08:34:27+05:30"
-  },
-  {
-    "symbol": "BANKINDIA.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -3.3% vs previous close.",
-    "trigger_ids": [
-      "trg_fee530ec53cb"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_fa4762b019f9",
-    "created_at": "2026-12-16T08:34:27+05:30",
-    "expires_at": "2026-12-16T08:34:27+05:30"
   }
 ]
