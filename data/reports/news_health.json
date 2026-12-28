@@ -3,14 +3,14 @@
     "yfinance"
   ],
   "symbols_assessed": 500,
-  "symbols_with_news": 432,
+  "symbols_with_news": 434,
   "total_items": 1821,
   "blocked_buys": 6,
   "critical_count": 0,
   "high_count": 6,
   "alerts_this_run": 0,
   "newsapi_enabled": false,
-  "last_run": "2026-12-28T22:06:42+05:30",
-  "checkpoint": "close",
+  "last_run": "2026-12-29T02:41:32+05:30",
+  "checkpoint": "open",
   "overall": "ELEVATED"
 }

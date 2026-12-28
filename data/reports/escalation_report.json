@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-28T23:34:56+05:30",
-  "checkpoint": "close",
+  "as_of": "2026-12-29T02:42:30+05:30",
+  "checkpoint": "open",
   "open_escalations": [
     {
       "symbol": "LEMONTREE.NS",
       "severity": "MEDIUM",
       "action_type": "SELL_REVIEW",
-      "reason": "Held position at -7.9% breaches soft-loss -7%.",
+      "reason": "Held position at -8.5% breaches soft-loss -7%.",
       "trigger_ids": [
-        "trg_3e090f9ee41e"
+        "trg_427214f758c2"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -16,17 +16,17 @@
       "manual_review_required": true,
       "email_sent": false,
       "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
-      "escalation_id": "esc_3a4c220ab0ce",
-      "created_at": "2026-12-28T23:34:56+05:30",
-      "expires_at": "2026-12-28T23:34:56+05:30"
+      "escalation_id": "esc_d98047fc06d1",
+      "created_at": "2026-12-29T02:42:30+05:30",
+      "expires_at": "2026-12-29T02:42:30+05:30"
     },
     {
       "symbol": "WELSPUNLIV.NS",
       "severity": "LOW",
       "action_type": "TRIM_REVIEW",
-      "reason": "Held position up 15.5% — review for trimming.",
+      "reason": "Held position up 16.4% — review for trimming.",
       "trigger_ids": [
-        "trg_7408c9da501c"
+        "trg_73908e5e66c3"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -34,9 +34,45 @@
       "manual_review_required": true,
       "email_sent": false,
       "final_decision": "Profit-review — consider trimming (manual).",
-      "escalation_id": "esc_6cac7f727249",
-      "created_at": "2026-12-28T23:34:56+05:30",
-      "expires_at": "2026-12-28T23:34:56+05:30"
+      "escalation_id": "esc_c1db4a314cff",
+      "created_at": "2026-12-29T02:42:30+05:30",
+      "expires_at": "2026-12-29T02:42:30+05:30"
+    },
+    {
+      "symbol": "REDINGTON.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -3.4% vs previous close.",
+      "trigger_ids": [
+        "trg_ac167e8b4cef"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_26cda9c0fc51",
+      "created_at": "2026-12-29T02:42:30+05:30",
+      "expires_at": "2026-12-29T02:42:30+05:30"
+    },
+    {
+      "symbol": "URBANCO.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -3.0% vs previous close.",
+      "trigger_ids": [
+        "trg_030d5b66e934"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_56d7f8574c22",
+      "created_at": "2026-12-29T02:42:30+05:30",
+      "expires_at": "2026-12-29T02:42:30+05:30"
     }
   ],
   "actions_taken": [],

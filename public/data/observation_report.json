@@ -1,28 +1,28 @@
 {
-  "as_of": "2026-12-28T23:34:56+05:30",
-  "checkpoint": "close",
+  "as_of": "2026-12-29T02:42:30+05:30",
+  "checkpoint": "open",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 12,
-  "triggers_this_run": 3,
-  "escalations": 2,
+  "triggers_this_run": 4,
+  "escalations": 4,
   "actions_taken": [],
   "blocked_actions": [],
-  "throttled": 1,
+  "throttled": 0,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 426,
-    "triggers_detected": 2001,
-    "escalations_created": 1238,
+    "observation_runs": 427,
+    "triggers_detected": 2005,
+    "escalations_created": 1242,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 190,
     "emails_sent_total": 0,
-    "last_run": "2026-12-28T23:34:56+05:30",
+    "last_run": "2026-12-29T02:42:30+05:30",
     "last_watchlist_size": 15
   },
   "result": {
-    "checkpoint": "close",
+    "checkpoint": "open",
     "mode": "lightweight_monitoring",
     "observed_symbols": [
       "ITC.NS",
@@ -36,7 +36,7 @@
       "ITCHOTELS.NS",
       "URBANCO.NS",
       "MEESHO.NS",
-      "MOTILALOFS.NS",
+      "PPLPHARMA.NS",
       "ABDL.NS",
       "MCX.NS",
       "ANANDRATHI.NS"
@@ -53,88 +53,103 @@
       "ITCHOTELS.NS",
       "URBANCO.NS",
       "MEESHO.NS",
-      "MOTILALOFS.NS"
+      "PPLPHARMA.NS"
     ],
     "triggers": [
       {
         "symbol": "WELSPUNLIV.NS",
         "trigger_type": "PROFIT_REVIEW",
         "severity": "LOW",
-        "reason": "Held position up 15.5% — review for trimming.",
+        "reason": "Held position up 16.4% — review for trimming.",
         "company_name": "WELSPUNLIV.NS",
         "status": "DETECTED",
         "source": "observation",
-        "price_at_detection": 265.0,
+        "price_at_detection": 266.8999938964844,
         "previous_price": null,
-        "change_pct": 15.53,
+        "change_pct": 16.36,
         "market_regime": "NEUTRAL",
         "news_event_ids": [],
         "data_quality_flags": [],
         "recommended_next_step": "Consider trim (manual).",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_6cac7f727249",
-        "trigger_id": "trg_7408c9da501c",
-        "detected_at": "2026-12-28T23:33:06+05:30"
+        "created_escalation_id": "esc_c1db4a314cff",
+        "trigger_id": "trg_73908e5e66c3",
+        "detected_at": "2026-12-29T02:41:44+05:30"
       },
       {
-        "symbol": "LEMONTREE.NS",
-        "trigger_type": "SOFT_LOSS_REVIEW",
-        "severity": "MEDIUM",
-        "reason": "Held position at -7.9% breaches soft-loss -7%.",
-        "company_name": "LEMONTREE.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 113.54000091552734,
-        "previous_price": null,
-        "change_pct": -7.91,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "SELL_REVIEW.",
-        "requires_focused_analysis": false,
-        "blocks_action": false,
-        "created_escalation_id": "esc_3a4c220ab0ce",
-        "trigger_id": "trg_3e090f9ee41e",
-        "detected_at": "2026-12-28T23:33:40+05:30"
-      },
-      {
-        "symbol": "MCX.NS",
+        "symbol": "REDINGTON.NS",
         "trigger_type": "GAP_MOVE",
         "severity": "LOW",
-        "reason": "Gap -2.8% vs previous close.",
-        "company_name": "Multi Commodity Exchange of India Ltd.",
+        "reason": "Gap -3.4% vs previous close.",
+        "company_name": "REDINGTON.NS",
         "status": "DETECTED",
         "source": "observation",
-        "price_at_detection": 3827.800048828125,
+        "price_at_detection": 310.6499938964844,
         "previous_price": null,
-        "change_pct": -2.8477,
+        "change_pct": -3.4349,
         "market_regime": "NEUTRAL",
         "news_event_ids": [],
         "data_quality_flags": [],
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_dbe280d07380",
-        "detected_at": "2026-12-28T23:34:48+05:30"
-      }
-    ],
-    "throttled": [
+        "created_escalation_id": "esc_26cda9c0fc51",
+        "trigger_id": "trg_ac167e8b4cef",
+        "detected_at": "2026-12-29T02:41:45+05:30"
+      },
       {
-        "symbol": "MCX.NS",
-        "trigger": "GAP_MOVE",
-        "reason": "cooldown"
+        "symbol": "LEMONTREE.NS",
+        "trigger_type": "SOFT_LOSS_REVIEW",
+        "severity": "MEDIUM",
+        "reason": "Held position at -8.5% breaches soft-loss -7%.",
+        "company_name": "LEMONTREE.NS",
+        "status": "DETECTED",
+        "source": "observation",
+        "price_at_detection": 112.80000305175781,
+        "previous_price": null,
+        "change_pct": -8.51,
+        "market_regime": "NEUTRAL",
+        "news_event_ids": [],
+        "data_quality_flags": [],
+        "recommended_next_step": "SELL_REVIEW.",
+        "requires_focused_analysis": false,
+        "blocks_action": false,
+        "created_escalation_id": "esc_d98047fc06d1",
+        "trigger_id": "trg_427214f758c2",
+        "detected_at": "2026-12-29T02:41:54+05:30"
+      },
+      {
+        "symbol": "URBANCO.NS",
+        "trigger_type": "GAP_MOVE",
+        "severity": "LOW",
+        "reason": "Gap -3.0% vs previous close.",
+        "company_name": "URBANCO.NS",
+        "status": "DETECTED",
+        "source": "observation",
+        "price_at_detection": 200.6699981689453,
+        "previous_price": null,
+        "change_pct": -2.9642,
+        "market_regime": "NEUTRAL",
+        "news_event_ids": [],
+        "data_quality_flags": [],
+        "recommended_next_step": "Watch the down gap.",
+        "requires_focused_analysis": false,
+        "blocks_action": false,
+        "created_escalation_id": "esc_56d7f8574c22",
+        "trigger_id": "trg_030d5b66e934",
+        "detected_at": "2026-12-29T02:42:11+05:30"
       }
     ],
+    "throttled": [],
     "escalations": [
       {
         "symbol": "LEMONTREE.NS",
         "severity": "MEDIUM",
         "action_type": "SELL_REVIEW",
-        "reason": "Held position at -7.9% breaches soft-loss -7%.",
+        "reason": "Held position at -8.5% breaches soft-loss -7%.",
         "trigger_ids": [
-          "trg_3e090f9ee41e"
+          "trg_427214f758c2"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
@@ -142,17 +157,17 @@
         "manual_review_required": true,
         "email_sent": false,
         "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
-        "escalation_id": "esc_3a4c220ab0ce",
-        "created_at": "2026-12-28T23:34:56+05:30",
-        "expires_at": "2026-12-28T23:34:56+05:30"
+        "escalation_id": "esc_d98047fc06d1",
+        "created_at": "2026-12-29T02:42:30+05:30",
+        "expires_at": "2026-12-29T02:42:30+05:30"
       },
       {
         "symbol": "WELSPUNLIV.NS",
         "severity": "LOW",
         "action_type": "TRIM_REVIEW",
-        "reason": "Held position up 15.5% — review for trimming.",
+        "reason": "Held position up 16.4% — review for trimming.",
         "trigger_ids": [
-          "trg_7408c9da501c"
+          "trg_73908e5e66c3"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
@@ -160,14 +175,50 @@
         "manual_review_required": true,
         "email_sent": false,
         "final_decision": "Profit-review — consider trimming (manual).",
-        "escalation_id": "esc_6cac7f727249",
-        "created_at": "2026-12-28T23:34:56+05:30",
-        "expires_at": "2026-12-28T23:34:56+05:30"
+        "escalation_id": "esc_c1db4a314cff",
+        "created_at": "2026-12-29T02:42:30+05:30",
+        "expires_at": "2026-12-29T02:42:30+05:30"
+      },
+      {
+        "symbol": "REDINGTON.NS",
+        "severity": "LOW",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Gap -3.4% vs previous close.",
+        "trigger_ids": [
+          "trg_ac167e8b4cef"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": false,
+        "focused_analysis_result": null,
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Logged for observation.",
+        "escalation_id": "esc_26cda9c0fc51",
+        "created_at": "2026-12-29T02:42:30+05:30",
+        "expires_at": "2026-12-29T02:42:30+05:30"
+      },
+      {
+        "symbol": "URBANCO.NS",
+        "severity": "LOW",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Gap -3.0% vs previous close.",
+        "trigger_ids": [
+          "trg_030d5b66e934"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": false,
+        "focused_analysis_result": null,
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Logged for observation.",
+        "escalation_id": "esc_56d7f8574c22",
+        "created_at": "2026-12-29T02:42:30+05:30",
+        "expires_at": "2026-12-29T02:42:30+05:30"
       }
     ],
     "actions_taken": [],
     "blocked_actions": [],
     "emails_sent": 0,
-    "as_of": "2026-12-28T23:32:49+05:30"
+    "as_of": "2026-12-29T02:41:35+05:30"
   }
 }
