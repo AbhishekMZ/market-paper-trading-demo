@@ -1,24 +1,5 @@
 [
   {
-    "symbol": "FINCABLES.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -5.6% since last observation.",
-    "trigger_ids": [
-      "trg_79e41ba0f679",
-      "trg_5b8d6edfec25"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_6cba74cca336",
-    "created_at": "2026-12-16T11:00:09+05:30",
-    "expires_at": "2026-12-16T11:00:09+05:30"
-  },
-  {
     "symbol": "BANKINDIA.NS",
     "severity": "MEDIUM",
     "action_type": "OBSERVE_ONLY",
@@ -2411,5 +2392,23 @@
     "escalation_id": "esc_14feebca3601",
     "created_at": "2026-12-28T19:41:53+05:30",
     "expires_at": "2026-12-28T19:41:53+05:30"
+  },
+  {
+    "symbol": "MCX.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -2.8% vs previous close.",
+    "trigger_ids": [
+      "trg_bae138da7a45"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_ee664d99aa37",
+    "created_at": "2026-12-28T22:07:38+05:30",
+    "expires_at": "2026-12-28T22:07:38+05:30"
   }
 ]
