@@ -1,24 +1,42 @@
 {
-  "as_of": "2026-12-28T22:07:38+05:30",
+  "as_of": "2026-12-28T23:34:56+05:30",
   "checkpoint": "close",
   "open_escalations": [
     {
-      "symbol": "MCX.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -2.8% vs previous close.",
+      "symbol": "LEMONTREE.NS",
+      "severity": "MEDIUM",
+      "action_type": "SELL_REVIEW",
+      "reason": "Held position at -7.9% breaches soft-loss -7%.",
       "trigger_ids": [
-        "trg_bae138da7a45"
+        "trg_3e090f9ee41e"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
       "focused_analysis_result": null,
-      "manual_review_required": false,
+      "manual_review_required": true,
       "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_ee664d99aa37",
-      "created_at": "2026-12-28T22:07:38+05:30",
-      "expires_at": "2026-12-28T22:07:38+05:30"
+      "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+      "escalation_id": "esc_3a4c220ab0ce",
+      "created_at": "2026-12-28T23:34:56+05:30",
+      "expires_at": "2026-12-28T23:34:56+05:30"
+    },
+    {
+      "symbol": "WELSPUNLIV.NS",
+      "severity": "LOW",
+      "action_type": "TRIM_REVIEW",
+      "reason": "Held position up 15.5% — review for trimming.",
+      "trigger_ids": [
+        "trg_7408c9da501c"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": true,
+      "email_sent": false,
+      "final_decision": "Profit-review — consider trimming (manual).",
+      "escalation_id": "esc_6cac7f727249",
+      "created_at": "2026-12-28T23:34:56+05:30",
+      "expires_at": "2026-12-28T23:34:56+05:30"
     }
   ],
   "actions_taken": [],

@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-28T22:07:38+05:30",
+  "as_of": "2026-12-28T23:34:56+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 12,
   "triggers_this_run": 3,
-  "escalations": 1,
+  "escalations": 2,
   "actions_taken": [],
   "blocked_actions": [],
-  "throttled": 2,
+  "throttled": 1,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 425,
-    "triggers_detected": 1998,
-    "escalations_created": 1236,
+    "observation_runs": 426,
+    "triggers_detected": 2001,
+    "escalations_created": 1238,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 190,
     "emails_sent_total": 0,
-    "last_run": "2026-12-28T22:07:38+05:30",
+    "last_run": "2026-12-28T23:34:56+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -73,9 +73,9 @@
         "recommended_next_step": "Consider trim (manual).",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_f811defe6bd8",
-        "detected_at": "2026-12-28T22:06:52+05:30"
+        "created_escalation_id": "esc_6cac7f727249",
+        "trigger_id": "trg_7408c9da501c",
+        "detected_at": "2026-12-28T23:33:06+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
@@ -94,9 +94,9 @@
         "recommended_next_step": "SELL_REVIEW.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_86f35798dcc6",
-        "detected_at": "2026-12-28T22:07:02+05:30"
+        "created_escalation_id": "esc_3a4c220ab0ce",
+        "trigger_id": "trg_3e090f9ee41e",
+        "detected_at": "2026-12-28T23:33:40+05:30"
       },
       {
         "symbol": "MCX.NS",
@@ -115,46 +115,59 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_ee664d99aa37",
-        "trigger_id": "trg_bae138da7a45",
-        "detected_at": "2026-12-28T22:07:29+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_dbe280d07380",
+        "detected_at": "2026-12-28T23:34:48+05:30"
       }
     ],
     "throttled": [
       {
-        "symbol": "LEMONTREE.NS",
-        "trigger": "SOFT_LOSS_REVIEW",
-        "reason": "cooldown"
-      },
-      {
-        "symbol": "WELSPUNLIV.NS",
-        "trigger": "PROFIT_REVIEW",
+        "symbol": "MCX.NS",
+        "trigger": "GAP_MOVE",
         "reason": "cooldown"
       }
     ],
     "escalations": [
       {
-        "symbol": "MCX.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -2.8% vs previous close.",
+        "symbol": "LEMONTREE.NS",
+        "severity": "MEDIUM",
+        "action_type": "SELL_REVIEW",
+        "reason": "Held position at -7.9% breaches soft-loss -7%.",
         "trigger_ids": [
-          "trg_bae138da7a45"
+          "trg_3e090f9ee41e"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
         "focused_analysis_result": null,
-        "manual_review_required": false,
+        "manual_review_required": true,
         "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_ee664d99aa37",
-        "created_at": "2026-12-28T22:07:38+05:30",
-        "expires_at": "2026-12-28T22:07:38+05:30"
+        "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+        "escalation_id": "esc_3a4c220ab0ce",
+        "created_at": "2026-12-28T23:34:56+05:30",
+        "expires_at": "2026-12-28T23:34:56+05:30"
+      },
+      {
+        "symbol": "WELSPUNLIV.NS",
+        "severity": "LOW",
+        "action_type": "TRIM_REVIEW",
+        "reason": "Held position up 15.5% — review for trimming.",
+        "trigger_ids": [
+          "trg_7408c9da501c"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": false,
+        "focused_analysis_result": null,
+        "manual_review_required": true,
+        "email_sent": false,
+        "final_decision": "Profit-review — consider trimming (manual).",
+        "escalation_id": "esc_6cac7f727249",
+        "created_at": "2026-12-28T23:34:56+05:30",
+        "expires_at": "2026-12-28T23:34:56+05:30"
       }
     ],
     "actions_taken": [],
     "blocked_actions": [],
     "emails_sent": 0,
-    "as_of": "2026-12-28T22:06:43+05:30"
+    "as_of": "2026-12-28T23:32:49+05:30"
   }
 }

@@ -1,42 +1,5 @@
 [
   {
-    "symbol": "BANKINDIA.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -3.9% since last observation.",
-    "trigger_ids": [
-      "trg_ef758eb73b15",
-      "trg_300dbd6b3a84"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_9a6a0e0401eb",
-    "created_at": "2026-12-16T11:00:09+05:30",
-    "expires_at": "2026-12-16T11:00:09+05:30"
-  },
-  {
-    "symbol": "SYNGENE.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -5.5% vs previous close.",
-    "trigger_ids": [
-      "trg_8ac7f23815c7"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_b01fcc5f4a88",
-    "created_at": "2026-12-16T11:00:09+05:30",
-    "expires_at": "2026-12-16T11:00:09+05:30"
-  },
-  {
     "symbol": "BANKBARODA.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2410,5 +2373,41 @@
     "escalation_id": "esc_ee664d99aa37",
     "created_at": "2026-12-28T22:07:38+05:30",
     "expires_at": "2026-12-28T22:07:38+05:30"
+  },
+  {
+    "symbol": "LEMONTREE.NS",
+    "severity": "MEDIUM",
+    "action_type": "SELL_REVIEW",
+    "reason": "Held position at -7.9% breaches soft-loss -7%.",
+    "trigger_ids": [
+      "trg_3e090f9ee41e"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+    "escalation_id": "esc_3a4c220ab0ce",
+    "created_at": "2026-12-28T23:34:56+05:30",
+    "expires_at": "2026-12-28T23:34:56+05:30"
+  },
+  {
+    "symbol": "WELSPUNLIV.NS",
+    "severity": "LOW",
+    "action_type": "TRIM_REVIEW",
+    "reason": "Held position up 15.5% — review for trimming.",
+    "trigger_ids": [
+      "trg_7408c9da501c"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "Profit-review — consider trimming (manual).",
+    "escalation_id": "esc_6cac7f727249",
+    "created_at": "2026-12-28T23:34:56+05:30",
+    "expires_at": "2026-12-28T23:34:56+05:30"
   }
 ]
