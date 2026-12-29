@@ -1,20 +1,21 @@
 {
-  "as_of": "2026-12-29T19:04:56+05:30",
+  "as_of": "2026-12-29T21:10:04+05:30",
   "checkpoint": "close",
   "open_escalations": [
     {
-      "symbol": "MANKIND.NS",
+      "symbol": "FLUOROCHEM.NS",
       "severity": "HIGH",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +14.1% since last observation.",
+      "reason": "Moved +10.1% since last observation.",
       "trigger_ids": [
-        "trg_89b727b47f2e"
+        "trg_ef432f57716f",
+        "trg_b70a10ae3d4d"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": true,
       "focused_analysis_result": {
-        "symbol": "MANKIND.NS",
-        "score": 66.6,
+        "symbol": "FLUOROCHEM.NS",
+        "score": 64.0,
         "label": "WATCH",
         "previous_label": "WATCH",
         "valid_opportunity": false,
@@ -24,69 +25,15 @@
         "news_risk_level": "NONE",
         "data_quality_verdict": "OK",
         "market_regime": "NEUTRAL",
-        "reason": "Final 66.6/100 -> WATCH [regime NEUTRAL]. Top: volatility_risk=95, trend_following=85, portfolio_fit=80.",
+        "reason": "Final 64.0/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, portfolio_fit=80, trend_following=78. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['mean_reversion', 'volatility_risk'] negative.",
         "strengthened": true
       },
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_e1d9cc44765a",
-      "created_at": "2026-12-29T19:04:56+05:30",
-      "expires_at": "2026-12-29T19:04:56+05:30"
-    },
-    {
-      "symbol": "LEMONTREE.NS",
-      "severity": "MEDIUM",
-      "action_type": "SELL_REVIEW",
-      "reason": "Held position at -8.7% breaches soft-loss -7%.",
-      "trigger_ids": [
-        "trg_794acab512dc"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": true,
-      "email_sent": false,
-      "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
-      "escalation_id": "esc_cfd895a763a5",
-      "created_at": "2026-12-29T19:04:56+05:30",
-      "expires_at": "2026-12-29T19:04:56+05:30"
-    },
-    {
-      "symbol": "WELSPUNLIV.NS",
-      "severity": "LOW",
-      "action_type": "TRIM_REVIEW",
-      "reason": "Held position up 16.6% — review for trimming.",
-      "trigger_ids": [
-        "trg_5a5944c4178b"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": true,
-      "email_sent": false,
-      "final_decision": "Profit-review — consider trimming (manual).",
-      "escalation_id": "esc_579258599f69",
-      "created_at": "2026-12-29T19:04:56+05:30",
-      "expires_at": "2026-12-29T19:04:56+05:30"
-    },
-    {
-      "symbol": "HAL.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -3.4% vs previous close.",
-      "trigger_ids": [
-        "trg_b7dc0637a1a7"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_0410a67595d7",
-      "created_at": "2026-12-29T19:04:56+05:30",
-      "expires_at": "2026-12-29T19:04:56+05:30"
+      "escalation_id": "esc_22d4a1232014",
+      "created_at": "2026-12-29T21:10:04+05:30",
+      "expires_at": "2026-12-29T21:10:04+05:30"
     }
   ],
   "actions_taken": [],
