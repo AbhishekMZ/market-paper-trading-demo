@@ -4,13 +4,13 @@
   ],
   "symbols_assessed": 500,
   "symbols_with_news": 434,
-  "total_items": 1821,
-  "blocked_buys": 6,
+  "total_items": 1827,
+  "blocked_buys": 7,
   "critical_count": 0,
-  "high_count": 6,
+  "high_count": 7,
   "alerts_this_run": 0,
   "newsapi_enabled": false,
-  "last_run": "2026-12-29T02:41:32+05:30",
-  "checkpoint": "open",
+  "last_run": "2026-12-29T19:04:02+05:30",
+  "checkpoint": "close",
   "overall": "ELEVATED"
 }

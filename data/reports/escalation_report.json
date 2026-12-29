@@ -1,14 +1,46 @@
 {
-  "as_of": "2026-12-29T02:42:30+05:30",
-  "checkpoint": "open",
+  "as_of": "2026-12-29T19:04:56+05:30",
+  "checkpoint": "close",
   "open_escalations": [
+    {
+      "symbol": "MANKIND.NS",
+      "severity": "HIGH",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Moved +14.1% since last observation.",
+      "trigger_ids": [
+        "trg_89b727b47f2e"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "MANKIND.NS",
+        "score": 66.6,
+        "label": "WATCH",
+        "previous_label": "WATCH",
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 66.6/100 -> WATCH [regime NEUTRAL]. Top: volatility_risk=95, trend_following=85, portfolio_fit=80.",
+        "strengthened": true
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_e1d9cc44765a",
+      "created_at": "2026-12-29T19:04:56+05:30",
+      "expires_at": "2026-12-29T19:04:56+05:30"
+    },
     {
       "symbol": "LEMONTREE.NS",
       "severity": "MEDIUM",
       "action_type": "SELL_REVIEW",
-      "reason": "Held position at -8.5% breaches soft-loss -7%.",
+      "reason": "Held position at -8.7% breaches soft-loss -7%.",
       "trigger_ids": [
-        "trg_427214f758c2"
+        "trg_794acab512dc"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -16,17 +48,17 @@
       "manual_review_required": true,
       "email_sent": false,
       "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
-      "escalation_id": "esc_d98047fc06d1",
-      "created_at": "2026-12-29T02:42:30+05:30",
-      "expires_at": "2026-12-29T02:42:30+05:30"
+      "escalation_id": "esc_cfd895a763a5",
+      "created_at": "2026-12-29T19:04:56+05:30",
+      "expires_at": "2026-12-29T19:04:56+05:30"
     },
     {
       "symbol": "WELSPUNLIV.NS",
       "severity": "LOW",
       "action_type": "TRIM_REVIEW",
-      "reason": "Held position up 16.4% — review for trimming.",
+      "reason": "Held position up 16.6% — review for trimming.",
       "trigger_ids": [
-        "trg_73908e5e66c3"
+        "trg_5a5944c4178b"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -34,17 +66,17 @@
       "manual_review_required": true,
       "email_sent": false,
       "final_decision": "Profit-review — consider trimming (manual).",
-      "escalation_id": "esc_c1db4a314cff",
-      "created_at": "2026-12-29T02:42:30+05:30",
-      "expires_at": "2026-12-29T02:42:30+05:30"
+      "escalation_id": "esc_579258599f69",
+      "created_at": "2026-12-29T19:04:56+05:30",
+      "expires_at": "2026-12-29T19:04:56+05:30"
     },
     {
-      "symbol": "REDINGTON.NS",
+      "symbol": "HAL.NS",
       "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
       "reason": "Gap -3.4% vs previous close.",
       "trigger_ids": [
-        "trg_ac167e8b4cef"
+        "trg_b7dc0637a1a7"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -52,27 +84,9 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_26cda9c0fc51",
-      "created_at": "2026-12-29T02:42:30+05:30",
-      "expires_at": "2026-12-29T02:42:30+05:30"
-    },
-    {
-      "symbol": "URBANCO.NS",
-      "severity": "LOW",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -3.0% vs previous close.",
-      "trigger_ids": [
-        "trg_030d5b66e934"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": false,
-      "focused_analysis_result": null,
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Logged for observation.",
-      "escalation_id": "esc_56d7f8574c22",
-      "created_at": "2026-12-29T02:42:30+05:30",
-      "expires_at": "2026-12-29T02:42:30+05:30"
+      "escalation_id": "esc_0410a67595d7",
+      "created_at": "2026-12-29T19:04:56+05:30",
+      "expires_at": "2026-12-29T19:04:56+05:30"
     }
   ],
   "actions_taken": [],

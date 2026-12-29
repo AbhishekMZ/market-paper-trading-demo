@@ -1,5 +1,46 @@
 [
   {
+    "ts": "2026-12-29T17:53:47+05:30",
+    "symbol": "FINCABLES.NS",
+    "issue": "mtm_price_rejected",
+    "prev_price": 1450.8,
+    "rejected_price": 998.2999877929688,
+    "jump_pct": 31.19,
+    "action": "kept_last_known_good_price; flagged DATA_ANOMALY; not traded"
+  },
+  {
+    "ts": "2026-12-29T17:53:47+05:30",
+    "symbol": "REDINGTON.NS",
+    "issue": "mtm_price_rejected",
+    "prev_price": 399.75,
+    "rejected_price": 314.6000061035156,
+    "jump_pct": 21.3,
+    "action": "kept_last_known_good_price; flagged DATA_ANOMALY; not traded"
+  },
+  {
+    "ts": "2026-12-29T17:53:47+05:30",
+    "symbol": "ITC.NS",
+    "issue": "mtm_price_rejected",
+    "prev_price": 508.42,
+    "rejected_price": 298.04998779296875,
+    "jump_pct": 41.38,
+    "action": "kept_last_known_good_price; flagged DATA_ANOMALY; not traded"
+  },
+  {
+    "ts": "2026-12-29T17:52:43+05:30",
+    "symbol": "JBCHEPHARM.NS",
+    "issue": "data_insufficient",
+    "price_source": "fallback",
+    "entry_price": null,
+    "mtm_price": null,
+    "price_consistency_check": "FAILED",
+    "anomaly_flags": [],
+    "reasons": [
+      "no current price."
+    ],
+    "action": "shown_not_traded"
+  },
+  {
     "ts": "2026-12-29T01:33:25+05:30",
     "symbol": "FINCABLES.NS",
     "issue": "mtm_price_rejected",
@@ -966,47 +1007,6 @@
     "prev_price": 229.37,
     "rejected_price": 291.1000061035156,
     "jump_pct": 26.91,
-    "action": "kept_last_known_good_price; flagged DATA_ANOMALY; not traded"
-  },
-  {
-    "ts": "2026-12-17T00:59:23+05:30",
-    "symbol": "ITC.NS",
-    "issue": "mtm_price_rejected",
-    "prev_price": 508.42,
-    "rejected_price": 299.1000061035156,
-    "jump_pct": 41.17,
-    "action": "kept_last_known_good_price; flagged DATA_ANOMALY; not traded"
-  },
-  {
-    "ts": "2026-12-17T00:58:13+05:30",
-    "symbol": "JBCHEPHARM.NS",
-    "issue": "data_insufficient",
-    "price_source": "fallback",
-    "entry_price": null,
-    "mtm_price": null,
-    "price_consistency_check": "FAILED",
-    "anomaly_flags": [],
-    "reasons": [
-      "no current price."
-    ],
-    "action": "shown_not_traded"
-  },
-  {
-    "ts": "2026-12-16T22:11:34+05:30",
-    "symbol": "FINCABLES.NS",
-    "issue": "mtm_price_rejected",
-    "prev_price": 1450.8,
-    "rejected_price": 1101.199951171875,
-    "jump_pct": 24.1,
-    "action": "kept_last_known_good_price; flagged DATA_ANOMALY; not traded"
-  },
-  {
-    "ts": "2026-12-16T22:11:34+05:30",
-    "symbol": "REDINGTON.NS",
-    "issue": "mtm_price_rejected",
-    "prev_price": 399.75,
-    "rejected_price": 309.79998779296875,
-    "jump_pct": 22.5,
     "action": "kept_last_known_good_price; flagged DATA_ANOMALY; not traded"
   }
 ]
