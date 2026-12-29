@@ -1,88 +1,5 @@
 [
   {
-    "symbol": "FINCABLES.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -4.2% vs previous close.",
-    "trigger_ids": [
-      "trg_6b25c03f2307"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_0fe2b5c2a81c",
-    "created_at": "2026-12-17T02:09:12+05:30",
-    "expires_at": "2026-12-17T02:09:12+05:30"
-  },
-  {
-    "symbol": "MEESHO.NS",
-    "severity": "HIGH",
-    "action_type": "BLOCKED_BY_RISK",
-    "reason": "Moved +15.8% since last observation.",
-    "trigger_ids": [
-      "trg_179af1c09507"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "MEESHO.NS",
-      "score": 75.7,
-      "label": "BUY_SMALL_PAPER",
-      "previous_label": null,
-      "valid_opportunity": true,
-      "action_allowed": true,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 75.7/100 -> BUY_SMALL_PAPER [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=95, trend_following=88. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree.",
-      "strengthened": false
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Qualified on score but blocked by risk/limits at execution.",
-    "escalation_id": "esc_400b2e902259",
-    "created_at": "2026-12-17T17:40:20+05:30",
-    "expires_at": "2026-12-17T17:40:20+05:30"
-  },
-  {
-    "symbol": "PETRONET.NS",
-    "severity": "HIGH",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +17.8% since last observation.",
-    "trigger_ids": [
-      "trg_1bf3f8714972",
-      "trg_013179d8f74b"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "PETRONET.NS",
-      "score": 62.8,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 62.8/100 -> WATCH [regime NEUTRAL]. Top: portfolio_fit=80, relative_strength=80, trend_following=79. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_4ef67a52f5a6",
-    "created_at": "2026-12-17T17:40:20+05:30",
-    "expires_at": "2026-12-17T17:40:20+05:30"
-  },
-  {
     "symbol": "UNOMINDA.NS",
     "severity": "HIGH",
     "action_type": "OBSERVE_ONLY",
@@ -2395,5 +2312,59 @@
     "escalation_id": "esc_6ab1e90d720b",
     "created_at": "2026-12-29T21:28:23+05:30",
     "expires_at": "2026-12-29T21:28:23+05:30"
+  },
+  {
+    "symbol": "LEMONTREE.NS",
+    "severity": "MEDIUM",
+    "action_type": "SELL_REVIEW",
+    "reason": "Held position at -8.7% breaches soft-loss -7%.",
+    "trigger_ids": [
+      "trg_66c28a0e6d61"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+    "escalation_id": "esc_f75022c032d9",
+    "created_at": "2026-12-29T23:54:33+05:30",
+    "expires_at": "2026-12-29T23:54:33+05:30"
+  },
+  {
+    "symbol": "WELSPUNLIV.NS",
+    "severity": "LOW",
+    "action_type": "TRIM_REVIEW",
+    "reason": "Held position up 16.6% — review for trimming.",
+    "trigger_ids": [
+      "trg_fa4f2203e274"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "Profit-review — consider trimming (manual).",
+    "escalation_id": "esc_cb6ba1e6fa5f",
+    "created_at": "2026-12-29T23:54:33+05:30",
+    "expires_at": "2026-12-29T23:54:33+05:30"
+  },
+  {
+    "symbol": "HAL.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap -3.4% vs previous close.",
+    "trigger_ids": [
+      "trg_b87f16c292e7"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Logged for observation.",
+    "escalation_id": "esc_de96471a35f1",
+    "created_at": "2026-12-29T23:54:33+05:30",
+    "expires_at": "2026-12-29T23:54:33+05:30"
   }
 ]

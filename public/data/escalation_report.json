@@ -1,14 +1,50 @@
 {
-  "as_of": "2026-12-29T21:28:23+05:30",
+  "as_of": "2026-12-29T23:54:33+05:30",
   "checkpoint": "close",
   "open_escalations": [
     {
-      "symbol": "FLUOROCHEM.NS",
+      "symbol": "LEMONTREE.NS",
+      "severity": "MEDIUM",
+      "action_type": "SELL_REVIEW",
+      "reason": "Held position at -8.7% breaches soft-loss -7%.",
+      "trigger_ids": [
+        "trg_66c28a0e6d61"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": true,
+      "email_sent": false,
+      "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+      "escalation_id": "esc_f75022c032d9",
+      "created_at": "2026-12-29T23:54:33+05:30",
+      "expires_at": "2026-12-29T23:54:33+05:30"
+    },
+    {
+      "symbol": "WELSPUNLIV.NS",
+      "severity": "LOW",
+      "action_type": "TRIM_REVIEW",
+      "reason": "Held position up 16.6% — review for trimming.",
+      "trigger_ids": [
+        "trg_fa4f2203e274"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": true,
+      "email_sent": false,
+      "final_decision": "Profit-review — consider trimming (manual).",
+      "escalation_id": "esc_cb6ba1e6fa5f",
+      "created_at": "2026-12-29T23:54:33+05:30",
+      "expires_at": "2026-12-29T23:54:33+05:30"
+    },
+    {
+      "symbol": "HAL.NS",
       "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Gap -4.8% vs previous close.",
+      "reason": "Gap -3.4% vs previous close.",
       "trigger_ids": [
-        "trg_10a3059dc0e2"
+        "trg_b87f16c292e7"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -16,9 +52,9 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_6ab1e90d720b",
-      "created_at": "2026-12-29T21:28:23+05:30",
-      "expires_at": "2026-12-29T21:28:23+05:30"
+      "escalation_id": "esc_de96471a35f1",
+      "created_at": "2026-12-29T23:54:33+05:30",
+      "expires_at": "2026-12-29T23:54:33+05:30"
     }
   ],
   "actions_taken": [],
