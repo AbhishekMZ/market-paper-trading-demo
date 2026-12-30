@@ -10,7 +10,7 @@
     "last_signal_label": null,
     "last_price": 508.42,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": true,
     "is_bot_owned": true
@@ -26,7 +26,7 @@
     "last_signal_label": null,
     "last_price": 269.6,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": true,
     "is_bot_owned": true
@@ -42,7 +42,7 @@
     "last_signal_label": null,
     "last_price": 399.75,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": true,
     "is_bot_owned": true
@@ -58,7 +58,7 @@
     "last_signal_label": null,
     "last_price": 1450.8,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": true,
     "is_bot_owned": true
@@ -74,7 +74,7 @@
     "last_signal_label": null,
     "last_price": 40.87,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": true,
     "is_bot_owned": true
@@ -90,7 +90,7 @@
     "last_signal_label": null,
     "last_price": 113.85,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": true,
     "is_bot_owned": true
@@ -106,7 +106,7 @@
     "last_signal_label": null,
     "last_price": 253.88,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": true,
     "is_bot_owned": true
@@ -122,7 +122,7 @@
     "last_signal_label": null,
     "last_price": 199.83,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": true,
     "is_bot_owned": true
@@ -138,7 +138,7 @@
     "last_signal_label": null,
     "last_price": 199.7,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": true,
     "is_bot_owned": true
@@ -154,7 +154,7 @@
     "last_signal_label": null,
     "last_price": 374.25,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": true,
     "is_bot_owned": true
@@ -170,7 +170,7 @@
     "last_signal_label": null,
     "last_price": 274.35,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": true,
     "is_bot_owned": true
@@ -186,7 +186,23 @@
     "last_signal_label": "WATCH",
     "last_price": 2395.60009765625,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
+    "expires_at": "2026-12-30",
+    "is_open_position": false,
+    "is_bot_owned": false
+  },
+  {
+    "symbol": "MOTILALOFS.NS",
+    "name": "Motilal Oswal Financial Services Ltd.",
+    "exchange": "NSE",
+    "source": "watch_signal",
+    "reason_added": "Recent WATCH signal",
+    "priority": "HIGH",
+    "score_when_added": 79.8,
+    "last_signal_label": "WATCH",
+    "last_price": 1325.0,
+    "trigger_levels": {},
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": false,
     "is_bot_owned": false
@@ -202,23 +218,7 @@
     "last_signal_label": "WATCH",
     "last_price": 2100.0,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
-    "expires_at": "2026-12-30",
-    "is_open_position": false,
-    "is_bot_owned": false
-  },
-  {
-    "symbol": "PPLPHARMA.NS",
-    "name": "Piramal Pharma Ltd.",
-    "exchange": "NSE",
-    "source": "watch_signal",
-    "reason_added": "Recent WATCH signal",
-    "priority": "HIGH",
-    "score_when_added": 74.3,
-    "last_signal_label": "WATCH",
-    "last_price": 260.3999938964844,
-    "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": false,
     "is_bot_owned": false
@@ -234,7 +234,7 @@
     "last_signal_label": "WATCH",
     "last_price": 1034.0,
     "trigger_levels": {},
-    "added_at": "2026-12-30T20:56:13+05:30",
+    "added_at": "2026-12-30T23:40:11+05:30",
     "expires_at": "2026-12-30",
     "is_open_position": false,
     "is_bot_owned": false

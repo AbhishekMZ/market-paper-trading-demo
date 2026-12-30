@@ -1,5 +1,41 @@
 [
   {
+    "symbol": "WELSPUNLIV.NS",
+    "severity": "LOW",
+    "action_type": "TRIM_REVIEW",
+    "reason": "Held position up 17.5% — review for trimming.",
+    "trigger_ids": [
+      "trg_d607e60d7c45"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "Profit-review — consider trimming (manual).",
+    "escalation_id": "esc_8fab7409e69f",
+    "created_at": "2026-12-30T23:41:11+05:30",
+    "expires_at": "2026-12-30T23:41:11+05:30"
+  },
+  {
+    "symbol": "LEMONTREE.NS",
+    "severity": "MEDIUM",
+    "action_type": "SELL_REVIEW",
+    "reason": "Held position at -7.7% breaches soft-loss -7%.",
+    "trigger_ids": [
+      "trg_9e3694ac122e"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+    "escalation_id": "esc_27c7e308c1bb",
+    "created_at": "2026-12-30T23:41:11+05:30",
+    "expires_at": "2026-12-30T23:41:11+05:30"
+  },
+  {
     "symbol": "ATHERENERG.NS",
     "severity": "LOW",
     "action_type": "OBSERVE_ONLY",
@@ -2251,69 +2287,5 @@
     "escalation_id": "esc_0e9b2ec4284b",
     "created_at": "2026-12-18T22:27:39+05:30",
     "expires_at": "2026-12-18T22:27:39+05:30"
-  },
-  {
-    "symbol": "BANKBARODA.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap +4.1% vs previous close.",
-    "trigger_ids": [
-      "trg_fbef8d38c73a"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "BANKBARODA.NS",
-      "score": 67.9,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 67.9/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=92, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_02ab07d313de",
-    "created_at": "2026-12-18T17:14:18+05:30",
-    "expires_at": "2026-12-18T17:14:18+05:30"
-  },
-  {
-    "symbol": "CYIENT.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +4.3% since last observation.",
-    "trigger_ids": [
-      "trg_0c6643b84dcf"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "CYIENT.NS",
-      "score": 69.1,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 69.1/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, portfolio_fit=80. Disagreement: ['trend_following', 'relative_strength', 'portfolio_fit'] positive vs ['volatility_risk'] negative.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_3f9fad52d52f",
-    "created_at": "2026-12-18T17:14:18+05:30",
-    "expires_at": "2026-12-18T17:14:18+05:30"
   }
 ]

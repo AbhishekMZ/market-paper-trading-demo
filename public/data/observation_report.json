@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-30T20:58:22+05:30",
+  "as_of": "2026-12-30T23:41:11+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 11,
-  "triggers_this_run": 8,
-  "escalations": 5,
+  "triggers_this_run": 7,
+  "escalations": 2,
   "actions_taken": [],
   "blocked_actions": [],
-  "throttled": 3,
+  "throttled": 5,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 434,
-    "triggers_detected": 2055,
-    "escalations_created": 1266,
+    "observation_runs": 435,
+    "triggers_detected": 2062,
+    "escalations_created": 1268,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 190,
     "emails_sent_total": 0,
-    "last_run": "2026-12-30T20:58:22+05:30",
+    "last_run": "2026-12-30T23:41:11+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -37,8 +37,8 @@
       "ANGELONE.NS",
       "MEESHO.NS",
       "BEML.NS",
+      "MOTILALOFS.NS",
       "ATHERENERG.NS",
-      "PPLPHARMA.NS",
       "SONACOMS.NS"
     ],
     "open_positions_observed": [
@@ -72,9 +72,9 @@
         "recommended_next_step": "Consider trim (manual).",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_8c07024026de",
-        "detected_at": "2026-12-30T20:56:31+05:30"
+        "created_escalation_id": "esc_8fab7409e69f",
+        "trigger_id": "trg_d607e60d7c45",
+        "detected_at": "2026-12-30T23:40:19+05:30"
       },
       {
         "symbol": "FINCABLES.NS",
@@ -93,9 +93,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_21d9822c37fe",
-        "trigger_id": "trg_3236d19ef9b8",
-        "detected_at": "2026-12-30T20:56:48+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_eceb0321765f",
+        "detected_at": "2026-12-30T23:40:28+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
@@ -114,9 +114,9 @@
         "recommended_next_step": "SELL_REVIEW.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_2c30883b9cd1",
-        "detected_at": "2026-12-30T20:57:05+05:30"
+        "created_escalation_id": "esc_27c7e308c1bb",
+        "trigger_id": "trg_9e3694ac122e",
+        "detected_at": "2026-12-30T23:40:29+05:30"
       },
       {
         "symbol": "GROWW.NS",
@@ -135,9 +135,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_d7fb1f75d268",
-        "trigger_id": "trg_da97a7296daf",
-        "detected_at": "2026-12-30T20:57:14+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_0f0cabe93136",
+        "detected_at": "2026-12-30T23:40:37+05:30"
       },
       {
         "symbol": "ANGELONE.NS",
@@ -156,9 +156,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_6b965c5fb666",
-        "trigger_id": "trg_538f35b0c6af",
-        "detected_at": "2026-12-30T20:57:39+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_c6581c794349",
+        "detected_at": "2026-12-30T23:40:54+05:30"
       },
       {
         "symbol": "MEESHO.NS",
@@ -177,9 +177,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_dc5dd9a0b121",
-        "trigger_id": "trg_46be94f3d92d",
-        "detected_at": "2026-12-30T20:57:48+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_0bedbb9cf285",
+        "detected_at": "2026-12-30T23:40:54+05:30"
       },
       {
         "symbol": "ATHERENERG.NS",
@@ -198,172 +198,79 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_f2f233b800d0",
-        "trigger_id": "trg_91c9393973af",
-        "detected_at": "2026-12-30T20:58:05+05:30"
-      },
-      {
-        "symbol": "PPLPHARMA.NS",
-        "trigger_type": "GAP_MOVE",
-        "severity": "LOW",
-        "reason": "Gap -3.5% vs previous close.",
-        "company_name": "Piramal Pharma Ltd.",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 260.3999938964844,
-        "previous_price": null,
-        "change_pct": -3.5055,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "Watch the down gap.",
-        "requires_focused_analysis": false,
-        "blocks_action": false,
         "created_escalation_id": null,
-        "trigger_id": "trg_11fc560ede41",
-        "detected_at": "2026-12-30T20:58:13+05:30"
+        "trigger_id": "trg_88994af91f5c",
+        "detected_at": "2026-12-30T23:41:11+05:30"
       }
     ],
     "throttled": [
       {
-        "symbol": "LEMONTREE.NS",
-        "trigger": "SOFT_LOSS_REVIEW",
-        "reason": "cooldown"
-      },
-      {
-        "symbol": "WELSPUNLIV.NS",
-        "trigger": "PROFIT_REVIEW",
-        "reason": "cooldown"
-      },
-      {
-        "symbol": "PPLPHARMA.NS",
+        "symbol": "FINCABLES.NS",
         "trigger": "GAP_MOVE",
-        "reason": "max_escalations_per_run"
+        "reason": "cooldown"
+      },
+      {
+        "symbol": "GROWW.NS",
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
+      },
+      {
+        "symbol": "ANGELONE.NS",
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
+      },
+      {
+        "symbol": "MEESHO.NS",
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
+      },
+      {
+        "symbol": "ATHERENERG.NS",
+        "trigger": "GAP_MOVE",
+        "reason": "cooldown"
       }
     ],
     "escalations": [
       {
-        "symbol": "FINCABLES.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -6.3% vs previous close.",
+        "symbol": "LEMONTREE.NS",
+        "severity": "MEDIUM",
+        "action_type": "SELL_REVIEW",
+        "reason": "Held position at -7.7% breaches soft-loss -7%.",
         "trigger_ids": [
-          "trg_3236d19ef9b8"
+          "trg_9e3694ac122e"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
         "focused_analysis_result": null,
-        "manual_review_required": false,
+        "manual_review_required": true,
         "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_21d9822c37fe",
-        "created_at": "2026-12-30T20:58:22+05:30",
-        "expires_at": "2026-12-30T20:58:22+05:30"
+        "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+        "escalation_id": "esc_27c7e308c1bb",
+        "created_at": "2026-12-30T23:41:11+05:30",
+        "expires_at": "2026-12-30T23:41:11+05:30"
       },
       {
-        "symbol": "GROWW.NS",
+        "symbol": "WELSPUNLIV.NS",
         "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap +3.5% vs previous close.",
+        "action_type": "TRIM_REVIEW",
+        "reason": "Held position up 17.5% — review for trimming.",
         "trigger_ids": [
-          "trg_da97a7296daf"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "GROWW.NS",
-          "score": 72.5,
-          "label": "WATCH",
-          "previous_label": null,
-          "valid_opportunity": false,
-          "action_allowed": false,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 72.5/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-          "strengthened": false
-        },
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_d7fb1f75d268",
-        "created_at": "2026-12-30T20:58:22+05:30",
-        "expires_at": "2026-12-30T20:58:22+05:30"
-      },
-      {
-        "symbol": "ANGELONE.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -3.5% vs previous close.",
-        "trigger_ids": [
-          "trg_538f35b0c6af"
+          "trg_d607e60d7c45"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": false,
         "focused_analysis_result": null,
-        "manual_review_required": false,
+        "manual_review_required": true,
         "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_6b965c5fb666",
-        "created_at": "2026-12-30T20:58:22+05:30",
-        "expires_at": "2026-12-30T20:58:22+05:30"
-      },
-      {
-        "symbol": "MEESHO.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap +3.5% vs previous close.",
-        "trigger_ids": [
-          "trg_46be94f3d92d"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "MEESHO.NS",
-          "score": 75.9,
-          "label": "WATCH",
-          "previous_label": null,
-          "valid_opportunity": false,
-          "action_allowed": false,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 75.9/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=97, volatility_risk=84. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-          "strengthened": false
-        },
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_dc5dd9a0b121",
-        "created_at": "2026-12-30T20:58:22+05:30",
-        "expires_at": "2026-12-30T20:58:22+05:30"
-      },
-      {
-        "symbol": "ATHERENERG.NS",
-        "severity": "LOW",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Gap -2.8% vs previous close.",
-        "trigger_ids": [
-          "trg_91c9393973af"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": false,
-        "email_sent": false,
-        "final_decision": "Logged for observation.",
-        "escalation_id": "esc_f2f233b800d0",
-        "created_at": "2026-12-30T20:58:22+05:30",
-        "expires_at": "2026-12-30T20:58:22+05:30"
+        "final_decision": "Profit-review — consider trimming (manual).",
+        "escalation_id": "esc_8fab7409e69f",
+        "created_at": "2026-12-30T23:41:11+05:30",
+        "expires_at": "2026-12-30T23:41:11+05:30"
       }
     ],
     "actions_taken": [],
     "blocked_actions": [],
     "emails_sent": 0,
-    "as_of": "2026-12-30T20:56:13+05:30"
+    "as_of": "2026-12-30T23:40:11+05:30"
   }
 }

@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-30T20:14:21+05:30",
+  "as_of": "2026-12-30T23:40:10+05:30",
   "checkpoint": "close",
   "enabled": true,
   "metrics": {
-    "total_tracked_episodes": 5467,
+    "total_tracked_episodes": 5500,
     "matured_episodes": 5000,
     "paper_trades": 169,
     "distinct_days": 117,
@@ -30,7 +30,7 @@
       },
       {
         "label": "Tracked episodes",
-        "current": 5467,
+        "current": 5500,
         "required": 20,
         "done": true
       },
@@ -47,7 +47,7 @@
       "Benchmark verdict is BEHIND.",
       "Paper portfolio outperformance is -4.43% vs NIFTY 50.",
       "Blocks were protective on average (-0.3% forward return avoided).",
-      "Observer has run 432 time(s) with noise score 0.85."
+      "Observer has run 434 time(s) with noise score 0.85."
     ],
     "watch_items": [
       "Benchmark outperformance -4.43% (target 0.0%); buy-grade avg fwd return -0.22%.",
@@ -59,10 +59,10 @@
     "auto_tuning": "DISABLED"
   },
   "forward_returns": {
-    "as_of": "2026-12-30T20:14:21+05:30",
-    "open_episodes": 467,
+    "as_of": "2026-12-30T23:40:10+05:30",
+    "open_episodes": 500,
     "matured_episodes": 5000,
-    "total_episodes": 5467,
+    "total_episodes": 5500,
     "by_score_band": {
       "buy_grade": {
         "count": 15,
@@ -71,13 +71,13 @@
         "hit_rate_pct": 40.0
       },
       "watch_grade": {
-        "count": 783,
+        "count": 788,
         "rated": 783,
         "avg_return_pct": 0.1,
         "hit_rate_pct": 40.6
       },
       "low_grade": {
-        "count": 4669,
+        "count": 4697,
         "rated": 4668,
         "avg_return_pct": 0.13,
         "hit_rate_pct": 36.8
@@ -90,7 +90,7 @@
       "hit_rate_pct": 43.8
     },
     "not_acted": {
-      "count": 5451,
+      "count": 5484,
       "rated": 5450,
       "avg_return_pct": 0.12,
       "hit_rate_pct": 37.3
@@ -104,13 +104,13 @@
       "hit_rate_pct": 43.8
     },
     "shadow_candidates": {
-      "count": 800,
+      "count": 807,
       "rated": 800,
       "avg_return_pct": 0.07,
       "hit_rate_pct": 40.4
     },
     "blocked": {
-      "count": 26,
+      "count": 30,
       "rated": 26,
       "avg_return_pct": -0.3,
       "hit_rate_pct": 30.8
@@ -354,9 +354,9 @@
     ]
   },
   "benchmark": {
-    "as_of": "2026-12-30T20:14:21+05:30",
+    "as_of": "2026-12-30T23:40:10+05:30",
     "ready": true,
-    "points": 342,
+    "points": 343,
     "from_date": "2026-06-23",
     "to_date": "2026-12-30",
     "benchmark_name": "NIFTY 50",
@@ -365,14 +365,6 @@
     "outperformance_pct": -4.43,
     "verdict": "BEHIND",
     "history": [
-      {
-        "date": "2026-10-30",
-        "ts": "2026-10-30T18:54:10+05:30",
-        "checkpoint": "close",
-        "nifty_close": 23053.099609375,
-        "portfolio_total": 1625.17,
-        "starting_capital": 10000.0
-      },
       {
         "date": "2026-10-30",
         "ts": "2026-10-30T22:38:47+05:30",
@@ -844,6 +836,14 @@
         "nifty_close": 25078.650390625,
         "portfolio_total": 9326.36,
         "starting_capital": 10000.0
+      },
+      {
+        "date": "2026-12-30",
+        "ts": "2026-12-30T23:40:10+05:30",
+        "checkpoint": "close",
+        "nifty_close": 25078.650390625,
+        "portfolio_total": 9326.36,
+        "starting_capital": 10000.0
       }
     ]
   },
@@ -948,16 +948,16 @@
     "note": "Descriptive only. The live buy threshold is fixed in config/scoring.yml and is NEVER changed automatically in v1."
   },
   "observation": {
-    "observation_runs": 432,
-    "triggers_detected": 2035,
-    "escalations_created": 1256,
+    "observation_runs": 434,
+    "triggers_detected": 2055,
+    "escalations_created": 1266,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 190,
     "useful_triggers": 191,
     "emails_sent_total": 0,
     "alert_noise_score": 0.85,
-    "avg_triggers_per_run": 4.71,
-    "last_run": "2026-12-30T18:33:32+05:30",
+    "avg_triggers_per_run": 4.74,
+    "last_run": "2026-12-30T20:58:22+05:30",
     "note": "Observation adds value when triggers lead to actions or protective blocks, not just alerts."
   },
   "readiness": {
@@ -975,7 +975,7 @@
     },
     "progress": {
       "paper_trades": 169,
-      "tracked_episodes": 5467,
+      "tracked_episodes": 5500,
       "distinct_days": 117
     },
     "reasons": [
