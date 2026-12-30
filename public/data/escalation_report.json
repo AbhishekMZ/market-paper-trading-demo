@@ -1,80 +1,14 @@
 {
-  "as_of": "2026-12-30T20:15:21+05:30",
+  "as_of": "2026-12-30T20:58:22+05:30",
   "checkpoint": "close",
   "open_escalations": [
     {
-      "symbol": "BEML.NS",
-      "severity": "HIGH",
+      "symbol": "FINCABLES.NS",
+      "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +19.0% since last observation.",
+      "reason": "Gap -6.3% vs previous close.",
       "trigger_ids": [
-        "trg_5f3d4a8792c6"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "BEML.NS",
-        "score": 80.1,
-        "label": "WATCH",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 80.1/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=93, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-        "strengthened": true
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_0d8eee31a167",
-      "created_at": "2026-12-30T20:15:21+05:30",
-      "expires_at": "2026-12-30T20:15:21+05:30"
-    },
-    {
-      "symbol": "ATHERENERG.NS",
-      "severity": "MEDIUM",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +3.3% since last observation.",
-      "trigger_ids": [
-        "trg_f97ea8f9762f",
-        "trg_2e8f0e198f7b"
-      ],
-      "action_status": "OPEN",
-      "focused_analysis_required": true,
-      "focused_analysis_result": {
-        "symbol": "ATHERENERG.NS",
-        "score": 79.5,
-        "label": "WATCH",
-        "previous_label": "WATCH",
-        "valid_opportunity": false,
-        "action_allowed": false,
-        "manual_review": false,
-        "blocked_by": null,
-        "news_risk_level": "NONE",
-        "data_quality_verdict": "OK",
-        "market_regime": "NEUTRAL",
-        "reason": "Final 79.5/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=97, volatility_risk=84. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-        "strengthened": true
-      },
-      "manual_review_required": false,
-      "email_sent": false,
-      "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_1f3ee7eb658d",
-      "created_at": "2026-12-30T20:15:21+05:30",
-      "expires_at": "2026-12-30T20:15:21+05:30"
-    },
-    {
-      "symbol": "PPLPHARMA.NS",
-      "severity": "MEDIUM",
-      "action_type": "OBSERVE_ONLY",
-      "reason": "Moved -3.5% since last observation.",
-      "trigger_ids": [
-        "trg_eca0b49caaa6",
-        "trg_d93a85aa6ca0"
+        "trg_3236d19ef9b8"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
@@ -82,25 +16,25 @@
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Logged for observation.",
-      "escalation_id": "esc_d5b5e4eecb6e",
-      "created_at": "2026-12-30T20:15:21+05:30",
-      "expires_at": "2026-12-30T20:15:21+05:30"
+      "escalation_id": "esc_21d9822c37fe",
+      "created_at": "2026-12-30T20:58:22+05:30",
+      "expires_at": "2026-12-30T20:58:22+05:30"
     },
     {
-      "symbol": "SONACOMS.NS",
-      "severity": "MEDIUM",
+      "symbol": "GROWW.NS",
+      "severity": "LOW",
       "action_type": "OBSERVE_ONLY",
-      "reason": "Moved +5.8% since last observation.",
+      "reason": "Gap +3.5% vs previous close.",
       "trigger_ids": [
-        "trg_01576607a120"
+        "trg_da97a7296daf"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": true,
       "focused_analysis_result": {
-        "symbol": "SONACOMS.NS",
-        "score": 78.0,
+        "symbol": "GROWW.NS",
+        "score": 72.5,
         "label": "WATCH",
-        "previous_label": "WATCH",
+        "previous_label": null,
         "valid_opportunity": false,
         "action_allowed": false,
         "manual_review": false,
@@ -108,33 +42,83 @@
         "news_risk_level": "NONE",
         "data_quality_verdict": "OK",
         "market_regime": "NEUTRAL",
-        "reason": "Final 78.0/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=96, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-        "strengthened": true
+        "reason": "Final 72.5/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
+        "strengthened": false
       },
       "manual_review_required": false,
       "email_sent": false,
       "final_decision": "Focused re-analysis: WATCH — not a buy.",
-      "escalation_id": "esc_873d2e11e790",
-      "created_at": "2026-12-30T20:15:21+05:30",
-      "expires_at": "2026-12-30T20:15:21+05:30"
+      "escalation_id": "esc_d7fb1f75d268",
+      "created_at": "2026-12-30T20:58:22+05:30",
+      "expires_at": "2026-12-30T20:58:22+05:30"
     },
     {
-      "symbol": "WELSPUNLIV.NS",
+      "symbol": "ANGELONE.NS",
       "severity": "LOW",
-      "action_type": "TRIM_REVIEW",
-      "reason": "Held position up 17.5% — review for trimming.",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -3.5% vs previous close.",
       "trigger_ids": [
-        "trg_5fff5ae1f16b"
+        "trg_538f35b0c6af"
       ],
       "action_status": "OPEN",
       "focused_analysis_required": false,
       "focused_analysis_result": null,
-      "manual_review_required": true,
+      "manual_review_required": false,
       "email_sent": false,
-      "final_decision": "Profit-review — consider trimming (manual).",
-      "escalation_id": "esc_8be09a6a4ce5",
-      "created_at": "2026-12-30T20:15:21+05:30",
-      "expires_at": "2026-12-30T20:15:21+05:30"
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_6b965c5fb666",
+      "created_at": "2026-12-30T20:58:22+05:30",
+      "expires_at": "2026-12-30T20:58:22+05:30"
+    },
+    {
+      "symbol": "MEESHO.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap +3.5% vs previous close.",
+      "trigger_ids": [
+        "trg_46be94f3d92d"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": true,
+      "focused_analysis_result": {
+        "symbol": "MEESHO.NS",
+        "score": 75.9,
+        "label": "WATCH",
+        "previous_label": null,
+        "valid_opportunity": false,
+        "action_allowed": false,
+        "manual_review": false,
+        "blocked_by": null,
+        "news_risk_level": "NONE",
+        "data_quality_verdict": "OK",
+        "market_regime": "NEUTRAL",
+        "reason": "Final 75.9/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=97, volatility_risk=84. Disagreement: ['trend_following', 'relative_strength', 'breakout', 'volatility_risk'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
+        "strengthened": false
+      },
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Focused re-analysis: WATCH — not a buy.",
+      "escalation_id": "esc_dc5dd9a0b121",
+      "created_at": "2026-12-30T20:58:22+05:30",
+      "expires_at": "2026-12-30T20:58:22+05:30"
+    },
+    {
+      "symbol": "ATHERENERG.NS",
+      "severity": "LOW",
+      "action_type": "OBSERVE_ONLY",
+      "reason": "Gap -2.8% vs previous close.",
+      "trigger_ids": [
+        "trg_91c9393973af"
+      ],
+      "action_status": "OPEN",
+      "focused_analysis_required": false,
+      "focused_analysis_result": null,
+      "manual_review_required": false,
+      "email_sent": false,
+      "final_decision": "Logged for observation.",
+      "escalation_id": "esc_f2f233b800d0",
+      "created_at": "2026-12-30T20:58:22+05:30",
+      "expires_at": "2026-12-30T20:58:22+05:30"
     }
   ],
   "actions_taken": [],
