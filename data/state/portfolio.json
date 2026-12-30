@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-30T18:32:32+05:30",
+  "as_of": "2026-12-30T20:14:20+05:30",
   "starting_capital": 10000.0,
   "monthly_capital": 10000.0,
-  "cash": 110.05,
-  "holdings_value": 9216.31,
+  "cash": 2289.6,
+  "holdings_value": 7036.76,
   "total_value": 9326.36,
-  "realized_pnl": -699.79,
-  "unrealized_pnl": 26.15,
+  "realized_pnl": -715.39,
+  "unrealized_pnl": 41.75,
   "positions": [
     {
       "symbol": "ITC.NS",
@@ -124,23 +124,6 @@
       "data_status": "OK"
     },
     {
-      "symbol": "POONAWALLA.NS",
-      "exchange": "NSE",
-      "name": "POONAWALLA.NS",
-      "quantity": 1,
-      "avg_price": 541.15,
-      "invested": 541.15,
-      "last_price": 525.55,
-      "current_value": 525.55,
-      "unrealized_pnl": -15.6,
-      "unrealized_pnl_pct": -2.88,
-      "bot_owned": true,
-      "opened_at": "2026-12-23T18:06:44+05:30",
-      "signal_id": "sig_e9159899e594",
-      "risk_status": "OK",
-      "data_status": "OK"
-    },
-    {
       "symbol": "ITCHOTELS.NS",
       "exchange": "NSE",
       "name": "ITCHOTELS.NS",
@@ -188,23 +171,6 @@
       "bot_owned": true,
       "opened_at": "2026-12-29T19:04:02+05:30",
       "signal_id": "sig_f342663734bc",
-      "risk_status": "OK",
-      "data_status": "OK"
-    },
-    {
-      "symbol": "ETERNAL.NS",
-      "exchange": "NSE",
-      "name": "ETERNAL.NS",
-      "quantity": 4,
-      "avg_price": 413.5,
-      "invested": 1654.0,
-      "last_price": 413.5,
-      "current_value": 1654.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
-      "bot_owned": true,
-      "opened_at": "2026-12-30T18:32:32+05:30",
-      "signal_id": "sig_aa9acb8814e8",
       "risk_status": "OK",
       "data_status": "OK"
     },
@@ -1123,6 +1089,32 @@
       "closed_at": "2026-12-30T18:32:32+05:30",
       "bot_owned": true,
       "reason": "Paper cash buffer: free ₹376 (20% of book)."
+    },
+    {
+      "symbol": "ETERNAL.NS",
+      "exchange": "NSE",
+      "quantity": 4,
+      "avg_price": 413.5,
+      "exit_price": 413.5,
+      "realized_pnl": 0.0,
+      "realized_pnl_pct": 0.0,
+      "opened_at": "2026-12-30T18:32:32+05:30",
+      "closed_at": "2026-12-30T20:14:20+05:30",
+      "bot_owned": true,
+      "reason": "Paper cash buffer: free ₹1755 (20% of book)."
+    },
+    {
+      "symbol": "POONAWALLA.NS",
+      "exchange": "NSE",
+      "quantity": 1,
+      "avg_price": 541.15,
+      "exit_price": 525.55,
+      "realized_pnl": -15.6,
+      "realized_pnl_pct": -2.88,
+      "opened_at": "2026-12-23T18:06:44+05:30",
+      "closed_at": "2026-12-30T20:14:20+05:30",
+      "bot_owned": true,
+      "reason": "Paper cash buffer: free ₹101 (20% of book)."
     }
   ],
   "peak_total_value": 10382.7,

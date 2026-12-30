@@ -13173,5 +13173,39 @@
     "signal_id": "sig_f59d88d7d51c",
     "timestamp": "2026-12-30T18:32:32+05:30",
     "realized_pnl": 0.0
+  },
+  {
+    "order_id": "ord_36a39eb05b23",
+    "symbol": "ETERNAL.NS",
+    "side": "SELL",
+    "status": "FILLED",
+    "quantity": 4,
+    "filled_quantity": 4,
+    "price": 413.5,
+    "amount": 1654.0,
+    "is_paper": true,
+    "broker_adapter": "paper",
+    "message": "Paper EXIT filled.",
+    "reason": "Paper cash buffer: free ₹1755 (20% of book).",
+    "signal_id": null,
+    "timestamp": "2026-12-30T20:14:20+05:30",
+    "realized_pnl": 0.0
+  },
+  {
+    "order_id": "ord_080aa0efcb70",
+    "symbol": "POONAWALLA.NS",
+    "side": "SELL",
+    "status": "FILLED",
+    "quantity": 1,
+    "filled_quantity": 1,
+    "price": 525.55,
+    "amount": 525.55,
+    "is_paper": true,
+    "broker_adapter": "paper",
+    "message": "Paper EXIT filled.",
+    "reason": "Paper cash buffer: free ₹101 (20% of book).",
+    "signal_id": null,
+    "timestamp": "2026-12-30T20:14:20+05:30",
+    "realized_pnl": -15.6
   }
 ]
