@@ -1,5 +1,120 @@
 [
   {
+    "symbol": "ANGELONE.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +3.9% vs previous close.",
+    "trigger_ids": [
+      "trg_474243c9f99d"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "ANGELONE.NS",
+      "score": 70.9,
+      "label": "WATCH",
+      "previous_label": null,
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 70.9/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, breakout=70. Disagreement: ['trend_following', 'relative_strength', 'breakout'] positive vs ['portfolio_fit'] negative. Strategy conflict kept as BUY: trend and relative strength both agree. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
+      "strengthened": false
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: WATCH — not a buy.",
+    "escalation_id": "esc_4aacbc40e824",
+    "created_at": "2026-12-31T20:30:02+05:30",
+    "expires_at": "2026-12-31T20:30:02+05:30"
+  },
+  {
+    "symbol": "FINCABLES.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +3.7% vs previous close.",
+    "trigger_ids": [
+      "trg_2f34e67ab845"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "FINCABLES.NS",
+      "score": 30.9,
+      "label": "HIGH_RISK_IGNORE",
+      "previous_label": null,
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 30.9/100 -> HIGH_RISK_IGNORE [regime NEUTRAL]. Top: news_event_risk=65, breakout=48, mean_reversion=40.",
+      "strengthened": false
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: HIGH_RISK_IGNORE — not a buy.",
+    "escalation_id": "esc_03f451d10ffb",
+    "created_at": "2026-12-31T20:30:02+05:30",
+    "expires_at": "2026-12-31T20:30:02+05:30"
+  },
+  {
+    "symbol": "REDINGTON.NS",
+    "severity": "LOW",
+    "action_type": "OBSERVE_ONLY",
+    "reason": "Gap +2.7% vs previous close.",
+    "trigger_ids": [
+      "trg_62fed40c346f"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": true,
+    "focused_analysis_result": {
+      "symbol": "REDINGTON.NS",
+      "score": 40.7,
+      "label": "DO_NOT_BUY",
+      "previous_label": null,
+      "valid_opportunity": false,
+      "action_allowed": false,
+      "manual_review": false,
+      "blocked_by": null,
+      "news_risk_level": "NONE",
+      "data_quality_verdict": "OK",
+      "market_regime": "NEUTRAL",
+      "reason": "Final 40.7/100 -> DO_NOT_BUY [regime NEUTRAL]. Top: mean_reversion=68, news_event_risk=65, volatility_risk=60. Disagreement: ['mean_reversion', 'news_event_risk'] positive vs ['trend_following', 'relative_strength', 'portfolio_fit'] negative.",
+      "strengthened": false
+    },
+    "manual_review_required": false,
+    "email_sent": false,
+    "final_decision": "Focused re-analysis: DO_NOT_BUY — not a buy.",
+    "escalation_id": "esc_d784f679d360",
+    "created_at": "2026-12-31T20:30:02+05:30",
+    "expires_at": "2026-12-31T20:30:02+05:30"
+  },
+  {
+    "symbol": "MSUMI.NS",
+    "severity": "MEDIUM",
+    "action_type": "SELL_REVIEW",
+    "reason": "Held position at -9.1% breaches soft-loss -7%.",
+    "trigger_ids": [
+      "trg_05b44856f872",
+      "trg_f32d926653bb"
+    ],
+    "action_status": "OPEN",
+    "focused_analysis_required": false,
+    "focused_analysis_result": null,
+    "manual_review_required": true,
+    "email_sent": false,
+    "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
+    "escalation_id": "esc_abeff2e65b8a",
+    "created_at": "2026-12-31T20:30:02+05:30",
+    "expires_at": "2026-12-31T20:30:02+05:30"
+  },
+  {
     "symbol": "WELSPUNLIV.NS",
     "severity": "LOW",
     "action_type": "TRIM_REVIEW",
@@ -2189,92 +2304,5 @@
     "escalation_id": "esc_856d0dedb5e2",
     "created_at": "2026-12-21T20:44:18+05:30",
     "expires_at": "2026-12-21T20:44:18+05:30"
-  },
-  {
-    "symbol": "FINCABLES.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -2.7% vs previous close.",
-    "trigger_ids": [
-      "trg_80ca23ae4a2e"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_4f7bad9402c1",
-    "created_at": "2026-12-21T20:44:18+05:30",
-    "expires_at": "2026-12-21T20:44:18+05:30"
-  },
-  {
-    "symbol": "WELSPUNLIV.NS",
-    "severity": "LOW",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Gap -5.3% vs previous close.",
-    "trigger_ids": [
-      "trg_3ad5cb0db179"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_c4b89be4b7bc",
-    "created_at": "2026-12-21T20:44:18+05:30",
-    "expires_at": "2026-12-21T20:44:18+05:30"
-  },
-  {
-    "symbol": "KPRMILL.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved +4.4% since last observation.",
-    "trigger_ids": [
-      "trg_2dea6d0d9fc0"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": true,
-    "focused_analysis_result": {
-      "symbol": "KPRMILL.NS",
-      "score": 66.9,
-      "label": "WATCH",
-      "previous_label": "WATCH",
-      "valid_opportunity": false,
-      "action_allowed": false,
-      "manual_review": false,
-      "blocked_by": null,
-      "news_risk_level": "NONE",
-      "data_quality_verdict": "OK",
-      "market_regime": "NEUTRAL",
-      "reason": "Final 66.9/100 -> WATCH [regime NEUTRAL]. Top: volatility_risk=96, portfolio_fit=80, trend_following=77.",
-      "strengthened": true
-    },
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Focused re-analysis: WATCH — not a buy.",
-    "escalation_id": "esc_a632c46dc19f",
-    "created_at": "2026-12-21T18:27:38+05:30",
-    "expires_at": "2026-12-21T18:27:38+05:30"
-  },
-  {
-    "symbol": "LEMONTREE.NS",
-    "severity": "MEDIUM",
-    "action_type": "OBSERVE_ONLY",
-    "reason": "Moved -5.2% since last observation.",
-    "trigger_ids": [
-      "trg_11ba4734c198",
-      "trg_771c81e5ec4d"
-    ],
-    "action_status": "OPEN",
-    "focused_analysis_required": false,
-    "focused_analysis_result": null,
-    "manual_review_required": false,
-    "email_sent": false,
-    "final_decision": "Logged for observation.",
-    "escalation_id": "esc_05e560fb8c69",
-    "created_at": "2026-12-21T18:27:38+05:30",
-    "expires_at": "2026-12-21T18:27:38+05:30"
   }
 ]

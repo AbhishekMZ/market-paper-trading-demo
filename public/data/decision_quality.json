@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-31T18:53:15+05:30",
+  "as_of": "2026-12-31T20:28:58+05:30",
   "checkpoint": "close",
   "enabled": true,
   "metrics": {
-    "total_tracked_episodes": 5500,
+    "total_tracked_episodes": 5034,
     "matured_episodes": 5000,
     "paper_trades": 169,
     "distinct_days": 118,
     "action_rate_pct": 0.3,
     "avg_forward_return_acted_pct": 0.77,
-    "avg_forward_return_not_acted_pct": 0.21,
-    "decision_edge_pct": 0.63,
+    "avg_forward_return_not_acted_pct": 0.15,
+    "decision_edge_pct": 0.7,
     "buy_grade_hit_rate_pct": 40.0,
     "buy_grade_avg_return_pct": -0.17,
     "benchmark_outperformance_pct": -5.26,
@@ -30,7 +30,7 @@
       },
       {
         "label": "Tracked episodes",
-        "current": 5500,
+        "current": 5034,
         "required": 20,
         "done": true
       },
@@ -43,15 +43,15 @@
     ],
     "takeaways": [
       "Evidence maturity is 100.0% of the configured minimum sample.",
-      "Decision edge is 0.63% acted vs declined candidates.",
+      "Decision edge is 0.7% acted vs declined candidates.",
       "Benchmark verdict is BEHIND.",
       "Paper portfolio outperformance is -5.26% vs NIFTY 50.",
       "Blocks were protective on average (-0.22% forward return avoided).",
-      "Observer has run 435 time(s) with noise score 0.85."
+      "Observer has run 436 time(s) with noise score 0.85."
     ],
     "watch_items": [
       "Benchmark outperformance -5.26% (target 0.0%); buy-grade avg fwd return -0.17%.",
-      "Top observed strategy so far: portfolio_fit (0.21% avg forward return).",
+      "Top observed strategy so far: portfolio_fit (0.15% avg forward return).",
       "Best observed score threshold so far: 70 (descriptive only; no auto-tuning).",
       "Live trading remains DISABLED regardless of evidence summary."
     ],
@@ -59,10 +59,10 @@
     "auto_tuning": "DISABLED"
   },
   "forward_returns": {
-    "as_of": "2026-12-31T18:53:15+05:30",
-    "open_episodes": 500,
+    "as_of": "2026-12-31T20:28:58+05:30",
+    "open_episodes": 34,
     "matured_episodes": 5000,
-    "total_episodes": 5500,
+    "total_episodes": 5034,
     "by_score_band": {
       "buy_grade": {
         "count": 15,
@@ -71,16 +71,16 @@
         "hit_rate_pct": 40.0
       },
       "watch_grade": {
-        "count": 788,
-        "rated": 788,
-        "avg_return_pct": 0.17,
-        "hit_rate_pct": 43.0
+        "count": 740,
+        "rated": 740,
+        "avg_return_pct": 0.11,
+        "hit_rate_pct": 41.2
       },
       "low_grade": {
-        "count": 4697,
-        "rated": 4696,
-        "avg_return_pct": 0.22,
-        "hit_rate_pct": 38.4
+        "count": 4279,
+        "rated": 4278,
+        "avg_return_pct": 0.16,
+        "hit_rate_pct": 36.3
       }
     },
     "acted": {
@@ -90,10 +90,10 @@
       "hit_rate_pct": 50.0
     },
     "not_acted": {
-      "count": 5484,
-      "rated": 5483,
-      "avg_return_pct": 0.21,
-      "hit_rate_pct": 39.0
+      "count": 5018,
+      "rated": 5017,
+      "avg_return_pct": 0.15,
+      "hit_rate_pct": 37.0
     }
   },
   "shadow": {
@@ -104,10 +104,10 @@
       "hit_rate_pct": 50.0
     },
     "shadow_candidates": {
-      "count": 807,
-      "rated": 807,
-      "avg_return_pct": 0.14,
-      "hit_rate_pct": 42.8
+      "count": 759,
+      "rated": 759,
+      "avg_return_pct": 0.07,
+      "hit_rate_pct": 41.0
     },
     "blocked": {
       "count": 30,
@@ -115,8 +115,8 @@
       "avg_return_pct": -0.22,
       "hit_rate_pct": 40.0
     },
-    "acted_vs_shadow_edge_pct": 0.63,
-    "decision_note": "Acted picks outperformed declined candidates by 0.63% avg forward return.",
+    "acted_vs_shadow_edge_pct": 0.7,
+    "decision_note": "Acted picks outperformed declined candidates by 0.7% avg forward return.",
     "block_note": "Blocks were protective on average (-0.22% forward return avoided).",
     "shadow_examples": [
       {
@@ -354,9 +354,9 @@
     ]
   },
   "benchmark": {
-    "as_of": "2026-12-31T18:53:15+05:30",
+    "as_of": "2026-12-31T20:28:58+05:30",
     "ready": true,
-    "points": 344,
+    "points": 345,
     "from_date": "2026-06-23",
     "to_date": "2026-12-31",
     "benchmark_name": "NIFTY 50",
@@ -365,14 +365,6 @@
     "outperformance_pct": -5.26,
     "verdict": "BEHIND",
     "history": [
-      {
-        "date": "2026-11-02",
-        "ts": "2026-11-02T19:01:17+05:30",
-        "checkpoint": "close",
-        "nifty_close": 23440.80078125,
-        "portfolio_total": 1625.17,
-        "starting_capital": 10000.0
-      },
       {
         "date": "2026-11-02",
         "ts": "2026-11-02T21:15:58+05:30",
@@ -844,6 +836,14 @@
         "nifty_close": 25309.900390625,
         "portfolio_total": 9333.37,
         "starting_capital": 10000.0
+      },
+      {
+        "date": "2026-12-31",
+        "ts": "2026-12-31T20:28:58+05:30",
+        "checkpoint": "close",
+        "nifty_close": 25309.900390625,
+        "portfolio_total": 9333.37,
+        "starting_capital": 10000.0
       }
     ]
   },
@@ -851,50 +851,50 @@
     "leaderboard": [
       {
         "strategy": "portfolio_fit",
-        "episodes": 5499,
-        "wins": 2147,
-        "avg_forward_return_pct": 0.21,
-        "hit_rate_pct": 39.0,
+        "episodes": 5033,
+        "wins": 1866,
+        "avg_forward_return_pct": 0.15,
+        "hit_rate_pct": 37.1,
         "rank": 1
       },
       {
         "strategy": "trend_following",
-        "episodes": 5446,
-        "wins": 2119,
-        "avg_forward_return_pct": 0.18,
-        "hit_rate_pct": 38.9,
+        "episodes": 4991,
+        "wins": 1844,
+        "avg_forward_return_pct": 0.13,
+        "hit_rate_pct": 36.9,
         "rank": 2
       },
       {
         "strategy": "relative_strength",
-        "episodes": 5446,
-        "wins": 2119,
-        "avg_forward_return_pct": 0.18,
-        "hit_rate_pct": 38.9,
+        "episodes": 4991,
+        "wins": 1844,
+        "avg_forward_return_pct": 0.13,
+        "hit_rate_pct": 36.9,
         "rank": 3
       },
       {
         "strategy": "mean_reversion",
-        "episodes": 5446,
-        "wins": 2119,
-        "avg_forward_return_pct": 0.18,
-        "hit_rate_pct": 38.9,
+        "episodes": 4991,
+        "wins": 1844,
+        "avg_forward_return_pct": 0.13,
+        "hit_rate_pct": 36.9,
         "rank": 4
       },
       {
         "strategy": "breakout",
-        "episodes": 5446,
-        "wins": 2119,
-        "avg_forward_return_pct": 0.18,
-        "hit_rate_pct": 38.9,
+        "episodes": 4991,
+        "wins": 1844,
+        "avg_forward_return_pct": 0.13,
+        "hit_rate_pct": 36.9,
         "rank": 5
       },
       {
         "strategy": "volatility_risk",
-        "episodes": 5446,
-        "wins": 2119,
-        "avg_forward_return_pct": 0.18,
-        "hit_rate_pct": 38.9,
+        "episodes": 4991,
+        "wins": 1844,
+        "avg_forward_return_pct": 0.13,
+        "hit_rate_pct": 36.9,
         "rank": 6
       },
       {
@@ -906,22 +906,22 @@
         "rank": 7
       }
     ],
-    "rated_episodes": 5499,
+    "rated_episodes": 5033,
     "note": "Ranked by average forward return of contributing signals. Indicative only; small sample."
   },
   "threshold_analysis": {
     "table": [
       {
         "threshold": 70,
-        "would_buy_count": 466,
+        "would_buy_count": 457,
         "avg_forward_return_pct": 0.1,
-        "hit_rate_pct": 41.8
+        "hit_rate_pct": 41.6
       },
       {
         "threshold": 75,
-        "would_buy_count": 159,
-        "avg_forward_return_pct": -0.18,
-        "hit_rate_pct": 37.7
+        "would_buy_count": 158,
+        "avg_forward_return_pct": -0.19,
+        "hit_rate_pct": 37.3
       },
       {
         "threshold": 80,
@@ -943,21 +943,21 @@
       }
     ],
     "best_threshold_observed": 70,
-    "rated_episodes": 5499,
+    "rated_episodes": 5033,
     "auto_tuning": "DISABLED",
     "note": "Descriptive only. The live buy threshold is fixed in config/scoring.yml and is NEVER changed automatically in v1."
   },
   "observation": {
-    "observation_runs": 435,
-    "triggers_detected": 2062,
-    "escalations_created": 1268,
+    "observation_runs": 436,
+    "triggers_detected": 2072,
+    "escalations_created": 1273,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 190,
     "useful_triggers": 191,
     "emails_sent_total": 0,
     "alert_noise_score": 0.85,
-    "avg_triggers_per_run": 4.74,
-    "last_run": "2026-12-30T23:41:11+05:30",
+    "avg_triggers_per_run": 4.75,
+    "last_run": "2026-12-31T18:54:23+05:30",
     "note": "Observation adds value when triggers lead to actions or protective blocks, not just alerts."
   },
   "readiness": {
@@ -975,7 +975,7 @@
     },
     "progress": {
       "paper_trades": 169,
-      "tracked_episodes": 5500,
+      "tracked_episodes": 5034,
       "distinct_days": 118
     },
     "reasons": [
