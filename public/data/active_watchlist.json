@@ -10,7 +10,7 @@
     "last_signal_label": null,
     "last_price": 508.42,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": true,
     "is_bot_owned": true
@@ -26,7 +26,7 @@
     "last_signal_label": null,
     "last_price": 271.65,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": true,
     "is_bot_owned": true
@@ -42,7 +42,7 @@
     "last_signal_label": null,
     "last_price": 399.75,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": true,
     "is_bot_owned": true
@@ -58,7 +58,7 @@
     "last_signal_label": null,
     "last_price": 1450.8,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": true,
     "is_bot_owned": true
@@ -74,7 +74,7 @@
     "last_signal_label": null,
     "last_price": 38.03,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": true,
     "is_bot_owned": true
@@ -90,7 +90,7 @@
     "last_signal_label": null,
     "last_price": 113.06,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": true,
     "is_bot_owned": true
@@ -106,7 +106,7 @@
     "last_signal_label": null,
     "last_price": 249.0,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": true,
     "is_bot_owned": true
@@ -122,7 +122,7 @@
     "last_signal_label": null,
     "last_price": 201.05,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": true,
     "is_bot_owned": true
@@ -138,7 +138,7 @@
     "last_signal_label": null,
     "last_price": 204.36,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": true,
     "is_bot_owned": true
@@ -154,7 +154,7 @@
     "last_signal_label": null,
     "last_price": 388.8,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": true,
     "is_bot_owned": true
@@ -170,7 +170,7 @@
     "last_signal_label": null,
     "last_price": 277.95,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": true,
     "is_bot_owned": true
@@ -186,7 +186,7 @@
     "last_signal_label": "WATCH",
     "last_price": 2382.0,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": false,
     "is_bot_owned": false
@@ -202,7 +202,7 @@
     "last_signal_label": "WATCH",
     "last_price": 1352.0,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": false,
     "is_bot_owned": false
@@ -218,23 +218,23 @@
     "last_signal_label": "WATCH",
     "last_price": 2097.699951171875,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": false,
     "is_bot_owned": false
   },
   {
-    "symbol": "SONACOMS.NS",
-    "name": "Sona BLW Precision Forgings Ltd.",
+    "symbol": "ETERNAL.NS",
+    "name": "Eternal Ltd.",
     "exchange": "NSE",
     "source": "watch_signal",
     "reason_added": "Recent WATCH signal",
     "priority": "HIGH",
-    "score_when_added": 78.2,
+    "score_when_added": 78.0,
     "last_signal_label": "WATCH",
-    "last_price": 1034.0,
+    "last_price": 417.0,
     "trigger_levels": {},
-    "added_at": "2026-12-31T21:07:01+05:30",
+    "added_at": "2026-12-31T23:51:00+05:30",
     "expires_at": "2026-12-31",
     "is_open_position": false,
     "is_bot_owned": false

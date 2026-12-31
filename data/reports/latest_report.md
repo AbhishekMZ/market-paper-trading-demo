@@ -462,7 +462,7 @@ BHEL.NS(49.8), LENSKART.NS(49.8), DEEPAKNTR.NS(49.7), PIDILITIND.NS(49.7), ACMES
 - TRENT.NS (WATCH, 77.2): Final 77.2/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, volatility_risk=87, trend_following=82. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).
 
 ## 📊 Market-data usage
-- Provider: `yfinance` · calls today: 1505 · total this month: 38186 (no API-key quota)
+- Provider: `yfinance` · calls today: 2009 · total this month: 38690 (no API-key quota)
 
 ## 🧪 Data-quality warnings
 - Already held — adding would require averaging (blocked) and reduces diversification.
