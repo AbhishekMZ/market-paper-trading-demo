@@ -1,10 +1,10 @@
 # Observation Report
 
-_As of 2026-12-31T20:30:02+05:30 — checkpoint close_
+_As of 2026-12-31T21:09:08+05:30 — checkpoint close_
 
 - Mode: **lightweight_monitoring**
 - Watchlist size: **15**  |  Observed: **15**
-- Triggers this run: **7**  |  Escalations: **4**
+- Triggers this run: **7**  |  Escalations: **0**
 - Paper actions: **0**  |  Blocked: **0**  |  Emails: **0**
 
 > PAPER TRADING ONLY. Swift action means swift PAPER action or a manual-review alert — never a real order.
