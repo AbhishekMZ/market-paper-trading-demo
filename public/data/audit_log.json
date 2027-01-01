@@ -1,5 +1,30 @@
 [
   {
+    "ts": "2027-01-01T21:06:02+05:30",
+    "event": "OBSERVATION_RUN",
+    "checkpoint": "close",
+    "triggers": 8,
+    "escalations": 5,
+    "actions": 0,
+    "blocked": 0
+  },
+  {
+    "ts": "2027-01-01T21:05:02+05:30",
+    "event": "EMAIL",
+    "details": {
+      "daily": {
+        "sent": false,
+        "reason": "Email disabled or credentials/recipient missing.",
+        "recipient": "sahabhi115@gmail.com"
+      },
+      "risk": {
+        "sent": false,
+        "reason": "Email disabled or credentials/recipient missing.",
+        "recipient": "sahabhi115@gmail.com"
+      }
+    }
+  },
+  {
     "ts": "2027-01-01T21:05:01+05:30",
     "event": "SIGNAL_EVALUATED",
     "symbol": "JBMA.NS",
@@ -14476,60 +14501,6 @@
     "broker_adapter": "paper",
     "execution_mode": "paper",
     "estimated_costs": 32.5,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2027-01-01T21:05:01+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "ATHERENERG.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "WATCH",
-    "final_score": 79.2,
-    "strategy_contributions": {
-      "trend_following": 95.5,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 84.0,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "WATCH",
-    "reason": "Final 79.2/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=96, volatility_risk=84. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 29.64,
-    "warnings": [],
-    "conflicts": []
-  },
-  {
-    "ts": "2027-01-01T21:05:01+05:30",
-    "event": "SIGNAL_EVALUATED",
-    "symbol": "MOTILALOFS.NS",
-    "market_regime": "NEUTRAL",
-    "final_recommendation": "WATCH",
-    "final_score": 79.4,
-    "strategy_contributions": {
-      "trend_following": 94.0,
-      "relative_strength": 100.0,
-      "mean_reversion": 52.0,
-      "breakout": 70.0,
-      "news_event_risk": 65.0,
-      "volatility_risk": 87.4,
-      "portfolio_fit": 80.0
-    },
-    "risk_level": "LOW",
-    "data_quality_status": "GOOD",
-    "decision_taken": "WATCH",
-    "reason": "Final 79.4/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, volatility_risk=87. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-    "paper_order_created": false,
-    "broker_adapter": "paper",
-    "execution_mode": "paper",
-    "estimated_costs": 34.28,
     "warnings": [],
     "conflicts": []
   }
