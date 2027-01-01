@@ -1,24 +1,24 @@
 {
-  "as_of": "2027-01-01T19:23:38+05:30",
+  "as_of": "2027-01-01T21:06:02+05:30",
   "checkpoint": "close",
   "mode": "lightweight_monitoring",
   "watchlist_size": 15,
   "observed": 15,
   "open_positions_observed": 11,
-  "triggers_this_run": 11,
+  "triggers_this_run": 8,
   "escalations": 5,
   "actions_taken": [],
   "blocked_actions": [],
   "throttled": 3,
   "emails_sent": 0,
   "metrics": {
-    "observation_runs": 440,
-    "triggers_detected": 2104,
-    "escalations_created": 1287,
+    "observation_runs": 441,
+    "triggers_detected": 2112,
+    "escalations_created": 1292,
     "paper_actions_from_triggers": 1,
     "blocked_actions_from_triggers": 190,
     "emails_sent_total": 0,
-    "last_run": "2027-01-01T19:23:38+05:30",
+    "last_run": "2027-01-01T21:06:02+05:30",
     "last_watchlist_size": 15
   },
   "result": {
@@ -72,9 +72,9 @@
         "recommended_next_step": "Consider trim (manual).",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_801af5badcaf",
-        "detected_at": "2027-01-01T19:22:47+05:30"
+        "created_escalation_id": "esc_ba4e28296899",
+        "trigger_id": "trg_d5465a5ab52f",
+        "detected_at": "2027-01-01T21:05:11+05:30"
       },
       {
         "symbol": "REDINGTON.NS",
@@ -93,9 +93,9 @@
         "recommended_next_step": "Watch the down gap.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_92575d43fd87",
-        "detected_at": "2027-01-01T19:22:47+05:30"
+        "created_escalation_id": "esc_7681bf08d858",
+        "trigger_id": "trg_b4b695386340",
+        "detected_at": "2027-01-01T21:05:11+05:30"
       },
       {
         "symbol": "MSUMI.NS",
@@ -114,9 +114,9 @@
         "recommended_next_step": "SELL_REVIEW.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_b51824be83fb",
-        "trigger_id": "trg_0ae8411dcbfb",
-        "detected_at": "2027-01-01T19:22:55+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_8ce8f9a4d010",
+        "detected_at": "2027-01-01T21:05:20+05:30"
       },
       {
         "symbol": "LEMONTREE.NS",
@@ -135,30 +135,9 @@
         "recommended_next_step": "SELL_REVIEW.",
         "requires_focused_analysis": false,
         "blocks_action": false,
-        "created_escalation_id": "esc_aa304bd6d5dd",
-        "trigger_id": "trg_0d61b73cbe2d",
-        "detected_at": "2027-01-01T19:22:56+05:30"
-      },
-      {
-        "symbol": "URBANCO.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved +4.0% since last observation.",
-        "company_name": "URBANCO.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 212.6199951171875,
-        "previous_price": null,
-        "change_pct": 4.04,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": "esc_8c65b74e4532",
-        "trigger_id": "trg_8d3bf8c7c3cc",
-        "detected_at": "2027-01-01T19:23:12+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_3597a368630c",
+        "detected_at": "2027-01-01T21:05:20+05:30"
       },
       {
         "symbol": "URBANCO.NS",
@@ -177,30 +156,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_8c65b74e4532",
-        "trigger_id": "trg_657f43fd0f3d",
-        "detected_at": "2027-01-01T19:23:12+05:30"
-      },
-      {
-        "symbol": "MEESHO.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "MEDIUM",
-        "reason": "Moved +4.0% since last observation.",
-        "company_name": "MEESHO.NS",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 289.1499938964844,
-        "previous_price": null,
-        "change_pct": 4.03,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": "esc_13b9ef6e76bb",
-        "trigger_id": "trg_147bbc59e2e6",
-        "detected_at": "2027-01-01T19:23:21+05:30"
+        "created_escalation_id": "esc_ff3d80b8d7c7",
+        "trigger_id": "trg_0052aaf66c40",
+        "detected_at": "2027-01-01T21:05:37+05:30"
       },
       {
         "symbol": "MEESHO.NS",
@@ -219,9 +177,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_13b9ef6e76bb",
-        "trigger_id": "trg_fe0d59c21598",
-        "detected_at": "2027-01-01T19:23:21+05:30"
+        "created_escalation_id": "esc_d4f16f490949",
+        "trigger_id": "trg_a9c0c9aba5df",
+        "detected_at": "2027-01-01T21:05:45+05:30"
       },
       {
         "symbol": "MOTILALOFS.NS",
@@ -240,30 +198,9 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": null,
-        "trigger_id": "trg_cde486c2d933",
-        "detected_at": "2027-01-01T19:23:21+05:30"
-      },
-      {
-        "symbol": "EICHERMOT.NS",
-        "trigger_type": "LARGE_MOVE",
-        "severity": "HIGH",
-        "reason": "Moved +10.4% since last observation.",
-        "company_name": "Eicher Motors Ltd.",
-        "status": "DETECTED",
-        "source": "observation",
-        "price_at_detection": 8846.0,
-        "previous_price": null,
-        "change_pct": 10.43,
-        "market_regime": "NEUTRAL",
-        "news_event_ids": [],
-        "data_quality_flags": [],
-        "recommended_next_step": "",
-        "requires_focused_analysis": true,
-        "blocks_action": false,
-        "created_escalation_id": "esc_058b11690ae3",
-        "trigger_id": "trg_8c852a92caa1",
-        "detected_at": "2027-01-01T19:23:38+05:30"
+        "created_escalation_id": "esc_5a3085e7a1c1",
+        "trigger_id": "trg_d0b1bbaace8d",
+        "detected_at": "2027-01-01T21:05:45+05:30"
       },
       {
         "symbol": "EICHERMOT.NS",
@@ -282,106 +219,72 @@
         "recommended_next_step": "Focused re-analysis on an up gap.",
         "requires_focused_analysis": true,
         "blocks_action": false,
-        "created_escalation_id": "esc_058b11690ae3",
-        "trigger_id": "trg_172ef4aaee9c",
-        "detected_at": "2027-01-01T19:23:38+05:30"
+        "created_escalation_id": null,
+        "trigger_id": "trg_e9df8dc922a9",
+        "detected_at": "2027-01-01T21:06:02+05:30"
       }
     ],
     "throttled": [
       {
-        "symbol": "WELSPUNLIV.NS",
-        "trigger": "PROFIT_REVIEW",
-        "reason": "max_escalations_per_run"
+        "symbol": "MSUMI.NS",
+        "trigger": "SOFT_LOSS_REVIEW",
+        "reason": "cooldown"
       },
       {
-        "symbol": "REDINGTON.NS",
-        "trigger": "GAP_MOVE",
-        "reason": "max_escalations_per_run"
+        "symbol": "LEMONTREE.NS",
+        "trigger": "SOFT_LOSS_REVIEW",
+        "reason": "cooldown"
       },
       {
-        "symbol": "MOTILALOFS.NS",
+        "symbol": "EICHERMOT.NS",
         "trigger": "GAP_MOVE",
         "reason": "max_escalations_per_run"
       }
     ],
     "escalations": [
       {
-        "symbol": "EICHERMOT.NS",
-        "severity": "HIGH",
-        "action_type": "OBSERVE_ONLY",
-        "reason": "Moved +10.4% since last observation.",
+        "symbol": "WELSPUNLIV.NS",
+        "severity": "LOW",
+        "action_type": "TRIM_REVIEW",
+        "reason": "Held position up 16.1% — review for trimming.",
         "trigger_ids": [
-          "trg_8c852a92caa1",
-          "trg_172ef4aaee9c"
+          "trg_d5465a5ab52f"
         ],
         "action_status": "OPEN",
-        "focused_analysis_required": true,
-        "focused_analysis_result": {
-          "symbol": "EICHERMOT.NS",
-          "score": 75.2,
-          "label": "WATCH",
-          "previous_label": "WATCH",
-          "valid_opportunity": false,
-          "action_allowed": false,
-          "manual_review": false,
-          "blocked_by": null,
-          "news_risk_level": "NONE",
-          "data_quality_verdict": "OK",
-          "market_regime": "NEUTRAL",
-          "reason": "Final 75.2/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=95, portfolio_fit=80. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
-          "strengthened": true
-        },
+        "focused_analysis_required": false,
+        "focused_analysis_result": null,
+        "manual_review_required": true,
+        "email_sent": false,
+        "final_decision": "Profit-review — consider trimming (manual).",
+        "escalation_id": "esc_ba4e28296899",
+        "created_at": "2027-01-01T21:06:02+05:30",
+        "expires_at": "2027-01-01T21:06:02+05:30"
+      },
+      {
+        "symbol": "REDINGTON.NS",
+        "severity": "LOW",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Gap -2.9% vs previous close.",
+        "trigger_ids": [
+          "trg_b4b695386340"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": false,
+        "focused_analysis_result": null,
         "manual_review_required": false,
         "email_sent": false,
-        "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_058b11690ae3",
-        "created_at": "2027-01-01T19:23:38+05:30",
-        "expires_at": "2027-01-01T19:23:38+05:30"
-      },
-      {
-        "symbol": "MSUMI.NS",
-        "severity": "MEDIUM",
-        "action_type": "SELL_REVIEW",
-        "reason": "Held position at -7.7% breaches soft-loss -7%.",
-        "trigger_ids": [
-          "trg_0ae8411dcbfb"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": true,
-        "email_sent": false,
-        "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
-        "escalation_id": "esc_b51824be83fb",
-        "created_at": "2027-01-01T19:23:38+05:30",
-        "expires_at": "2027-01-01T19:23:38+05:30"
-      },
-      {
-        "symbol": "LEMONTREE.NS",
-        "severity": "MEDIUM",
-        "action_type": "SELL_REVIEW",
-        "reason": "Held position at -7.7% breaches soft-loss -7%.",
-        "trigger_ids": [
-          "trg_0d61b73cbe2d"
-        ],
-        "action_status": "OPEN",
-        "focused_analysis_required": false,
-        "focused_analysis_result": null,
-        "manual_review_required": true,
-        "email_sent": false,
-        "final_decision": "SELL_REVIEW — manual review (paper sell not taken).",
-        "escalation_id": "esc_aa304bd6d5dd",
-        "created_at": "2027-01-01T19:23:38+05:30",
-        "expires_at": "2027-01-01T19:23:38+05:30"
+        "final_decision": "Logged for observation.",
+        "escalation_id": "esc_7681bf08d858",
+        "created_at": "2027-01-01T21:06:02+05:30",
+        "expires_at": "2027-01-01T21:06:02+05:30"
       },
       {
         "symbol": "URBANCO.NS",
-        "severity": "MEDIUM",
+        "severity": "LOW",
         "action_type": "OBSERVE_ONLY",
-        "reason": "Moved +4.0% since last observation.",
+        "reason": "Gap +4.0% vs previous close.",
         "trigger_ids": [
-          "trg_8d3bf8c7c3cc",
-          "trg_657f43fd0f3d"
+          "trg_0052aaf66c40"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": true,
@@ -403,18 +306,17 @@
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_8c65b74e4532",
-        "created_at": "2027-01-01T19:23:38+05:30",
-        "expires_at": "2027-01-01T19:23:38+05:30"
+        "escalation_id": "esc_ff3d80b8d7c7",
+        "created_at": "2027-01-01T21:06:02+05:30",
+        "expires_at": "2027-01-01T21:06:02+05:30"
       },
       {
         "symbol": "MEESHO.NS",
-        "severity": "MEDIUM",
+        "severity": "LOW",
         "action_type": "OBSERVE_ONLY",
-        "reason": "Moved +4.0% since last observation.",
+        "reason": "Gap +4.0% vs previous close.",
         "trigger_ids": [
-          "trg_147bbc59e2e6",
-          "trg_fe0d59c21598"
+          "trg_a9c0c9aba5df"
         ],
         "action_status": "OPEN",
         "focused_analysis_required": true,
@@ -436,14 +338,46 @@
         "manual_review_required": false,
         "email_sent": false,
         "final_decision": "Focused re-analysis: WATCH — not a buy.",
-        "escalation_id": "esc_13b9ef6e76bb",
-        "created_at": "2027-01-01T19:23:38+05:30",
-        "expires_at": "2027-01-01T19:23:38+05:30"
+        "escalation_id": "esc_d4f16f490949",
+        "created_at": "2027-01-01T21:06:02+05:30",
+        "expires_at": "2027-01-01T21:06:02+05:30"
+      },
+      {
+        "symbol": "MOTILALOFS.NS",
+        "severity": "LOW",
+        "action_type": "OBSERVE_ONLY",
+        "reason": "Gap +2.8% vs previous close.",
+        "trigger_ids": [
+          "trg_d0b1bbaace8d"
+        ],
+        "action_status": "OPEN",
+        "focused_analysis_required": true,
+        "focused_analysis_result": {
+          "symbol": "MOTILALOFS.NS",
+          "score": 79.4,
+          "label": "WATCH",
+          "previous_label": "WATCH",
+          "valid_opportunity": false,
+          "action_allowed": false,
+          "manual_review": false,
+          "blocked_by": null,
+          "news_risk_level": "NONE",
+          "data_quality_verdict": "OK",
+          "market_regime": "NEUTRAL",
+          "reason": "Final 79.4/100 -> WATCH [regime NEUTRAL]. Top: relative_strength=100, trend_following=94, volatility_risk=87. Buy-grade forward edge is negative -> downgraded to WATCH (no new paper buys).",
+          "strengthened": true
+        },
+        "manual_review_required": false,
+        "email_sent": false,
+        "final_decision": "Focused re-analysis: WATCH — not a buy.",
+        "escalation_id": "esc_5a3085e7a1c1",
+        "created_at": "2027-01-01T21:06:02+05:30",
+        "expires_at": "2027-01-01T21:06:02+05:30"
       }
     ],
     "actions_taken": [],
     "blocked_actions": [],
     "emails_sent": 0,
-    "as_of": "2027-01-01T19:22:38+05:30"
+    "as_of": "2027-01-01T21:05:02+05:30"
   }
 }
